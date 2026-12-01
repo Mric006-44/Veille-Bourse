@@ -1,9 +1,9 @@
 {
   "schema_version": "8.6",
-  "genere_utc": "2026-12-01T19:34:48.224480+00:00",
-  "source_v83": "2026-12-01T19:34:48.110228+00:00",
+  "genere_utc": "2026-12-01T19:48:49.891918+00:00",
+  "source_v83": "2026-12-01T19:48:49.771939+00:00",
   "source_comptes": "2026-10-30T22:18:32.188624+00:00",
-  "univers_analyse": 120,
+  "univers_analyse": 121,
   "univers_admissible_recherche": 95,
   "top_5_global": [
     {
@@ -13680,7 +13680,7 @@
         "solidite": 100
       },
       "comparaison_sectorielle": {
-        "nb_societes": 1,
+        "nb_societes": 2,
         "per_percentile": null,
         "roic_percentile": null,
         "fcf_yield_percentile": null
@@ -21959,6 +21959,148 @@
       },
       "blocages_achat": [
         "AUDIT_HISTORIQUE_NON_CONFORME",
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_SOURCE_INDEPENDANTE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU",
+        "SPREAD_NON_VERIFIE",
+        "TTF_INDETERMINEE"
+      ],
+      "statut": "SURVEILLANCE",
+      "achat_autorise": false
+    },
+    {
+      "ticker": "WPEA.PA",
+      "date_seance": "2026-12-01",
+      "secteur": "Inconnu",
+      "score_v83": null,
+      "score_global_v86_100": 34.34,
+      "score_fondamental_prudent_100": 0,
+      "score_technique_100": 60.0,
+      "couverture_score_pct": 0.0,
+      "composantes_fondamentales": {
+        "qualite_actuelle": null,
+        "qualite_pluriannuelle": null,
+        "valorisation_sectorielle": null,
+        "solidite": null
+      },
+      "comparaison_sectorielle": {
+        "nb_societes": 2,
+        "per_percentile": null,
+        "roic_percentile": null,
+        "fcf_yield_percentile": null
+      },
+      "indicateurs_pluriannuels": {},
+      "donnees_manquantes": [
+        "COMPTES_PLURIANNUELS_RECENTS",
+        "croissance_ca_cagr_3ans_pct",
+        "fcf_positif_3ans",
+        "marge_fcf_pct",
+        "piotroski_f_score",
+        "roic_pct"
+      ],
+      "fraicheur_comptes": "NON_DISPONIBLE",
+      "strategies": {
+        "croissance_momentum": {
+          "adequation_pct": 66.7,
+          "criteres": [
+            {
+              "critere": "RSI",
+              "satisfait": true
+            },
+            {
+              "critere": "PERFORMANCE_1_AN",
+              "satisfait": true
+            },
+            {
+              "critere": "ADX",
+              "satisfait": false
+            },
+            {
+              "critere": "COURS_MM200",
+              "satisfait": true
+            },
+            {
+              "critere": "MACD",
+              "satisfait": true
+            },
+            {
+              "critere": "CROISSANCE_CA",
+              "satisfait": false
+            }
+          ],
+          "criteres_tous_satisfaits": false
+        },
+        "value_rebond": {
+          "adequation_pct": 60.0,
+          "criteres": [
+            {
+              "critere": "RSI",
+              "satisfait": true
+            },
+            {
+              "critere": "PER_PREVISIONNEL",
+              "satisfait": false
+            },
+            {
+              "critere": "FCF_YIELD",
+              "satisfait": false
+            },
+            {
+              "critere": "PROXIMITE_MM50",
+              "satisfait": true
+            },
+            {
+              "critere": "MACD",
+              "satisfait": true
+            }
+          ],
+          "criteres_tous_satisfaits": false
+        },
+        "cassure": {
+          "adequation_pct": 40.0,
+          "criteres": [
+            {
+              "critere": "RSI",
+              "satisfait": true
+            },
+            {
+              "critere": "ADX",
+              "satisfait": false
+            },
+            {
+              "critere": "VOLUME_RELATIF",
+              "satisfait": false
+            },
+            {
+              "critere": "CASSURE_HAUT20",
+              "satisfait": false
+            },
+            {
+              "critere": "MACD",
+              "satisfait": true
+            }
+          ],
+          "criteres_tous_satisfaits": false
+        }
+      },
+      "admissible_recherche": false,
+      "exclusions_recherche": [
+        "ANOMALIES_DONNEES",
+        "COUVERTURE_FONDAMENTALE_INSUFFISANTE",
+        "COUVERTURE_INSUFFISANTE",
+        "SCORE_FONDAMENTAL_INDISPONIBLE"
+      ],
+      "plan_exploratoire_v73": {
+        "support_candidat": 7.0882,
+        "resistance_cible": 7.226,
+        "stop_invalidation_candidat": 7.0644,
+        "quantite_theorique": null
+      },
+      "blocages_achat": [
+        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",

@@ -1,12 +1,12 @@
 {
   "schema_version": "4.0",
-  "mise_a_jour_utc": "2026-12-01T19:33:44.423335+00:00",
+  "mise_a_jour_utc": "2026-12-01T19:48:02.741498+00:00",
   "source": "Yahoo Finance via yfinance (non officiel, possiblement differe)",
   "univers": "config/watchlist.json; CAC 40 indicatif non certifie",
   "benchmark": "^FCHI",
   "benchmark_disponible": true,
-  "nombre_configure": 120,
-  "nombre_reussi": 120,
+  "nombre_configure": 122,
+  "nombre_reussi": 121,
   "statuts": {
     "AC.PA": "A_VERIFIER",
     "AI.PA": "A_VERIFIER",
@@ -127,7 +127,9 @@
     "VLTSA.PA": "REJETE",
     "VRLA.PA": "A_VERIFIER",
     "VU.PA": "A_VERIFIER",
-    "WLN.PA": "A_VERIFIER"
+    "WLN.PA": "A_VERIFIER",
+    "GPEA.PA": "REJETE",
+    "WPEA.PA": "A_VERIFIER"
   },
   "indicateurs": {
     "AC.PA": {
@@ -5797,9 +5799,60 @@
       "source": "Yahoo Finance via yfinance",
       "prix_ajustes": false,
       "benchmark_source": "Yahoo Finance ^FCHI (non independant)"
+    },
+    "WPEA.PA": {
+      "date_seance": "2026-12-01",
+      "close": 7.121,
+      "volume": 756013,
+      "volume_moyen_20j": 951454.65,
+      "ratio_volume_20j": 0.7946,
+      "rsi14": 54.82,
+      "macd_12_26": -0.0361,
+      "macd_signal9": -0.05,
+      "macd_histogramme": 0.0139,
+      "mm20": 7.001,
+      "mm50": 7.0882,
+      "mm200": 6.7485,
+      "atr14": 0.1189,
+      "atr_pct": 1.67,
+      "seances": 678,
+      "adx14": 17.15,
+      "di_plus14": 27.74,
+      "di_moins14": 25.67,
+      "bollinger_superieure20": 7.273,
+      "bollinger_inferieure20": 6.7289,
+      "bollinger_largeur_pct": 7.77,
+      "performance_5j_pct": 4.28,
+      "performance_20j_pct": 0.74,
+      "performance_60j_pct": 2.14,
+      "plus_haut_20j_precedent": 7.226,
+      "plus_haut_55j_precedent": 7.257,
+      "plus_bas_20j_precedent": 6.685,
+      "plus_bas_55j_precedent": 6.685,
+      "pente_mm20_5j_pct": -0.69,
+      "pente_mm50_5j_pct": -0.08,
+      "pente_mm200_5j_pct": 0.28,
+      "valeur_echangee_moyenne20_eur_estimee": 6636362.54,
+      "seances_volume_nul_20j": 0,
+      "force_relative_cac40_20j_pct": -1.73,
+      "force_relative_cac40_60j_pct": 3.34,
+      "qualite": "A_VERIFIER",
+      "anomalies": [
+        "LIQUIDITE_ETF_A_CONTROLER_SUR_CARNET_ET_SPREAD"
+      ],
+      "groupes": [
+        "etf"
+      ],
+      "validation_independante": false,
+      "autorise_signal_achat": false,
+      "source": "Yahoo Finance via yfinance",
+      "prix_ajustes": false,
+      "benchmark_source": "Yahoo Finance ^FCHI (non independant)"
     }
   },
-  "erreurs": {},
+  "erreurs": {
+    "GPEA.PA": "HISTORIQUE_TROP_COURT"
+  },
   "validation_independante_disponible": false,
   "politique": "Aucun signal achat avant confirmation independante et validation risque"
 }

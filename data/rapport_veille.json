@@ -1,19 +1,19 @@
 {
   "schema_version": "7.0",
-  "genere_utc": "2026-12-01T19:33:46.219226+00:00",
-  "source_v4": "2026-12-01T19:33:44.423335+00:00",
-  "source_v5": "2026-12-01T19:33:44.433136+00:00",
-  "source_audit_v63": "2026-12-01T19:33:45.902183+00:00",
+  "genere_utc": "2026-12-01T19:48:04.355296+00:00",
+  "source_v4": "2026-12-01T19:48:02.741498+00:00",
+  "source_v5": "2026-12-01T19:48:02.750110+00:00",
+  "source_audit_v63": "2026-12-01T19:48:04.227351+00:00",
   "compteurs": {
-    "titres_analyses": 120,
+    "titres_analyses": 121,
     "dossiers_a_etudier": 12,
-    "anomalies_ou_illiquides": 24,
+    "anomalies_ou_illiquides": 25,
     "configurations": {
-      "REBOND_POTENTIEL": 9,
+      "REBOND_POTENTIEL": 10,
       "CASSURE": 2,
       "TENDANCE": 5
     },
-    "changements_detectes": 82
+    "changements_detectes": 0
   },
   "top_dossiers_a_approfondir": [
     {
@@ -489,123 +489,7 @@
       }
     ]
   },
-  "changements_depuis_rapport_precedent": [
-    {
-      "ticker": "DBV.PA",
-      "score_precedent": 58,
-      "score_actuel": 10,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "REBOND_POTENTIEL"
-      ]
-    },
-    {
-      "ticker": "ETL.PA",
-      "score_precedent": 10,
-      "score_actuel": 48,
-      "nouvelles_configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "DIM.PA",
-      "score_precedent": 50,
-      "score_actuel": 80,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "MT.AS",
-      "score_precedent": 40,
-      "score_actuel": 70,
-      "nouvelles_configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ERF.PA",
-      "score_precedent": 42,
-      "score_actuel": 70,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "FR.PA",
-      "score_precedent": 20,
-      "score_actuel": 48,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "GTT.PA",
-      "score_precedent": 40,
-      "score_actuel": 68,
-      "nouvelles_configurations": [
-        "CASSURE"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "TE.PA",
-      "score_precedent": 48,
-      "score_actuel": 70,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "AIR.PA",
-      "score_precedent": 62,
-      "score_actuel": 42,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "AM.PA",
-      "score_precedent": 30,
-      "score_actuel": 50,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ATO.PA",
-      "score_precedent": 30,
-      "score_actuel": 10,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "COV.PA",
-      "score_precedent": 30,
-      "score_actuel": 10,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "HO.PA",
-      "score_precedent": 50,
-      "score_actuel": 70,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "LI.PA",
-      "score_precedent": 80,
-      "score_actuel": 100,
-      "nouvelles_configurations": [
-        "TENDANCE"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "MAU.PA",
-      "score_precedent": 10,
-      "score_actuel": 30,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    }
-  ],
+  "changements_depuis_rapport_precedent": [],
   "exclusions_et_alertes": [
     {
       "ticker": "ABVX.PA",
@@ -1368,6 +1252,39 @@
         "GAP_EXTREME_A_EXAMINER"
       ],
       "blocages": [
+        "ANOMALIE_A_EXAMINER",
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_SOURCE_INDEPENDANTE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "validation_independante": false,
+      "autorise_signal_achat": false
+    },
+    {
+      "ticker": "WPEA.PA",
+      "date_seance": "2026-12-01",
+      "close": 7.121,
+      "score_exploratoire_100": 60,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
+      "rsi14": 54.82,
+      "adx14": 17.15,
+      "macd_histogramme": 0.0139,
+      "force_relative_cac40_20j_pct": -1.73,
+      "performance_20j_pct": 0.74,
+      "volume_ratio": 0.7946,
+      "liquidite_moyenne_eur": 6636362.54,
+      "qualite_v4": "A_VERIFIER",
+      "audit_historique": "CONTROLES_INTERNES_OK",
+      "anomalies": [
+        "LIQUIDITE_ETF_A_CONTROLER_SUR_CARNET_ET_SPREAD"
+      ],
+      "blocages": [
+        "ANOMALIES_DONNEES",
         "ANOMALIE_A_EXAMINER",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -4758,6 +4675,39 @@
         "GAP_EXTREME_A_EXAMINER"
       ],
       "blocages": [
+        "ANOMALIE_A_EXAMINER",
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_SOURCE_INDEPENDANTE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "validation_independante": false,
+      "autorise_signal_achat": false
+    },
+    {
+      "ticker": "WPEA.PA",
+      "date_seance": "2026-12-01",
+      "close": 7.121,
+      "score_exploratoire_100": 60,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
+      "rsi14": 54.82,
+      "adx14": 17.15,
+      "macd_histogramme": 0.0139,
+      "force_relative_cac40_20j_pct": -1.73,
+      "performance_20j_pct": 0.74,
+      "volume_ratio": 0.7946,
+      "liquidite_moyenne_eur": 6636362.54,
+      "qualite_v4": "A_VERIFIER",
+      "audit_historique": "CONTROLES_INTERNES_OK",
+      "anomalies": [
+        "LIQUIDITE_ETF_A_CONTROLER_SUR_CARNET_ET_SPREAD"
+      ],
+      "blocages": [
+        "ANOMALIES_DONNEES",
         "ANOMALIE_A_EXAMINER",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
