@@ -1,7 +1,7 @@
 {
   "schema_version": "8.6",
-  "genere_utc": "2026-12-01T19:48:49.891918+00:00",
-  "source_v83": "2026-12-01T19:48:49.771939+00:00",
+  "genere_utc": "2026-12-01T21:06:41.401984+00:00",
+  "source_v83": "2026-12-01T21:06:41.291681+00:00",
   "source_comptes": "2026-10-30T22:18:32.188624+00:00",
   "univers_analyse": 121,
   "univers_admissible_recherche": 95,
@@ -306,172 +306,6 @@
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE",
         "TTF_INDETERMINEE"
-      ],
-      "statut": "SURVEILLANCE",
-      "achat_autorise": false
-    },
-    {
-      "ticker": "PUB.PA",
-      "date_seance": "2026-12-01",
-      "secteur": "Communication Services",
-      "score_v83": 80.8,
-      "score_global_v86_100": 80.37,
-      "score_fondamental_prudent_100": 94.83,
-      "score_technique_100": 62.0,
-      "couverture_score_pct": 100.0,
-      "composantes_fondamentales": {
-        "qualite_actuelle": 100.0,
-        "qualite_pluriannuelle": 100.0,
-        "valorisation_sectorielle": 74.13,
-        "solidite": 100
-      },
-      "comparaison_sectorielle": {
-        "nb_societes": 10,
-        "per_percentile": 78.6,
-        "roic_percentile": 93.8,
-        "fcf_yield_percentile": 50.0
-      },
-      "indicateurs_pluriannuels": {
-        "exercices_disponibles": 4,
-        "date_dernier_exercice": "2025-12-31",
-        "croissance_ca_cagr_3ans_pct": 7.02,
-        "roic_pct": 14.88,
-        "marge_fcf_pct": 15.48,
-        "fcf_positif_3ans": true,
-        "dette_nette": 1461000000.0,
-        "dette_nette_sur_ebit": 0.5990159901599016,
-        "piotroski_f_score": null,
-        "piotroski_criteres": {
-          "roa_positive": true,
-          "cfo_positive": true,
-          "roa_increase": false,
-          "cfo_over_net_income": true,
-          "leverage_decrease": false,
-          "current_ratio_increase": true,
-          "no_dilution": false,
-          "gross_margin_increase": null,
-          "asset_turnover_increase": true
-        },
-        "piotroski_couverture": 8,
-        "altman_z_score": null
-      },
-      "donnees_manquantes": [
-        "piotroski_f_score"
-      ],
-      "fraicheur_comptes": "A_JOUR",
-      "strategies": {
-        "croissance_momentum": {
-          "adequation_pct": 66.7,
-          "criteres": [
-            {
-              "critere": "RSI",
-              "satisfait": true
-            },
-            {
-              "critere": "PERFORMANCE_1_AN",
-              "satisfait": true
-            },
-            {
-              "critere": "ADX",
-              "satisfait": false
-            },
-            {
-              "critere": "COURS_MM200",
-              "satisfait": true
-            },
-            {
-              "critere": "MACD",
-              "satisfait": false
-            },
-            {
-              "critere": "CROISSANCE_CA",
-              "satisfait": true
-            }
-          ],
-          "criteres_tous_satisfaits": false
-        },
-        "value_rebond": {
-          "adequation_pct": 80.0,
-          "criteres": [
-            {
-              "critere": "RSI",
-              "satisfait": true
-            },
-            {
-              "critere": "PER_PREVISIONNEL",
-              "satisfait": true
-            },
-            {
-              "critere": "FCF_YIELD",
-              "satisfait": true
-            },
-            {
-              "critere": "PROXIMITE_MM50",
-              "satisfait": true
-            },
-            {
-              "critere": "MACD",
-              "satisfait": false
-            }
-          ],
-          "criteres_tous_satisfaits": false
-        },
-        "cassure": {
-          "adequation_pct": 40.0,
-          "criteres": [
-            {
-              "critere": "RSI",
-              "satisfait": true
-            },
-            {
-              "critere": "ADX",
-              "satisfait": false
-            },
-            {
-              "critere": "VOLUME_RELATIF",
-              "satisfait": true
-            },
-            {
-              "critere": "CASSURE_HAUT20",
-              "satisfait": false
-            },
-            {
-              "critere": "MACD",
-              "satisfait": false
-            }
-          ],
-          "criteres_tous_satisfaits": false
-        }
-      },
-      "admissible_recherche": true,
-      "exclusions_recherche": [],
-      "plan_exploratoire_v73": {
-        "prix_signal_non_executable": 101.85,
-        "support_candidat": 100.1938,
-        "invalidation_justification": "Sous support/moyenne mobile candidate avec marge de volatilite; confirmation graphique requise",
-        "stop_invalidation_candidat": 99.8375,
-        "resistance_cible": 106.45,
-        "objectif_justification": "Premiere resistance historique (20/55 seances) au-dessus du cours",
-        "atr14": 1.7815,
-        "ratio_gain_risque_net_estime": 0.98,
-        "quantite_theorique_max": 6,
-        "risque_total_eur_estime": 19.97,
-        "gain_potentiel_eur_estime": 19.53,
-        "capital_avec_frais_et_ttf_eur_estime": 616.3,
-        "courtages_aller_retour_eur_estimes": 4.37,
-        "ttf_achat_eur_estimee": 2.45,
-        "hypothese_slippage_pct_par_cote": 0.1,
-        "risque_non_garanti": "Gaps, spread reel, fiscalite, frais minimums et execution peuvent modifier la perte"
-      },
-      "blocages_achat": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_SOURCE_INDEPENDANTE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RATIO_GAIN_RISQUE_INSUFFISANT",
-        "RISQUE_CUMULE_INCONNU",
-        "SPREAD_NON_VERIFIE"
       ],
       "statut": "SURVEILLANCE",
       "achat_autorise": false
@@ -788,6 +622,158 @@
         "RATIO_GAIN_RISQUE_INSUFFISANT",
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE"
+      ],
+      "statut": "SURVEILLANCE",
+      "achat_autorise": false
+    },
+    {
+      "ticker": "SOP.PA",
+      "date_seance": "2026-12-01",
+      "secteur": "Technology",
+      "score_v83": 73.46,
+      "score_global_v86_100": 78.41,
+      "score_fondamental_prudent_100": 89.0,
+      "score_technique_100": 62.0,
+      "couverture_score_pct": 100.0,
+      "composantes_fondamentales": {
+        "qualite_actuelle": 80.0,
+        "qualite_pluriannuelle": 100.0,
+        "valorisation_sectorielle": 75.0,
+        "solidite": 100
+      },
+      "comparaison_sectorielle": {
+        "nb_societes": 10,
+        "per_percentile": 65.0,
+        "roic_percentile": 75.0,
+        "fcf_yield_percentile": 85.0
+      },
+      "indicateurs_pluriannuels": {
+        "exercices_disponibles": 4,
+        "date_dernier_exercice": "2025-12-31",
+        "croissance_ca_cagr_3ans_pct": 3.45,
+        "roic_pct": 12.41,
+        "marge_fcf_pct": 8.68,
+        "fcf_positif_3ans": true,
+        "dette_nette": 673200000.0,
+        "dette_nette_sur_ebit": 1.4996658498552016,
+        "piotroski_f_score": 8,
+        "piotroski_criteres": {
+          "roa_positive": true,
+          "cfo_positive": true,
+          "roa_increase": true,
+          "cfo_over_net_income": true,
+          "leverage_decrease": true,
+          "current_ratio_increase": true,
+          "no_dilution": true,
+          "gross_margin_increase": true,
+          "asset_turnover_increase": false
+        },
+        "piotroski_couverture": 9,
+        "altman_z_score": null
+      },
+      "donnees_manquantes": [],
+      "fraicheur_comptes": "A_JOUR",
+      "strategies": {
+        "croissance_momentum": {
+          "adequation_pct": 83.3,
+          "criteres": [
+            {
+              "critere": "RSI",
+              "satisfait": true
+            },
+            {
+              "critere": "PERFORMANCE_1_AN",
+              "satisfait": true
+            },
+            {
+              "critere": "ADX",
+              "satisfait": true
+            },
+            {
+              "critere": "COURS_MM200",
+              "satisfait": true
+            },
+            {
+              "critere": "MACD",
+              "satisfait": false
+            },
+            {
+              "critere": "CROISSANCE_CA",
+              "satisfait": true
+            }
+          ],
+          "criteres_tous_satisfaits": false
+        },
+        "value_rebond": {
+          "adequation_pct": 40.0,
+          "criteres": [
+            {
+              "critere": "RSI",
+              "satisfait": false
+            },
+            {
+              "critere": "PER_PREVISIONNEL",
+              "satisfait": true
+            },
+            {
+              "critere": "FCF_YIELD",
+              "satisfait": true
+            },
+            {
+              "critere": "PROXIMITE_MM50",
+              "satisfait": false
+            },
+            {
+              "critere": "MACD",
+              "satisfait": false
+            }
+          ],
+          "criteres_tous_satisfaits": false
+        },
+        "cassure": {
+          "adequation_pct": 40.0,
+          "criteres": [
+            {
+              "critere": "RSI",
+              "satisfait": true
+            },
+            {
+              "critere": "ADX",
+              "satisfait": true
+            },
+            {
+              "critere": "VOLUME_RELATIF",
+              "satisfait": false
+            },
+            {
+              "critere": "CASSURE_HAUT20",
+              "satisfait": false
+            },
+            {
+              "critere": "MACD",
+              "satisfait": false
+            }
+          ],
+          "criteres_tous_satisfaits": false
+        }
+      },
+      "admissible_recherche": true,
+      "exclusions_recherche": [],
+      "plan_exploratoire_v73": {
+        "support_candidat": 182.12,
+        "resistance_cible": 200.0,
+        "stop_invalidation_candidat": 181.1819,
+        "quantite_theorique": null
+      },
+      "blocages_achat": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_SOURCE_INDEPENDANTE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU",
+        "SPREAD_NON_VERIFIE",
+        "TTF_INDETERMINEE"
       ],
       "statut": "SURVEILLANCE",
       "achat_autorise": false
@@ -2203,53 +2189,51 @@
       ],
       "surveillance": [
         {
-          "ticker": "PUB.PA",
+          "ticker": "GTT.PA",
           "date_seance": "2026-12-01",
-          "secteur": "Communication Services",
-          "score_v83": 80.8,
-          "score_global_v86_100": 80.37,
-          "score_fondamental_prudent_100": 94.83,
-          "score_technique_100": 62.0,
+          "secteur": "Energy",
+          "score_v83": 81.2,
+          "score_global_v86_100": 79.27,
+          "score_fondamental_prudent_100": 78.83,
+          "score_technique_100": 68.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
-            "qualite_actuelle": 100.0,
-            "qualite_pluriannuelle": 100.0,
-            "valorisation_sectorielle": 74.13,
+            "qualite_actuelle": 85.0,
+            "qualite_pluriannuelle": 80.0,
+            "valorisation_sectorielle": 46.67,
             "solidite": 100
           },
           "comparaison_sectorielle": {
-            "nb_societes": 10,
-            "per_percentile": 78.6,
-            "roic_percentile": 93.8,
-            "fcf_yield_percentile": 50.0
+            "nb_societes": 6,
+            "per_percentile": 8.3,
+            "roic_percentile": 90.0,
+            "fcf_yield_percentile": 41.7
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 4,
             "date_dernier_exercice": "2025-12-31",
-            "croissance_ca_cagr_3ans_pct": 7.02,
-            "roic_pct": 14.88,
-            "marge_fcf_pct": 15.48,
+            "croissance_ca_cagr_3ans_pct": 37.74,
+            "roic_pct": 181.11,
+            "marge_fcf_pct": 47.68,
             "fcf_positif_3ans": true,
-            "dette_nette": 1461000000.0,
-            "dette_nette_sur_ebit": 0.5990159901599016,
-            "piotroski_f_score": null,
+            "dette_nette": -220800000.0,
+            "dette_nette_sur_ebit": -0.4235564933819298,
+            "piotroski_f_score": 4,
             "piotroski_criteres": {
               "roa_positive": true,
               "cfo_positive": true,
               "roa_increase": false,
               "cfo_over_net_income": true,
               "leverage_decrease": false,
-              "current_ratio_increase": true,
+              "current_ratio_increase": false,
               "no_dilution": false,
-              "gross_margin_increase": null,
-              "asset_turnover_increase": true
+              "gross_margin_increase": true,
+              "asset_turnover_increase": false
             },
-            "piotroski_couverture": 8,
+            "piotroski_couverture": 9,
             "altman_z_score": null
           },
-          "donnees_manquantes": [
-            "piotroski_f_score"
-          ],
+          "donnees_manquantes": [],
           "fraicheur_comptes": "A_JOUR",
           "strategies": {
             "croissance_momentum": {
@@ -2265,19 +2249,19 @@
                 },
                 {
                   "critere": "ADX",
-                  "satisfait": false
+                  "satisfait": true
                 },
                 {
                   "critere": "COURS_MM200",
-                  "satisfait": true
-                },
-                {
-                  "critere": "MACD",
                   "satisfait": false
                 },
                 {
-                  "critere": "CROISSANCE_CA",
+                  "critere": "MACD",
                   "satisfait": true
+                },
+                {
+                  "critere": "CROISSANCE_CA",
+                  "satisfait": false
                 }
               ],
               "criteres_tous_satisfaits": false
@@ -2287,7 +2271,7 @@
               "criteres": [
                 {
                   "critere": "RSI",
-                  "satisfait": true
+                  "satisfait": false
                 },
                 {
                   "critere": "PER_PREVISIONNEL",
@@ -2303,13 +2287,13 @@
                 },
                 {
                   "critere": "MACD",
-                  "satisfait": false
+                  "satisfait": true
                 }
               ],
               "criteres_tous_satisfaits": false
             },
             "cassure": {
-              "adequation_pct": 40.0,
+              "adequation_pct": 100.0,
               "criteres": [
                 {
                   "critere": "RSI",
@@ -2317,7 +2301,7 @@
                 },
                 {
                   "critere": "ADX",
-                  "satisfait": false
+                  "satisfait": true
                 },
                 {
                   "critere": "VOLUME_RELATIF",
@@ -2325,35 +2309,23 @@
                 },
                 {
                   "critere": "CASSURE_HAUT20",
-                  "satisfait": false
+                  "satisfait": true
                 },
                 {
                   "critere": "MACD",
-                  "satisfait": false
+                  "satisfait": true
                 }
               ],
-              "criteres_tous_satisfaits": false
+              "criteres_tous_satisfaits": true
             }
           },
           "admissible_recherche": true,
           "exclusions_recherche": [],
           "plan_exploratoire_v73": {
-            "prix_signal_non_executable": 101.85,
-            "support_candidat": 100.1938,
-            "invalidation_justification": "Sous support/moyenne mobile candidate avec marge de volatilite; confirmation graphique requise",
-            "stop_invalidation_candidat": 99.8375,
-            "resistance_cible": 106.45,
-            "objectif_justification": "Premiere resistance historique (20/55 seances) au-dessus du cours",
-            "atr14": 1.7815,
-            "ratio_gain_risque_net_estime": 0.98,
-            "quantite_theorique_max": 6,
-            "risque_total_eur_estime": 19.97,
-            "gain_potentiel_eur_estime": 19.53,
-            "capital_avec_frais_et_ttf_eur_estime": 616.3,
-            "courtages_aller_retour_eur_estimes": 4.37,
-            "ttf_achat_eur_estimee": 2.45,
-            "hypothese_slippage_pct_par_cote": 0.1,
-            "risque_non_garanti": "Gaps, spread reel, fiscalite, frais minimums et execution peuvent modifier la perte"
+            "support_candidat": 185.395,
+            "resistance_cible": 227.0,
+            "stop_invalidation_candidat": 184.509,
+            "quantite_theorique": null
           },
           "blocages_achat": [
             "CAPITAL_DISPONIBLE_INCONNU",
@@ -2361,9 +2333,9 @@
             "PAS_DE_SECONDE_SOURCE",
             "PAS_DE_SOURCE_INDEPENDANTE",
             "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-            "RATIO_GAIN_RISQUE_INSUFFISANT",
             "RISQUE_CUMULE_INCONNU",
-            "SPREAD_NON_VERIFIE"
+            "SPREAD_NON_VERIFIE",
+            "TTF_INDETERMINEE"
           ],
           "statut": "SURVEILLANCE",
           "achat_autorise": false
@@ -4059,10 +4031,10 @@
         "prix_signal_non_executable": 192.04,
         "support_candidat": 190.223,
         "invalidation_justification": "Sous support/moyenne mobile candidate avec marge de volatilite; confirmation graphique requise",
-        "stop_invalidation_candidat": 189.6995,
+        "stop_invalidation_candidat": 189.6989,
         "resistance_cible": 194.7,
         "objectif_justification": "Premiere resistance historique (20/55 seances) au-dessus du cours",
-        "atr14": 2.6174,
+        "atr14": 2.6203,
         "ratio_gain_risque_net_estime": 0.03,
         "quantite_theorique_max": 4,
         "risque_total_eur_estime": 19.31,
@@ -4885,19 +4857,19 @@
       "date_seance": "2026-12-01",
       "secteur": "Basic Materials",
       "score_v83": 48.0,
-      "score_global_v86_100": 38.59,
-      "score_fondamental_prudent_100": 34.64,
+      "score_global_v86_100": 39.04,
+      "score_fondamental_prudent_100": 35.64,
       "score_technique_100": 20.0,
       "couverture_score_pct": 90.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 60.0,
         "qualite_pluriannuelle": 25.0,
-        "valorisation_sectorielle": 64.95,
+        "valorisation_sectorielle": 70.5,
         "solidite": null
       },
       "comparaison_sectorielle": {
         "nb_societes": 9,
-        "per_percentile": 61.1,
+        "per_percentile": 72.2,
         "roic_percentile": null,
         "fcf_yield_percentile": 68.8
       },
@@ -6293,21 +6265,21 @@
       "date_seance": "2026-12-01",
       "secteur": "Communication Services",
       "score_v83": 31.2,
-      "score_global_v86_100": 44.08,
-      "score_fondamental_prudent_100": 46.17,
+      "score_global_v86_100": 44.14,
+      "score_fondamental_prudent_100": 46.31,
       "score_technique_100": 38.0,
       "couverture_score_pct": 100.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 15.0,
         "qualite_pluriannuelle": 60.0,
-        "valorisation_sectorielle": 18.33,
+        "valorisation_sectorielle": 19.03,
         "solidite": 100
       },
       "comparaison_sectorielle": {
         "nb_societes": 10,
         "per_percentile": 7.1,
         "roic_percentile": 31.2,
-        "fcf_yield_percentile": 16.7
+        "fcf_yield_percentile": 18.8
       },
       "indicateurs_pluriannuels": {
         "exercices_disponibles": 5,
@@ -8027,21 +7999,21 @@
       "date_seance": "2026-12-01",
       "secteur": "Communication Services",
       "score_v83": 89.46,
-      "score_global_v86_100": 74.72,
-      "score_fondamental_prudent_100": 65.25,
+      "score_global_v86_100": 74.57,
+      "score_fondamental_prudent_100": 64.92,
       "score_technique_100": 82.0,
       "couverture_score_pct": 100.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 100.0,
         "qualite_pluriannuelle": 80.0,
-        "valorisation_sectorielle": 46.23,
+        "valorisation_sectorielle": 44.6,
         "solidite": 10
       },
       "comparaison_sectorielle": {
         "nb_societes": 10,
         "per_percentile": 21.4,
         "roic_percentile": 56.2,
-        "fcf_yield_percentile": 61.1
+        "fcf_yield_percentile": 56.2
       },
       "indicateurs_pluriannuels": {
         "exercices_disponibles": 5,
@@ -10089,22 +10061,22 @@
       "ticker": "ETL.PA",
       "date_seance": "2026-12-01",
       "secteur": "Communication Services",
-      "score_v83": 51.2,
-      "score_global_v86_100": 45.31,
-      "score_fondamental_prudent_100": 27.79,
-      "score_technique_100": 48.0,
+      "score_v83": 47.2,
+      "score_global_v86_100": 41.76,
+      "score_fondamental_prudent_100": 27.68,
+      "score_technique_100": 38.0,
       "couverture_score_pct": 90.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 40.0,
         "qualite_pluriannuelle": 0.0,
-        "valorisation_sectorielle": 94.4,
+        "valorisation_sectorielle": 93.8,
         "solidite": null
       },
       "comparaison_sectorielle": {
         "nb_societes": 10,
         "per_percentile": null,
         "roic_percentile": null,
-        "fcf_yield_percentile": 94.4
+        "fcf_yield_percentile": 93.8
       },
       "indicateurs_pluriannuels": {
         "exercices_disponibles": 4,
@@ -13492,7 +13464,7 @@
       "plan_exploratoire_v73": {
         "support_candidat": 9.8885,
         "resistance_cible": 10.16,
-        "stop_invalidation_candidat": 9.8552,
+        "stop_invalidation_candidat": 9.8553,
         "quantite_theorique": null
       },
       "blocages_achat": [
@@ -13992,21 +13964,21 @@
       "date_seance": "2026-12-01",
       "secteur": "Communication Services",
       "score_v83": 59.2,
-      "score_global_v86_100": 61.31,
-      "score_fondamental_prudent_100": 61.13,
+      "score_global_v86_100": 61.41,
+      "score_fondamental_prudent_100": 61.36,
       "score_technique_100": 68.0,
       "couverture_score_pct": 100.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 55.0,
         "qualite_pluriannuelle": 40.0,
-        "valorisation_sectorielle": 63.17,
+        "valorisation_sectorielle": 64.3,
         "solidite": 100
       },
       "comparaison_sectorielle": {
         "nb_societes": 10,
         "per_percentile": 92.9,
         "roic_percentile": 68.8,
-        "fcf_yield_percentile": 27.8
+        "fcf_yield_percentile": 31.2
       },
       "indicateurs_pluriannuels": {
         "exercices_disponibles": 5,
@@ -15242,21 +15214,21 @@
       "date_seance": "2026-12-01",
       "secteur": "Communication Services",
       "score_v83": 72.0,
-      "score_global_v86_100": 62.81,
-      "score_fondamental_prudent_100": 74.02,
+      "score_global_v86_100": 62.71,
+      "score_fondamental_prudent_100": 73.79,
       "score_technique_100": 50.0,
       "couverture_score_pct": 100.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 100.0,
         "qualite_pluriannuelle": 40.0,
-        "valorisation_sectorielle": 60.1,
+        "valorisation_sectorielle": 58.97,
         "solidite": 100
       },
       "comparaison_sectorielle": {
         "nb_societes": 10,
         "per_percentile": 64.3,
         "roic_percentile": 43.8,
-        "fcf_yield_percentile": 72.2
+        "fcf_yield_percentile": 68.8
       },
       "indicateurs_pluriannuels": {
         "exercices_disponibles": 5,
@@ -15560,22 +15532,22 @@
       "ticker": "PUB.PA",
       "date_seance": "2026-12-01",
       "secteur": "Communication Services",
-      "score_v83": 80.8,
-      "score_global_v86_100": 80.37,
-      "score_fondamental_prudent_100": 94.83,
+      "score_v83": 78.14,
+      "score_global_v86_100": 73.33,
+      "score_fondamental_prudent_100": 85.08,
       "score_technique_100": 62.0,
-      "couverture_score_pct": 100.0,
+      "couverture_score_pct": 87.5,
       "composantes_fondamentales": {
         "qualite_actuelle": 100.0,
         "qualite_pluriannuelle": 100.0,
-        "valorisation_sectorielle": 74.13,
+        "valorisation_sectorielle": 86.2,
         "solidite": 100
       },
       "comparaison_sectorielle": {
         "nb_societes": 10,
         "per_percentile": 78.6,
         "roic_percentile": 93.8,
-        "fcf_yield_percentile": 50.0
+        "fcf_yield_percentile": null
       },
       "indicateurs_pluriannuels": {
         "exercices_disponibles": 4,
@@ -15637,7 +15609,7 @@
           "criteres_tous_satisfaits": false
         },
         "value_rebond": {
-          "adequation_pct": 80.0,
+          "adequation_pct": 60.0,
           "criteres": [
             {
               "critere": "RSI",
@@ -15649,7 +15621,7 @@
             },
             {
               "critere": "FCF_YIELD",
-              "satisfait": true
+              "satisfait": false
             },
             {
               "critere": "PROXIMITE_MM50",
@@ -16809,7 +16781,7 @@
       "plan_exploratoire_v73": {
         "support_candidat": 31.69,
         "resistance_cible": 37.22,
-        "stop_invalidation_candidat": 31.479,
+        "stop_invalidation_candidat": 31.4789,
         "quantite_theorique": null
       },
       "blocages_achat": [
@@ -19483,21 +19455,21 @@
       "date_seance": "2026-12-01",
       "secteur": "Communication Services",
       "score_v83": 46.0,
-      "score_global_v86_100": 54.28,
-      "score_fondamental_prudent_100": 62.84,
+      "score_global_v86_100": 54.43,
+      "score_fondamental_prudent_100": 63.17,
       "score_technique_100": 40.0,
       "couverture_score_pct": 100.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 45.0,
         "qualite_pluriannuelle": 60.0,
-        "valorisation_sectorielle": 56.7,
+        "valorisation_sectorielle": 58.33,
         "solidite": 100
       },
       "comparaison_sectorielle": {
         "nb_societes": 10,
         "per_percentile": 50.0,
         "roic_percentile": 81.2,
-        "fcf_yield_percentile": 38.9
+        "fcf_yield_percentile": 43.8
       },
       "indicateurs_pluriannuels": {
         "exercices_disponibles": 5,
@@ -19958,21 +19930,21 @@
       "date_seance": "2026-12-01",
       "secteur": "Communication Services",
       "score_v83": 28.0,
-      "score_global_v86_100": 23.11,
-      "score_fondamental_prudent_100": 25.79,
+      "score_global_v86_100": 22.94,
+      "score_fondamental_prudent_100": 25.42,
       "score_technique_100": 10.0,
       "couverture_score_pct": 90.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 40.0,
         "qualite_pluriannuelle": 0.0,
-        "valorisation_sectorielle": 83.3,
+        "valorisation_sectorielle": 81.2,
         "solidite": null
       },
       "comparaison_sectorielle": {
         "nb_societes": 10,
         "per_percentile": null,
         "roic_percentile": null,
-        "fcf_yield_percentile": 83.3
+        "fcf_yield_percentile": 81.2
       },
       "indicateurs_pluriannuels": {
         "exercices_disponibles": 4,
@@ -20882,21 +20854,21 @@
       "date_seance": "2026-12-01",
       "secteur": "Communication Services",
       "score_v83": 27.2,
-      "score_global_v86_100": 23.7,
-      "score_fondamental_prudent_100": 12.01,
+      "score_global_v86_100": 23.72,
+      "score_fondamental_prudent_100": 12.05,
       "score_technique_100": 18.0,
       "couverture_score_pct": 100.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 20.0,
         "qualite_pluriannuelle": 0.0,
-        "valorisation_sectorielle": 20.03,
+        "valorisation_sectorielle": 20.23,
         "solidite": 10
       },
       "comparaison_sectorielle": {
         "nb_societes": 10,
         "per_percentile": 35.7,
         "roic_percentile": 18.8,
-        "fcf_yield_percentile": 5.6
+        "fcf_yield_percentile": 6.2
       },
       "indicateurs_pluriannuels": {
         "exercices_disponibles": 5,
@@ -21037,19 +21009,19 @@
       "date_seance": "2026-12-01",
       "secteur": "Basic Materials",
       "score_v83": 54.0,
-      "score_global_v86_100": 57.88,
-      "score_fondamental_prudent_100": 86.4,
+      "score_global_v86_100": 57.55,
+      "score_fondamental_prudent_100": 85.66,
       "score_technique_100": 20.0,
       "couverture_score_pct": 100.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 85.0,
         "qualite_pluriannuelle": 80.0,
-        "valorisation_sectorielle": 84.5,
+        "valorisation_sectorielle": 80.8,
         "solidite": 100
       },
       "comparaison_sectorielle": {
         "nb_societes": 9,
-        "per_percentile": 72.2,
+        "per_percentile": 61.1,
         "roic_percentile": 87.5,
         "fcf_yield_percentile": 93.8
       },
@@ -21168,7 +21140,7 @@
       "plan_exploratoire_v73": {
         "support_candidat": 14.44,
         "resistance_cible": 19.8,
-        "stop_invalidation_candidat": 14.3036,
+        "stop_invalidation_candidat": 14.3037,
         "quantite_theorique": null
       },
       "blocages_achat": [

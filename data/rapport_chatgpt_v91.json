@@ -1,15 +1,15 @@
 {
   "schema_version": "9.1",
-  "genere_utc": "2026-12-01T19:48:50.028546+00:00",
-  "source_v86": "2026-12-01T19:48:49.891918+00:00",
-  "source_catalyseurs": "2026-12-01T19:48:49.989680+00:00",
+  "genere_utc": "2026-12-01T21:06:41.518030+00:00",
+  "source_v86": "2026-12-01T21:06:41.401984+00:00",
+  "source_catalyseurs": "2026-12-01T21:06:41.486111+00:00",
   "top_5_global": [
     {
       "ticker": "LI.PA",
       "secteur": "Immobilier",
       "score_v86_100": 85.95,
       "valorisation": {
-        "per_previsionnel": 13.135983,
+        "per_previsionnel": 13.138374,
         "ev_ebitda": 18.074,
         "fcf_yield_pct": 29.9,
         "roic_pct": 10.3,
@@ -45,7 +45,7 @@
       "secteur": "Industrials",
       "score_v86_100": 80.65,
       "valorisation": {
-        "per_previsionnel": 20.01491,
+        "per_previsionnel": 20.067076,
         "ev_ebitda": 13.324,
         "fcf_yield_pct": -0.09,
         "roic_pct": 19.18,
@@ -72,42 +72,6 @@
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE",
         "TTF_INDETERMINEE"
-      ],
-      "statut": "SURVEILLANCE",
-      "achat_autorise": false
-    },
-    {
-      "ticker": "PUB.PA",
-      "secteur": "Communication Services",
-      "score_v86_100": 80.37,
-      "valorisation": {
-        "per_previsionnel": 11.800774,
-        "ev_ebitda": 9.777,
-        "fcf_yield_pct": 7.94,
-        "roic_pct": 14.88,
-        "per_percentile_sectoriel": 78.6,
-        "roic_percentile_sectoriel": 93.8,
-        "nb_comparables": 10,
-        "interpretation": "DECOTE_RELATIVE_INDICATIVE",
-        "limite": "Comparaison sectorielle Yahoo indicative; pas de multiple historique verifie"
-      },
-      "catalyseurs": [],
-      "catalyseur_documente": false,
-      "objectif_unique_indicatif": 106.45,
-      "stop_candidat": 99.1777,
-      "ratio_gain_risque_brut_informatif": 1.72,
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "CATALYSEUR_ABSENT",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_SOURCE_INDEPENDANTE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "PEA_TTF_SPREAD_ET_SOURCE_A_CONTROLER",
-        "RATIO_GAIN_RISQUE_INSUFFISANT",
-        "REGISTRE_POSITIONS_NON_CONFIRME",
-        "RISQUE_CUMULE_INCONNU",
-        "SPREAD_NON_VERIFIE"
       ],
       "statut": "SURVEILLANCE",
       "achat_autorise": false
@@ -180,6 +144,42 @@
         "REGISTRE_POSITIONS_NON_CONFIRME",
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE"
+      ],
+      "statut": "SURVEILLANCE",
+      "achat_autorise": false
+    },
+    {
+      "ticker": "SOP.PA",
+      "secteur": "Technology",
+      "score_v86_100": 78.41,
+      "valorisation": {
+        "per_previsionnel": 9.581013,
+        "ev_ebitda": 8.716,
+        "fcf_yield_pct": 11.38,
+        "roic_pct": 12.41,
+        "per_percentile_sectoriel": 65.0,
+        "roic_percentile_sectoriel": 75.0,
+        "nb_comparables": 10,
+        "interpretation": "VALORISATION_INTERMEDIAIRE",
+        "limite": "Comparaison sectorielle Yahoo indicative; pas de multiple historique verifie"
+      },
+      "catalyseurs": [],
+      "catalyseur_documente": false,
+      "objectif_unique_indicatif": 200.0,
+      "stop_candidat": 181.1819,
+      "ratio_gain_risque_brut_informatif": 0.65,
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "CATALYSEUR_ABSENT",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_SOURCE_INDEPENDANTE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "PEA_TTF_SPREAD_ET_SOURCE_A_CONTROLER",
+        "REGISTRE_POSITIONS_NON_CONFIRME",
+        "RISQUE_CUMULE_INCONNU",
+        "SPREAD_NON_VERIFIE",
+        "TTF_INDETERMINEE"
       ],
       "statut": "SURVEILLANCE",
       "achat_autorise": false
@@ -193,7 +193,7 @@
       "secteur": "Immobilier",
       "score_v86_100": 85.95,
       "valorisation": {
-        "per_previsionnel": 13.135983,
+        "per_previsionnel": 13.138374,
         "ev_ebitda": 18.074,
         "fcf_yield_pct": 29.9,
         "roic_pct": 10.3,
@@ -229,7 +229,7 @@
       "secteur": "Industrials",
       "score_v86_100": 80.65,
       "valorisation": {
-        "per_previsionnel": 20.01491,
+        "per_previsionnel": 20.067076,
         "ev_ebitda": 13.324,
         "fcf_yield_pct": -0.09,
         "roic_pct": 19.18,
@@ -256,42 +256,6 @@
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE",
         "TTF_INDETERMINEE"
-      ],
-      "statut": "SURVEILLANCE",
-      "achat_autorise": false
-    },
-    {
-      "ticker": "PUB.PA",
-      "secteur": "Communication Services",
-      "score_v86_100": 80.37,
-      "valorisation": {
-        "per_previsionnel": 11.800774,
-        "ev_ebitda": 9.777,
-        "fcf_yield_pct": 7.94,
-        "roic_pct": 14.88,
-        "per_percentile_sectoriel": 78.6,
-        "roic_percentile_sectoriel": 93.8,
-        "nb_comparables": 10,
-        "interpretation": "DECOTE_RELATIVE_INDICATIVE",
-        "limite": "Comparaison sectorielle Yahoo indicative; pas de multiple historique verifie"
-      },
-      "catalyseurs": [],
-      "catalyseur_documente": false,
-      "objectif_unique_indicatif": 106.45,
-      "stop_candidat": 99.1777,
-      "ratio_gain_risque_brut_informatif": 1.72,
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "CATALYSEUR_ABSENT",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_SOURCE_INDEPENDANTE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "PEA_TTF_SPREAD_ET_SOURCE_A_CONTROLER",
-        "RATIO_GAIN_RISQUE_INSUFFISANT",
-        "REGISTRE_POSITIONS_NON_CONFIRME",
-        "RISQUE_CUMULE_INCONNU",
-        "SPREAD_NON_VERIFIE"
       ],
       "statut": "SURVEILLANCE",
       "achat_autorise": false
@@ -364,6 +328,42 @@
         "REGISTRE_POSITIONS_NON_CONFIRME",
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE"
+      ],
+      "statut": "SURVEILLANCE",
+      "achat_autorise": false
+    },
+    {
+      "ticker": "SOP.PA",
+      "secteur": "Technology",
+      "score_v86_100": 78.41,
+      "valorisation": {
+        "per_previsionnel": 9.581013,
+        "ev_ebitda": 8.716,
+        "fcf_yield_pct": 11.38,
+        "roic_pct": 12.41,
+        "per_percentile_sectoriel": 65.0,
+        "roic_percentile_sectoriel": 75.0,
+        "nb_comparables": 10,
+        "interpretation": "VALORISATION_INTERMEDIAIRE",
+        "limite": "Comparaison sectorielle Yahoo indicative; pas de multiple historique verifie"
+      },
+      "catalyseurs": [],
+      "catalyseur_documente": false,
+      "objectif_unique_indicatif": 200.0,
+      "stop_candidat": 181.1819,
+      "ratio_gain_risque_brut_informatif": 0.65,
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "CATALYSEUR_ABSENT",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_SOURCE_INDEPENDANTE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "PEA_TTF_SPREAD_ET_SOURCE_A_CONTROLER",
+        "REGISTRE_POSITIONS_NON_CONFIRME",
+        "RISQUE_CUMULE_INCONNU",
+        "SPREAD_NON_VERIFIE",
+        "TTF_INDETERMINEE"
       ],
       "statut": "SURVEILLANCE",
       "achat_autorise": false

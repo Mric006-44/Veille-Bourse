@@ -1,8 +1,8 @@
 {
   "schema_version": "7.0",
-  "genere_utc": "2026-12-01T19:48:04.355296+00:00",
-  "source_v4": "2026-12-01T19:48:02.741498+00:00",
-  "source_audit_v63": "2026-12-01T19:48:04.227351+00:00",
+  "genere_utc": "2026-12-01T21:05:25.338345+00:00",
+  "source_v4": "2026-12-01T21:05:23.946213+00:00",
+  "source_audit_v63": "2026-12-01T21:05:25.226348+00:00",
   "compteurs": {
     "titres_analyses": 121,
     "dossiers_a_etudier": 12,
@@ -12,7 +12,7 @@
       "CASSURE": 2,
       "TENDANCE": 5
     },
-    "changements_detectes": 0
+    "changements_detectes": 1
   },
   "top_dossiers_a_approfondir": [
     {
@@ -161,7 +161,15 @@
       "autorise_signal_achat": false
     }
   ],
-  "changements_depuis_rapport_precedent": [],
+  "changements_depuis_rapport_precedent": [
+    {
+      "ticker": "ETL.PA",
+      "score_precedent": 48,
+      "score_actuel": 38,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    }
+  ],
   "avertissement": "EXPLORATOIRE. Source Yahoo non independamment validee. Aucun ordre ni signal achat autorise. Les scores ne sont pas predictifs.",
   "achats_autorises": 0
 }
