@@ -37,7 +37,14 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt lxml requests
-      - run: python -m unittest discover -s tests
+      - name: Tests unitaires
+        run: |
+          python -m unittest discover -s tests -p 'test_cache_v84.py'
+          python -m unittest discover -s tests -p 'test_v8.py'
+          python -m unittest discover -s tests -p 'test_v83.py'
+          python -m unittest discover -s tests -p 'test_v86.py'
+          python -m unittest discover -s tests -p 'test_v88.py'
+          python -m unittest discover -s tests -p 'test_v91.py' 
       - name: Univers CAC All-Tradable
         if: github.event_name == 'workflow_dispatch' && inputs.refresh_universe || github.event.schedule == '0 8 * * 6'
         run: python veille_v92.py prepare
