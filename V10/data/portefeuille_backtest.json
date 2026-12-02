@@ -1,6 +1,6 @@
 {
   "schema_version": "6.1",
-  "generated_utc": "2026-10-30T22:19:03.903623+00:00",
+  "generated_utc": "2026-12-02T20:16:57.121241+00:00",
   "source": "Yahoo Finance, historiques OHLC ajustes selon ratio Adj Close/Close (approximation)",
   "configuration": {
     "initial_capital_eur": 5000,
@@ -22,7 +22,7 @@
     ],
     "test_fraction": 0.4
   },
-  "universe_count": 120,
+  "universe_count": 122,
   "included_count": 109,
   "excluded": {
     "ABVX.PA": "Gap extreme persistant sur cours ajustes : verification requise",
@@ -31,7 +31,9 @@
     "CLARI.PA": "Gap extreme persistant sur cours ajustes : verification requise",
     "DBV.PA": "Gap extreme persistant sur cours ajustes : verification requise",
     "EMEIS.PA": "Gap extreme persistant sur cours ajustes : verification requise",
+    "ERA.PA": "Gap extreme persistant sur cours ajustes : verification requise",
     "ETL.PA": "Gap extreme persistant sur cours ajustes : verification requise",
+    "GPEA.PA": "Historique trop court ou dates dupliquees",
     "NANO.PA": "Gap extreme persistant sur cours ajustes : verification requise",
     "VIV.PA": "Gap extreme persistant sur cours ajustes : verification requise",
     "VU.PA": "Gap extreme persistant sur cours ajustes : verification requise",
@@ -39,39 +41,39 @@
   },
   "portfolio": {
     "start_date": "2024-06-07",
-    "end_date": "2026-10-30",
-    "split_date": "2025-11-13",
+    "end_date": "2026-12-02",
+    "split_date": "2025-11-28",
     "metrics": {
       "total": {
-        "trades": 275,
-        "win_rate_pct": 36.0,
-        "net_pnl_eur": -362.3,
-        "profit_factor": 0.791,
-        "avg_pnl_eur": -1.32,
-        "max_drawdown_pct_mark_to_market": -8.1,
-        "return_pct_on_initial_capital": -7.25,
+        "trades": 295,
+        "win_rate_pct": 37.29,
+        "net_pnl_eur": -459.57,
+        "profit_factor": 0.757,
+        "avg_pnl_eur": -1.56,
+        "max_drawdown_pct_mark_to_market": -10.62,
+        "return_pct_on_initial_capital": -9.19,
         "max_simultaneous_stop_risk_eur": 60.0
       },
       "chronological_test": {
-        "trades": 164,
-        "win_rate_pct": 35.37,
-        "net_pnl_eur": -185.23,
-        "profit_factor": 0.816,
-        "avg_pnl_eur": -1.13
+        "trades": 176,
+        "win_rate_pct": 35.8,
+        "net_pnl_eur": -336.46,
+        "profit_factor": 0.704,
+        "avg_pnl_eur": -1.91
       }
     },
     "by_strategy": {
       "CASSURE": {
-        "trades": 183,
-        "net_pnl_eur": -355.59
+        "trades": 189,
+        "net_pnl_eur": -498.75
       },
       "TENDANCE": {
-        "trades": 77,
-        "net_pnl_eur": -95.81
+        "trades": 88,
+        "net_pnl_eur": 29.94
       },
       "REBOND_POTENTIEL": {
-        "trades": 15,
-        "net_pnl_eur": 89.1
+        "trades": 18,
+        "net_pnl_eur": 9.24
       }
     },
     "benchmark": {
@@ -80,9 +82,9 @@
     },
     "rejections": {
       "capital": 0,
-      "risk": 226,
-      "qty_zero": 1,
-      "positions": 7196
+      "risk": 391,
+      "qty_zero": 0,
+      "positions": 7302
     },
     "trades": [
       {
@@ -163,11 +165,11 @@
         "entry_date": "2025-04-04",
         "exit_date": "2025-04-04",
         "quantity": 2,
-        "entry": 11.4928,
-        "exit": 11.2512,
+        "entry": 11.268,
+        "exit": 11.0311,
         "reason": "STOP",
-        "risk_theoretical_eur": 0.64,
-        "pnl_eur": -0.64
+        "risk_theoretical_eur": 0.63,
+        "pnl_eur": -0.63
       },
       {
         "ticker": "SAVE.PA",
@@ -199,11 +201,11 @@
         "entry_date": "2025-04-07",
         "exit_date": "2025-04-07",
         "quantity": 20,
-        "entry": 10.7777,
-        "exit": 10.5123,
+        "entry": 10.5669,
+        "exit": 10.3066,
         "reason": "STOP",
-        "risk_theoretical_eur": 6.8,
-        "pnl_eur": -6.8
+        "risk_theoretical_eur": 6.67,
+        "pnl_eur": -6.67
       },
       {
         "ticker": "ENX.PA",
@@ -259,10 +261,10 @@
         "entry_date": "2025-04-16",
         "exit_date": "2025-05-02",
         "quantity": 1,
-        "entry": 11.5344,
-        "exit": 11.6725,
+        "entry": 11.3087,
+        "exit": 11.4441,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 0.43,
+        "risk_theoretical_eur": 0.42,
         "pnl_eur": 0.06
       },
       {
@@ -630,12 +632,12 @@
         "strategy": "CASSURE",
         "entry_date": "2025-07-02",
         "exit_date": "2025-07-07",
-        "quantity": 48,
-        "entry": 12.7342,
-        "exit": 12.4715,
+        "quantity": 49,
+        "entry": 12.4851,
+        "exit": 12.2275,
         "reason": "STOP",
-        "risk_theoretical_eur": 16.85,
-        "pnl_eur": -16.84
+        "risk_theoretical_eur": 16.86,
+        "pnl_eur": -16.86
       },
       {
         "ticker": "ATE.PA",
@@ -726,24 +728,24 @@
         "strategy": "CASSURE",
         "entry_date": "2025-07-23",
         "exit_date": "2025-07-25",
-        "quantity": 15,
-        "entry": 26.8028,
-        "exit": 25.7112,
+        "quantity": 14,
+        "entry": 26.4203,
+        "exit": 25.3443,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.13,
-        "pnl_eur": -19.13
+        "risk_theoretical_eur": 17.6,
+        "pnl_eur": -17.6
       },
       {
         "ticker": "CA.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-07-28",
         "exit_date": "2025-07-28",
-        "quantity": 44,
+        "quantity": 41,
         "entry": 12.1525,
         "exit": 11.7878,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.74,
-        "pnl_eur": -19.73
+        "risk_theoretical_eur": 18.39,
+        "pnl_eur": -18.39
       },
       {
         "ticker": "AC.PA",
@@ -763,23 +765,23 @@
         "entry_date": "2025-07-21",
         "exit_date": "2025-07-31",
         "quantity": 1,
-        "entry": 87.6136,
-        "exit": 81.6062,
+        "entry": 85.0545,
+        "exit": 79.2225,
         "reason": "GAP_BELOW_STOP",
-        "risk_theoretical_eur": 2.21,
-        "pnl_eur": -6.6
+        "risk_theoretical_eur": 2.15,
+        "pnl_eur": -6.41
       },
       {
-        "ticker": "ERA.PA",
+        "ticker": "SCR.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-07-22",
         "exit_date": "2025-07-31",
-        "quantity": 7,
-        "entry": 54.3543,
-        "exit": 49.95,
+        "quantity": 21,
+        "entry": 27.836,
+        "exit": 26.4656,
         "reason": "GAP_BELOW_STOP",
-        "risk_theoretical_eur": 18.15,
-        "pnl_eur": -33.39
+        "risk_theoretical_eur": 19.83,
+        "pnl_eur": -32.77
       },
       {
         "ticker": "MRN.PA",
@@ -798,24 +800,24 @@
         "strategy": "CASSURE",
         "entry_date": "2025-07-29",
         "exit_date": "2025-08-11",
-        "quantity": 7,
+        "quantity": 6,
         "entry": 42.9198,
         "exit": 45.6103,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 19.34,
-        "pnl_eur": 16.66
+        "risk_theoretical_eur": 16.58,
+        "pnl_eur": 14.28
       },
       {
         "ticker": "BN.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-07-31",
         "exit_date": "2025-08-13",
-        "quantity": 8,
+        "quantity": 9,
         "entry": 68.675,
         "exit": 69.0397,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 17.75,
-        "pnl_eur": -0.94
+        "risk_theoretical_eur": 19.96,
+        "pnl_eur": -1.06
       },
       {
         "ticker": "AF.PA",
@@ -830,16 +832,16 @@
         "pnl_eur": 74.11
       },
       {
-        "ticker": "TE.PA",
+        "ticker": "GLE.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-08-01",
         "exit_date": "2025-08-14",
         "quantity": 1,
-        "entry": 36.9148,
-        "exit": 39.5044,
+        "entry": 53.552,
+        "exit": 56.3339,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 1.38,
-        "pnl_eur": 2.32
+        "risk_theoretical_eur": 2.45,
+        "pnl_eur": 2.4
       },
       {
         "ticker": "MRN.PA",
@@ -919,11 +921,23 @@
         "entry_date": "2025-08-15",
         "exit_date": "2025-08-26",
         "quantity": 6,
-        "entry": 13.7659,
-        "exit": 13.3952,
+        "entry": 13.4966,
+        "exit": 13.1331,
         "reason": "GAP_BELOW_STOP",
-        "risk_theoretical_eur": 2.46,
-        "pnl_eur": -2.79
+        "risk_theoretical_eur": 2.41,
+        "pnl_eur": -2.74
+      },
+      {
+        "ticker": "MMT.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2025-08-26",
+        "exit_date": "2025-08-26",
+        "quantity": 1,
+        "entry": 12.0312,
+        "exit": 11.7721,
+        "reason": "STOP",
+        "risk_theoretical_eur": 0.34,
+        "pnl_eur": -0.34
       },
       {
         "ticker": "FRVIA.PA",
@@ -954,12 +968,12 @@
         "strategy": "TENDANCE",
         "entry_date": "2025-08-27",
         "exit_date": "2025-09-03",
-        "quantity": 6,
+        "quantity": 7,
         "entry": 13.221,
         "exit": 12.6926,
         "reason": "STOP",
-        "risk_theoretical_eur": 3.71,
-        "pnl_eur": -3.71
+        "risk_theoretical_eur": 4.33,
+        "pnl_eur": -4.33
       },
       {
         "ticker": "RNO.PA",
@@ -974,28 +988,16 @@
         "pnl_eur": -18.83
       },
       {
-        "ticker": "TFI.PA",
-        "strategy": "REBOND_POTENTIEL",
-        "entry_date": "2025-08-26",
-        "exit_date": "2025-09-08",
-        "quantity": 1,
-        "entry": 7.6563,
-        "exit": 7.8373,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 0.24,
-        "pnl_eur": 0.13
-      },
-      {
         "ticker": "VIRI.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-09-04",
         "exit_date": "2025-09-08",
-        "quantity": 2,
+        "quantity": 1,
         "entry": 60.5105,
         "exit": 56.608,
         "reason": "STOP",
-        "risk_theoretical_eur": 8.63,
-        "pnl_eur": -8.62
+        "risk_theoretical_eur": 4.31,
+        "pnl_eur": -4.31
       },
       {
         "ticker": "BN.PA",
@@ -1022,40 +1024,40 @@
         "pnl_eur": 1.89
       },
       {
+        "ticker": "IPN.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2025-08-28",
+        "exit_date": "2025-09-10",
+        "quantity": 1,
+        "entry": 116.2828,
+        "exit": 116.4459,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 4.13,
+        "pnl_eur": -0.65
+      },
+      {
         "ticker": "CAP.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-09-09",
         "exit_date": "2025-09-10",
-        "quantity": 2,
+        "quantity": 1,
         "entry": 123.1652,
         "exit": 118.8168,
         "reason": "STOP",
-        "risk_theoretical_eur": 10.39,
-        "pnl_eur": -10.39
+        "risk_theoretical_eur": 5.2,
+        "pnl_eur": -5.2
       },
       {
-        "ticker": "MMB.PA",
-        "strategy": "REBOND_POTENTIEL",
-        "entry_date": "2025-09-09",
-        "exit_date": "2025-09-11",
-        "quantity": 4,
-        "entry": 19.9854,
-        "exit": 19.6409,
-        "reason": "STOP",
-        "risk_theoretical_eur": 1.93,
-        "pnl_eur": -1.93
-      },
-      {
-        "ticker": "IPN.PA",
+        "ticker": "PUB.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-09-05",
-        "exit_date": "2025-09-16",
-        "quantity": 4,
-        "entry": 119.6505,
-        "exit": 116.2039,
-        "reason": "STOP",
-        "risk_theoretical_eur": 17.09,
-        "pnl_eur": -17.09
+        "exit_date": "2025-09-18",
+        "quantity": 6,
+        "entry": 79.2497,
+        "exit": 78.4415,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 19.28,
+        "pnl_eur": -8.16
       },
       {
         "ticker": "DSY.PA",
@@ -1094,40 +1096,28 @@
         "pnl_eur": 4.22
       },
       {
-        "ticker": "EXENS.PA",
+        "ticker": "ACA.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2025-09-11",
+        "exit_date": "2025-09-24",
+        "quantity": 7,
+        "entry": 14.7677,
+        "exit": 14.9817,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 3.78,
+        "pnl_eur": 0.77
+      },
+      {
+        "ticker": "DIM.PA",
         "strategy": "CASSURE",
-        "entry_date": "2025-09-12",
+        "entry_date": "2025-09-19",
         "exit_date": "2025-09-25",
         "quantity": 2,
-        "entry": 42.8456,
-        "exit": 42.7599,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 5.42,
-        "pnl_eur": -0.77
-      },
-      {
-        "ticker": "KER.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2025-09-17",
-        "exit_date": "2025-09-30",
-        "quantity": 1,
-        "entry": 261.2771,
-        "exit": 278.024,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 13.88,
-        "pnl_eur": 14.86
-      },
-      {
-        "ticker": "AYV.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2025-10-01",
-        "exit_date": "2025-10-06",
-        "quantity": 36,
-        "entry": 9.0846,
-        "exit": 8.7539,
+        "entry": 184.5339,
+        "exit": 176.9303,
         "reason": "STOP",
-        "risk_theoretical_eur": 14.15,
-        "pnl_eur": -14.15
+        "risk_theoretical_eur": 17.74,
+        "pnl_eur": -17.74
       },
       {
         "ticker": "APAM.AS",
@@ -1135,47 +1125,59 @@
         "entry_date": "2025-09-24",
         "exit_date": "2025-10-07",
         "quantity": 18,
-        "entry": 26.6883,
-        "exit": 29.9096,
+        "entry": 26.3075,
+        "exit": 29.4828,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 19.36,
-        "pnl_eur": 54.42
+        "risk_theoretical_eur": 19.08,
+        "pnl_eur": 53.64
       },
       {
-        "ticker": "ERA.PA",
-        "strategy": "CASSURE",
+        "ticker": "AIR.PA",
+        "strategy": "TENDANCE",
         "entry_date": "2025-09-25",
         "exit_date": "2025-10-08",
-        "quantity": 6,
-        "entry": 55.3052,
-        "exit": 59.5904,
+        "quantity": 3,
+        "entry": 189.688,
+        "exit": 201.3737,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 18.43,
-        "pnl_eur": 23.3
+        "risk_theoretical_eur": 19.72,
+        "pnl_eur": 30.95
       },
       {
-        "ticker": "FII.PA",
+        "ticker": "EXENS.PA",
         "strategy": "TENDANCE",
         "entry_date": "2025-09-25",
         "exit_date": "2025-10-08",
         "quantity": 1,
-        "entry": 46.2977,
-        "exit": 48.5849,
+        "entry": 42.0484,
+        "exit": 45.0968,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 2.64,
-        "pnl_eur": 1.96
+        "risk_theoretical_eur": 3.02,
+        "pnl_eur": 2.74
+      },
+      {
+        "ticker": "VLA.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2025-09-25",
+        "exit_date": "2025-10-08",
+        "quantity": 1,
+        "entry": 4.4124,
+        "exit": 4.7153,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 0.44,
+        "pnl_eur": 0.27
       },
       {
         "ticker": "SW.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-09-26",
         "exit_date": "2025-10-09",
-        "quantity": 3,
+        "quantity": 10,
         "entry": 51.0312,
         "exit": 50.8351,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 5.06,
-        "pnl_eur": -1.66
+        "risk_theoretical_eur": 16.88,
+        "pnl_eur": -5.53
       },
       {
         "ticker": "APAM.AS",
@@ -1183,35 +1185,35 @@
         "entry_date": "2025-10-09",
         "exit_date": "2025-10-10",
         "quantity": 12,
-        "entry": 32.0679,
-        "exit": 30.6414,
+        "entry": 31.6103,
+        "exit": 30.2041,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.75,
-        "pnl_eur": -19.75
+        "risk_theoretical_eur": 19.47,
+        "pnl_eur": -19.47
+      },
+      {
+        "ticker": "GTT.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2025-10-09",
+        "exit_date": "2025-10-13",
+        "quantity": 1,
+        "entry": 157.7826,
+        "exit": 152.7858,
+        "reason": "STOP",
+        "risk_theoretical_eur": 6.08,
+        "pnl_eur": -6.08
       },
       {
         "ticker": "BN.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-10-10",
         "exit_date": "2025-10-13",
-        "quantity": 3,
+        "quantity": 7,
         "entry": 73.9949,
         "exit": 72.2696,
         "reason": "STOP",
-        "risk_theoretical_eur": 6.71,
-        "pnl_eur": -6.71
-      },
-      {
-        "ticker": "MT.AS",
-        "strategy": "CASSURE",
-        "entry_date": "2025-10-07",
-        "exit_date": "2025-10-20",
-        "quantity": 9,
-        "entry": 32.2654,
-        "exit": 32.8009,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 14.45,
-        "pnl_eur": 2.77
+        "risk_theoretical_eur": 15.66,
+        "pnl_eur": -15.66
       },
       {
         "ticker": "KER.PA",
@@ -1227,183 +1229,195 @@
       },
       {
         "ticker": "AYV.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2025-10-13",
-        "exit_date": "2025-10-21",
-        "quantity": 46,
-        "entry": 9.421,
-        "exit": 9.0593,
-        "reason": "STOP",
-        "risk_theoretical_eur": 19.62,
-        "pnl_eur": -19.62
-      },
-      {
-        "ticker": "ERA.PA",
-        "strategy": "CASSURE",
+        "strategy": "TENDANCE",
         "entry_date": "2025-10-09",
         "exit_date": "2025-10-22",
-        "quantity": 1,
-        "entry": 60.01,
-        "exit": 59.0909,
+        "quantity": 4,
+        "entry": 8.934,
+        "exit": 9.1106,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 2.99,
-        "pnl_eur": -1.34
+        "risk_theoretical_eur": 1.56,
+        "pnl_eur": 0.45
+      },
+      {
+        "ticker": "DBG.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2025-10-13",
+        "exit_date": "2025-10-24",
+        "quantity": 67,
+        "entry": 5.9992,
+        "exit": 5.9773,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 19.81,
+        "pnl_eur": -4.27
       },
       {
         "ticker": "EXENS.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-10-14",
         "exit_date": "2025-10-27",
-        "quantity": 1,
+        "quantity": 4,
         "entry": 47.4789,
         "exit": 46.3896,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 4.03,
-        "pnl_eur": -1.42
+        "risk_theoretical_eur": 16.13,
+        "pnl_eur": -5.67
+      },
+      {
+        "ticker": "AIR.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2025-10-14",
+        "exit_date": "2025-10-27",
+        "quantity": 1,
+        "entry": 197.5507,
+        "exit": 204.6106,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 6.32,
+        "pnl_eur": 5.65
       },
       {
         "ticker": "BN.PA",
         "strategy": "TENDANCE",
         "entry_date": "2025-10-28",
         "exit_date": "2025-10-28",
-        "quantity": 2,
+        "quantity": 9,
         "entry": 76.0455,
         "exit": 74.3841,
         "reason": "STOP",
-        "risk_theoretical_eur": 4.38,
-        "pnl_eur": -4.38
+        "risk_theoretical_eur": 19.69,
+        "pnl_eur": -19.69
       },
       {
-        "ticker": "ADP.PA",
+        "ticker": "ATE.PA",
         "strategy": "CASSURE",
-        "entry_date": "2025-10-21",
+        "entry_date": "2025-10-27",
         "exit_date": "2025-10-29",
-        "quantity": 3,
-        "entry": 117.3489,
-        "exit": 113.4287,
+        "quantity": 5,
+        "entry": 73.9974,
+        "exit": 70.8013,
         "reason": "STOP",
-        "risk_theoretical_eur": 14.18,
-        "pnl_eur": -14.18
+        "risk_theoretical_eur": 18.52,
+        "pnl_eur": -18.51
+      },
+      {
+        "ticker": "EN.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2025-10-28",
+        "exit_date": "2025-10-30",
+        "quantity": 2,
+        "entry": 39.0257,
+        "exit": 37.7803,
+        "reason": "STOP",
+        "risk_theoretical_eur": 3.03,
+        "pnl_eur": -3.03
       },
       {
         "ticker": "OPM.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-10-29",
         "exit_date": "2025-10-30",
-        "quantity": 6,
+        "quantity": 25,
         "entry": 14.7889,
         "exit": 14.0976,
         "reason": "STOP",
-        "risk_theoretical_eur": 4.75,
-        "pnl_eur": -4.75
+        "risk_theoretical_eur": 19.81,
+        "pnl_eur": -19.81
       },
       {
         "ticker": "CAP.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-10-22",
         "exit_date": "2025-11-04",
-        "quantity": 3,
+        "quantity": 2,
         "entry": 125.5897,
         "exit": 123.8386,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 17.75,
-        "pnl_eur": -7.87
-      },
-      {
-        "ticker": "EDEN.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2025-10-22",
-        "exit_date": "2025-11-04",
-        "quantity": 14,
-        "entry": 23.618,
-        "exit": 22.3667,
-        "reason": "STOP",
-        "risk_theoretical_eur": 19.77,
-        "pnl_eur": -19.77
+        "risk_theoretical_eur": 11.83,
+        "pnl_eur": -5.25
       },
       {
         "ticker": "AC.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-10-23",
         "exit_date": "2025-11-05",
-        "quantity": 2,
+        "quantity": 4,
         "entry": 40.981,
         "exit": 44.1885,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 2.91,
-        "pnl_eur": 5.82
+        "risk_theoretical_eur": 5.83,
+        "pnl_eur": 11.64
       },
       {
         "ticker": "AIR.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-10-31",
         "exit_date": "2025-11-06",
-        "quantity": 1,
+        "quantity": 2,
         "entry": 209.4922,
         "exit": 203.6395,
         "reason": "STOP",
-        "risk_theoretical_eur": 7.3,
-        "pnl_eur": -7.3
+        "risk_theoretical_eur": 14.6,
+        "pnl_eur": -14.6
       },
       {
         "ticker": "VCT.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-11-05",
         "exit_date": "2025-11-06",
-        "quantity": 7,
+        "quantity": 4,
         "entry": 66.066,
         "exit": 63.6917,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.8,
-        "pnl_eur": -19.8
+        "risk_theoretical_eur": 11.31,
+        "pnl_eur": -11.31
+      },
+      {
+        "ticker": "AYV.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2025-10-31",
+        "exit_date": "2025-11-07",
+        "quantity": 19,
+        "entry": 9.8726,
+        "exit": 9.4595,
+        "reason": "STOP",
+        "risk_theoretical_eur": 9.13,
+        "pnl_eur": -9.13
       },
       {
         "ticker": "GTT.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-10-30",
         "exit_date": "2025-11-12",
-        "quantity": 2,
+        "quantity": 3,
         "entry": 162.9308,
         "exit": 169.9316,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 12.22,
-        "pnl_eur": 11.67
+        "risk_theoretical_eur": 18.33,
+        "pnl_eur": 17.51
       },
       {
         "ticker": "RNO.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-11-13",
         "exit_date": "2025-11-17",
-        "quantity": 7,
+        "quantity": 10,
         "entry": 34.1971,
         "exit": 32.7256,
         "reason": "STOP",
-        "risk_theoretical_eur": 11.94,
-        "pnl_eur": -11.94
-      },
-      {
-        "ticker": "AYV.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2025-11-05",
-        "exit_date": "2025-11-18",
-        "quantity": 34,
-        "entry": 9.6513,
-        "exit": 9.4287,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 17.58,
-        "pnl_eur": -9.84
+        "risk_theoretical_eur": 17.06,
+        "pnl_eur": -17.06
       },
       {
         "ticker": "FR.PA",
         "strategy": "TENDANCE",
         "entry_date": "2025-11-06",
         "exit_date": "2025-11-19",
-        "quantity": 4,
+        "quantity": 9,
         "entry": 11.6591,
         "exit": 11.5489,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 2.83,
-        "pnl_eur": -0.77
+        "risk_theoretical_eur": 6.37,
+        "pnl_eur": -1.72
       },
       {
         "ticker": "IPN.PA",
@@ -1422,48 +1436,48 @@
         "strategy": "TENDANCE",
         "entry_date": "2025-11-07",
         "exit_date": "2025-11-20",
-        "quantity": 3,
+        "quantity": 2,
         "entry": 63.4505,
         "exit": 65.1606,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 9.08,
-        "pnl_eur": 3.78
+        "risk_theoretical_eur": 6.05,
+        "pnl_eur": 2.52
+      },
+      {
+        "ticker": "AYV.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2025-11-10",
+        "exit_date": "2025-11-21",
+        "quantity": 23,
+        "entry": 9.6335,
+        "exit": 9.4111,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 11.7,
+        "pnl_eur": -6.65
       },
       {
         "ticker": "RXL.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-11-18",
         "exit_date": "2025-12-01",
-        "quantity": 9,
+        "quantity": 12,
         "entry": 28.9994,
         "exit": 31.5443,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 12.9,
-        "pnl_eur": 21.0
+        "risk_theoretical_eur": 17.2,
+        "pnl_eur": 28.0
       },
       {
         "ticker": "EN.PA",
         "strategy": "TENDANCE",
-        "entry_date": "2025-11-19",
-        "exit_date": "2025-12-02",
-        "quantity": 12,
-        "entry": 39.6018,
-        "exit": 41.6694,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 16.94,
-        "pnl_eur": 21.4
-      },
-      {
-        "ticker": "ENGI.PA",
-        "strategy": "TENDANCE",
         "entry_date": "2025-11-20",
         "exit_date": "2025-12-03",
         "quantity": 5,
-        "entry": 20.64,
-        "exit": 20.7129,
+        "entry": 39.8515,
+        "exit": 41.2573,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 3.37,
-        "pnl_eur": -0.36
+        "risk_theoretical_eur": 7.09,
+        "pnl_eur": 5.61
       },
       {
         "ticker": "MT.AS",
@@ -1471,35 +1485,47 @@
         "entry_date": "2025-11-21",
         "exit_date": "2025-12-04",
         "quantity": 12,
-        "entry": 33.8764,
-        "exit": 36.4063,
+        "entry": 33.791,
+        "exit": 36.3146,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 18.6,
-        "pnl_eur": 27.41
+        "risk_theoretical_eur": 18.55,
+        "pnl_eur": 27.34
       },
       {
-        "ticker": "NEX.PA",
+        "ticker": "NK.PA",
         "strategy": "REBOND_POTENTIEL",
         "entry_date": "2025-11-21",
         "exit_date": "2025-12-04",
-        "quantity": 1,
-        "entry": 118.7481,
-        "exit": 127.4384,
+        "quantity": 4,
+        "entry": 21.3714,
+        "exit": 22.3324,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 6.62,
-        "pnl_eur": 7.83
+        "risk_theoretical_eur": 4.5,
+        "pnl_eur": 3.23
+      },
+      {
+        "ticker": "ACA.PA",
+        "strategy": "REBOND_POTENTIEL",
+        "entry_date": "2025-11-24",
+        "exit_date": "2025-12-05",
+        "quantity": 23,
+        "entry": 14.6367,
+        "exit": 15.144,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 12.47,
+        "pnl_eur": 9.27
       },
       {
         "ticker": "AF.PA",
         "strategy": "TENDANCE",
         "entry_date": "2025-12-02",
         "exit_date": "2025-12-09",
-        "quantity": 20,
+        "quantity": 24,
         "entry": 11.2462,
         "exit": 10.6081,
         "reason": "STOP",
-        "risk_theoretical_eur": 14.29,
-        "pnl_eur": -14.29
+        "risk_theoretical_eur": 17.15,
+        "pnl_eur": -17.15
       },
       {
         "ticker": "AYV.PA",
@@ -1514,160 +1540,148 @@
         "pnl_eur": -19.7
       },
       {
-        "ticker": "DIM.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2025-12-03",
-        "exit_date": "2025-12-16",
-        "quantity": 1,
-        "entry": 206.8654,
-        "exit": 207.2481,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 10.06,
-        "pnl_eur": -1.07
+        "ticker": "DBG.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2025-12-08",
+        "exit_date": "2025-12-10",
+        "quantity": 32,
+        "entry": 7.2463,
+        "exit": 6.8896,
+        "reason": "STOP",
+        "risk_theoretical_eur": 13.0,
+        "pnl_eur": -13.0
       },
       {
         "ticker": "STLAP.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-12-04",
         "exit_date": "2025-12-17",
-        "quantity": 17,
+        "quantity": 12,
         "entry": 9.9099,
         "exit": 10.014,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 10.24,
-        "pnl_eur": 0.58
+        "risk_theoretical_eur": 7.23,
+        "pnl_eur": 0.41
       },
       {
         "ticker": "GLE.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-12-05",
         "exit_date": "2025-12-18",
-        "quantity": 2,
+        "quantity": 1,
         "entry": 61.4792,
         "exit": 65.9532,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 5.44,
-        "pnl_eur": 8.06
+        "risk_theoretical_eur": 2.72,
+        "pnl_eur": 4.03
       },
       {
         "ticker": "ACA.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-12-10",
-        "exit_date": "2025-12-23",
+        "exit_date": "2025-12-24",
         "quantity": 42,
         "entry": 15.4815,
-        "exit": 15.8473,
+        "exit": 15.8158,
         "reason": "TIME_EXIT",
         "risk_theoretical_eur": 19.8,
-        "pnl_eur": 10.76
+        "pnl_eur": 9.44
       },
       {
         "ticker": "CAP.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-12-10",
-        "exit_date": "2025-12-23",
+        "exit_date": "2025-12-24",
         "quantity": 2,
         "entry": 141.9794,
-        "exit": 136.8564,
-        "reason": "TIME_EXIT",
+        "exit": 136.1756,
+        "reason": "STOP",
         "risk_theoretical_eur": 13.56,
-        "pnl_eur": -12.2
+        "pnl_eur": -13.55
       },
       {
-        "ticker": "AC.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2025-12-17",
-        "exit_date": "2026-01-02",
-        "quantity": 6,
-        "entry": 46.1729,
-        "exit": 46.3912,
+        "ticker": "APAM.AS",
+        "strategy": "TENDANCE",
+        "entry_date": "2025-12-11",
+        "exit_date": "2026-01-05",
+        "quantity": 13,
+        "entry": 31.3763,
+        "exit": 34.1169,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 10.15,
-        "pnl_eur": -0.63
+        "risk_theoretical_eur": 16.0,
+        "pnl_eur": 32.65
+      },
+      {
+        "ticker": "CA.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-01-05",
+        "exit_date": "2026-01-05",
+        "quantity": 50,
+        "entry": 13.4666,
+        "exit": 13.1601,
+        "reason": "STOP",
+        "risk_theoretical_eur": 19.98,
+        "pnl_eur": -19.98
       },
       {
         "ticker": "AF.PA",
         "strategy": "TENDANCE",
         "entry_date": "2025-12-18",
-        "exit_date": "2026-01-05",
-        "quantity": 14,
+        "exit_date": "2026-01-12",
+        "quantity": 10,
         "entry": 11.6116,
-        "exit": 11.8781,
+        "exit": 11.2338,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 10.75,
-        "pnl_eur": 2.58
+        "risk_theoretical_eur": 7.68,
+        "pnl_eur": -4.58
+      },
+      {
+        "ticker": "BIM.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-01-06",
+        "exit_date": "2026-01-12",
+        "quantity": 5,
+        "entry": 111.3834,
+        "exit": 108.6141,
+        "reason": "STOP",
+        "risk_theoretical_eur": 17.7,
+        "pnl_eur": -17.7
       },
       {
         "ticker": "AMUN.PA",
         "strategy": "CASSURE",
         "entry_date": "2025-12-19",
-        "exit_date": "2026-01-06",
-        "quantity": 2,
+        "exit_date": "2026-01-13",
+        "quantity": 1,
         "entry": 65.7623,
-        "exit": 68.2884,
+        "exit": 69.6171,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 4.35,
-        "pnl_eur": 4.11
-      },
-      {
-        "ticker": "CA.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2025-12-24",
-        "exit_date": "2026-01-09",
-        "quantity": 49,
-        "entry": 13.1823,
-        "exit": 13.249,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 19.82,
-        "pnl_eur": -1.27
-      },
-      {
-        "ticker": "EN.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2025-12-24",
-        "exit_date": "2026-01-09",
-        "quantity": 12,
-        "entry": 42.6363,
-        "exit": 43.3849,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 14.9,
-        "pnl_eur": 5.37
-      },
-      {
-        "ticker": "BIM.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-01-07",
-        "exit_date": "2026-01-12",
-        "quantity": 2,
-        "entry": 113.1608,
-        "exit": 109.7812,
-        "reason": "GAP_BELOW_STOP",
-        "risk_theoretical_eur": 7.19,
-        "pnl_eur": -8.32
+        "risk_theoretical_eur": 2.18,
+        "pnl_eur": 3.38
       },
       {
         "ticker": "GET.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-01-13",
         "exit_date": "2026-01-14",
-        "quantity": 18,
+        "quantity": 46,
         "entry": 15.3791,
-        "exit": 15.0659,
+        "exit": 15.0558,
         "reason": "STOP",
-        "risk_theoretical_eur": 7.56,
-        "pnl_eur": -7.56
+        "risk_theoretical_eur": 19.77,
+        "pnl_eur": -19.77
       },
       {
-        "ticker": "AIR.PA",
-        "strategy": "CASSURE",
+        "ticker": "ENGI.PA",
+        "strategy": "TENDANCE",
         "entry_date": "2026-01-05",
         "exit_date": "2026-01-16",
-        "quantity": 1,
-        "entry": 201.9735,
-        "exit": 213.2423,
+        "quantity": 24,
+        "entry": 21.8979,
+        "exit": 22.672,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 7.25,
-        "pnl_eur": 9.82
+        "risk_theoretical_eur": 13.65,
+        "pnl_eur": 14.83
       },
       {
         "ticker": "AM.PA",
@@ -1678,44 +1692,56 @@
         "entry": 286.7854,
         "exit": 323.1431,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 10.75,
+        "risk_theoretical_eur": 11.75,
         "pnl_eur": 34.22
       },
       {
-        "ticker": "AMUN.PA",
+        "ticker": "ML.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-01-12",
-        "exit_date": "2026-01-21",
-        "quantity": 8,
-        "entry": 70.7075,
-        "exit": 68.9158,
+        "entry_date": "2026-01-13",
+        "exit_date": "2026-01-20",
+        "quantity": 13,
+        "entry": 28.7235,
+        "exit": 28.0163,
         "reason": "STOP",
-        "risk_theoretical_eur": 18.24,
-        "pnl_eur": -18.24
+        "risk_theoretical_eur": 11.78,
+        "pnl_eur": -11.78
+      },
+      {
+        "ticker": "IPN.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-01-15",
+        "exit_date": "2026-01-20",
+        "quantity": 3,
+        "entry": 134.7058,
+        "exit": 129.4594,
+        "reason": "STOP",
+        "risk_theoretical_eur": 18.51,
+        "pnl_eur": -18.51
       },
       {
         "ticker": "ORA.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-01-19",
         "exit_date": "2026-01-21",
-        "quantity": 15,
-        "entry": 14.4009,
-        "exit": 14.0123,
+        "quantity": 30,
+        "entry": 14.1192,
+        "exit": 13.7309,
         "reason": "STOP",
-        "risk_theoretical_eur": 7.32,
-        "pnl_eur": -7.32
+        "risk_theoretical_eur": 14.57,
+        "pnl_eur": -14.57
       },
       {
-        "ticker": "BNP.PA",
+        "ticker": "AM.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-01-12",
-        "exit_date": "2026-01-23",
-        "quantity": 5,
-        "entry": 81.1942,
-        "exit": 82.7597,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 15.81,
-        "pnl_eur": 4.96
+        "entry_date": "2026-01-21",
+        "exit_date": "2026-01-22",
+        "quantity": 1,
+        "entry": 329.4981,
+        "exit": 317.6572,
+        "reason": "STOP",
+        "risk_theoretical_eur": 14.11,
+        "pnl_eur": -14.11
       },
       {
         "ticker": "AIR.PA",
@@ -1724,154 +1750,130 @@
         "exit_date": "2026-01-26",
         "quantity": 1,
         "entry": 205.4134,
-        "exit": 198.8266,
+        "exit": 198.4107,
         "reason": "STOP",
-        "risk_theoretical_eur": 8.0,
-        "pnl_eur": -8.0
+        "risk_theoretical_eur": 8.42,
+        "pnl_eur": -8.42
       },
       {
-        "ticker": "DBG.PA",
+        "ticker": "DEC.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-01-15",
-        "exit_date": "2026-01-28",
-        "quantity": 23,
-        "entry": 7.3153,
-        "exit": 7.7484,
+        "entry_date": "2026-01-14",
+        "exit_date": "2026-01-27",
+        "quantity": 5,
+        "entry": 15.7117,
+        "exit": 16.365,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 7.79,
-        "pnl_eur": 8.75
+        "risk_theoretical_eur": 2.92,
+        "pnl_eur": 2.71
       },
       {
-        "ticker": "ITP.PA",
+        "ticker": "MAU.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-01-26",
-        "exit_date": "2026-01-28",
-        "quantity": 13,
-        "entry": 23.867,
-        "exit": 22.7865,
-        "reason": "STOP",
-        "risk_theoretical_eur": 16.17,
-        "pnl_eur": -16.17
-      },
-      {
-        "ticker": "RUI.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-01-29",
+        "entry_date": "2026-01-27",
         "exit_date": "2026-02-02",
-        "quantity": 7,
-        "entry": 32.7173,
-        "exit": 31.7977,
+        "quantity": 24,
+        "entry": 6.2694,
+        "exit": 5.949,
         "reason": "STOP",
-        "risk_theoretical_eur": 8.02,
-        "pnl_eur": -8.02
+        "risk_theoretical_eur": 8.72,
+        "pnl_eur": -8.72
+      },
+      {
+        "ticker": "AMUN.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-01-21",
+        "exit_date": "2026-02-03",
+        "quantity": 8,
+        "entry": 69.6138,
+        "exit": 74.6949,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 19.03,
+        "pnl_eur": 36.61
       },
       {
         "ticker": "BB.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-01-22",
         "exit_date": "2026-02-03",
-        "quantity": 12,
+        "quantity": 9,
         "entry": 52.2165,
-        "exit": 50.941,
+        "exit": 50.8998,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.64,
-        "pnl_eur": -19.64
+        "risk_theoretical_eur": 15.1,
+        "pnl_eur": -15.1
       },
       {
-        "ticker": "AMUN.PA",
-        "strategy": "CASSURE",
+        "ticker": "ATE.PA",
+        "strategy": "TENDANCE",
         "entry_date": "2026-02-03",
         "exit_date": "2026-02-03",
-        "quantity": 3,
-        "entry": 77.6499,
-        "exit": 75.7313,
+        "quantity": 1,
+        "entry": 80.6756,
+        "exit": 76.2242,
         "reason": "STOP",
-        "risk_theoretical_eur": 7.37,
-        "pnl_eur": -7.37
-      },
-      {
-        "ticker": "MT.AS",
-        "strategy": "CASSURE",
-        "entry_date": "2026-01-22",
-        "exit_date": "2026-02-04",
-        "quantity": 4,
-        "entry": 43.7313,
-        "exit": 47.1339,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 7.27,
-        "pnl_eur": 12.34
+        "risk_theoretical_eur": 5.0,
+        "pnl_eur": -5.0
       },
       {
         "ticker": "IPS.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-01-27",
-        "exit_date": "2026-02-04",
-        "quantity": 6,
-        "entry": 33.9673,
-        "exit": 32.6797,
+        "entry_date": "2026-01-23",
+        "exit_date": "2026-02-05",
+        "quantity": 9,
+        "entry": 33.0049,
+        "exit": 31.6823,
         "reason": "STOP",
-        "risk_theoretical_eur": 9.13,
-        "pnl_eur": -9.13
+        "risk_theoretical_eur": 13.94,
+        "pnl_eur": -13.94
       },
       {
         "ticker": "ACA.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-02-04",
+        "entry_date": "2026-01-28",
         "exit_date": "2026-02-05",
-        "quantity": 37,
-        "entry": 16.4211,
-        "exit": 16.0067,
+        "quantity": 6,
+        "entry": 16.4437,
+        "exit": 16.0268,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.54,
-        "pnl_eur": -19.53
+        "risk_theoretical_eur": 3.18,
+        "pnl_eur": -3.18
       },
       {
-        "ticker": "LR.PA",
+        "ticker": "GLE.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-01-29",
-        "exit_date": "2026-02-11",
-        "quantity": 3,
-        "entry": 133.0728,
-        "exit": 142.1948,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 15.19,
-        "pnl_eur": 24.48
+        "entry_date": "2026-02-04",
+        "exit_date": "2026-02-05",
+        "quantity": 1,
+        "entry": 75.1412,
+        "exit": 72.522,
+        "reason": "STOP",
+        "risk_theoretical_eur": 3.14,
+        "pnl_eur": -3.14
       },
       {
         "ticker": "AMUN.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-02-04",
         "exit_date": "2026-02-12",
-        "quantity": 3,
+        "quantity": 7,
         "entry": 75.4625,
-        "exit": 73.1743,
+        "exit": 73.1468,
         "reason": "STOP",
-        "risk_theoretical_eur": 8.43,
-        "pnl_eur": -8.43
+        "risk_theoretical_eur": 19.85,
+        "pnl_eur": -19.85
       },
       {
-        "ticker": "AI.PA",
+        "ticker": "ELIS.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-02-05",
-        "exit_date": "2026-02-18",
-        "quantity": 3,
-        "entry": 149.8842,
-        "exit": 149.1047,
+        "entry_date": "2026-02-04",
+        "exit_date": "2026-02-17",
+        "quantity": 21,
+        "entry": 24.9173,
+        "exit": 26.6952,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 13.91,
-        "pnl_eur": -5.48
-      },
-      {
-        "ticker": "CA.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-02-05",
-        "exit_date": "2026-02-18",
-        "quantity": 6,
-        "entry": 13.7928,
-        "exit": 13.4037,
-        "reason": "STOP",
-        "risk_theoretical_eur": 2.91,
-        "pnl_eur": -2.91
+        "risk_theoretical_eur": 19.45,
+        "pnl_eur": 33.54
       },
       {
         "ticker": "AKE.PA",
@@ -1882,116 +1884,152 @@
         "entry": 54.462,
         "exit": 56.4708,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 17.91,
+        "risk_theoretical_eur": 18.1,
         "pnl_eur": 9.72
       },
       {
-        "ticker": "EN.PA",
+        "ticker": "MT.AS",
         "strategy": "CASSURE",
-        "entry_date": "2026-02-12",
-        "exit_date": "2026-02-25",
-        "quantity": 10,
-        "entry": 47.9178,
-        "exit": 49.3746,
+        "entry_date": "2026-02-06",
+        "exit_date": "2026-02-19",
+        "quantity": 1,
+        "entry": 48.9028,
+        "exit": 54.0252,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 16.3,
-        "pnl_eur": 11.16
+        "risk_theoretical_eur": 2.58,
+        "pnl_eur": 4.76
+      },
+      {
+        "ticker": "ADP.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-02-18",
+        "exit_date": "2026-02-25",
+        "quantity": 3,
+        "entry": 118.2196,
+        "exit": 110.8387,
+        "reason": "GAP_BELOW_STOP",
+        "risk_theoretical_eur": 16.83,
+        "pnl_eur": -24.55
       },
       {
         "ticker": "IPN.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-02-13",
         "exit_date": "2026-02-26",
-        "quantity": 1,
+        "quantity": 3,
         "entry": 145.9973,
         "exit": 158.655,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 6.42,
-        "pnl_eur": 11.59
+        "risk_theoretical_eur": 19.43,
+        "pnl_eur": 34.77
+      },
+      {
+        "ticker": "DBG.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-02-13",
+        "exit_date": "2026-02-26",
+        "quantity": 1,
+        "entry": 8.3111,
+        "exit": 9.4905,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 0.43,
+        "pnl_eur": 1.12
       },
       {
         "ticker": "AF.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-02-20",
         "exit_date": "2026-02-27",
-        "quantity": 20,
+        "quantity": 22,
         "entry": 13.013,
-        "exit": 12.2306,
+        "exit": 12.2273,
         "reason": "STOP",
-        "risk_theoretical_eur": 17.42,
-        "pnl_eur": -17.41
+        "risk_theoretical_eur": 19.23,
+        "pnl_eur": -19.23
       },
       {
         "ticker": "CS.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-02-27",
         "exit_date": "2026-03-02",
-        "quantity": 5,
+        "quantity": 15,
         "entry": 38.7493,
-        "exit": 37.7591,
+        "exit": 37.7594,
         "reason": "STOP",
-        "risk_theoretical_eur": 6.29,
-        "pnl_eur": -6.29
+        "risk_theoretical_eur": 18.87,
+        "pnl_eur": -18.87
+      },
+      {
+        "ticker": "DEC.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-02-27",
+        "exit_date": "2026-03-02",
+        "quantity": 2,
+        "entry": 16.8713,
+        "exit": 16.2393,
+        "reason": "STOP",
+        "risk_theoretical_eur": 1.5,
+        "pnl_eur": -1.5
       },
       {
         "ticker": "ARG.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-03-02",
         "exit_date": "2026-03-03",
-        "quantity": 8,
+        "quantity": 9,
         "entry": 65.8185,
-        "exit": 64.1294,
+        "exit": 64.1305,
         "reason": "STOP",
-        "risk_theoretical_eur": 17.15,
-        "pnl_eur": -17.15
+        "risk_theoretical_eur": 19.29,
+        "pnl_eur": -19.29
       },
       {
-        "ticker": "EXENS.PA",
+        "ticker": "EXA.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-03-03",
+        "exit_date": "2026-03-03",
+        "quantity": 2,
+        "entry": 134.5344,
+        "exit": 125.6914,
+        "reason": "STOP",
+        "risk_theoretical_eur": 19.51,
+        "pnl_eur": -19.51
+      },
+      {
+        "ticker": "RUI.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-03-03",
         "exit_date": "2026-03-03",
         "quantity": 1,
-        "entry": 67.2576,
-        "exit": 63.0117,
+        "entry": 33.9241,
+        "exit": 33.0014,
         "reason": "STOP",
-        "risk_theoretical_eur": 4.7,
-        "pnl_eur": -4.7
+        "risk_theoretical_eur": 1.16,
+        "pnl_eur": -1.16
       },
       {
-        "ticker": "CARM.PA",
+        "ticker": "COV.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-02-19",
-        "exit_date": "2026-03-04",
-        "quantity": 40,
-        "entry": 16.1897,
-        "exit": 15.8202,
-        "reason": "STOP",
-        "risk_theoretical_eur": 19.26,
-        "pnl_eur": -19.26
-      },
-      {
-        "ticker": "GET.PA",
-        "strategy": "TENDANCE",
         "entry_date": "2026-02-20",
         "exit_date": "2026-03-05",
         "quantity": 1,
-        "entry": 17.1134,
-        "exit": 17.1271,
+        "entry": 55.0671,
+        "exit": 53.7451,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 0.53,
-        "pnl_eur": -0.11
+        "risk_theoretical_eur": 2.32,
+        "pnl_eur": -1.7
       },
       {
         "ticker": "ENGI.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-03-04",
         "exit_date": "2026-03-09",
-        "quantity": 3,
+        "quantity": 14,
         "entry": 25.7571,
         "exit": 24.4694,
         "reason": "GAP_BELOW_STOP",
-        "risk_theoretical_eur": 4.0,
-        "pnl_eur": -4.39
+        "risk_theoretical_eur": 18.7,
+        "pnl_eur": -20.49
       },
       {
         "ticker": "LI.PA",
@@ -2000,526 +2038,550 @@
         "exit_date": "2026-03-09",
         "quantity": 2,
         "entry": 32.7197,
-        "exit": 31.6987,
+        "exit": 31.6965,
         "reason": "STOP",
-        "risk_theoretical_eur": 2.49,
-        "pnl_eur": -2.49
-      },
-      {
-        "ticker": "TEP.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-03-05",
-        "exit_date": "2026-03-10",
-        "quantity": 4,
-        "entry": 52.5208,
-        "exit": 48.6337,
-        "reason": "STOP",
-        "risk_theoretical_eur": 16.97,
-        "pnl_eur": -16.96
+        "risk_theoretical_eur": 2.5,
+        "pnl_eur": -2.5
       },
       {
         "ticker": "BVI.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-02-26",
         "exit_date": "2026-03-11",
-        "quantity": 15,
+        "quantity": 17,
         "entry": 27.6162,
         "exit": 27.3488,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 15.58,
-        "pnl_eur": -6.9
+        "risk_theoretical_eur": 17.69,
+        "pnl_eur": -7.82
       },
       {
-        "ticker": "COV.PA",
+        "ticker": "EXA.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-03-04",
-        "exit_date": "2026-03-13",
-        "quantity": 8,
-        "entry": 53.7593,
-        "exit": 51.6292,
-        "reason": "STOP",
-        "risk_theoretical_eur": 19.99,
-        "pnl_eur": -19.99
+        "exit_date": "2026-03-17",
+        "quantity": 1,
+        "entry": 124.124,
+        "exit": 135.4644,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 10.48,
+        "pnl_eur": 10.43
+      },
+      {
+        "ticker": "EXENS.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-03-04",
+        "exit_date": "2026-03-17",
+        "quantity": 2,
+        "entry": 62.973,
+        "exit": 71.4986,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 9.95,
+        "pnl_eur": 16.11
       },
       {
         "ticker": "EDEN.PA",
         "strategy": "REBOND_POTENTIEL",
         "entry_date": "2026-03-10",
         "exit_date": "2026-03-18",
-        "quantity": 1,
+        "quantity": 2,
         "entry": 17.9533,
-        "exit": 16.8066,
+        "exit": 16.8033,
         "reason": "STOP",
-        "risk_theoretical_eur": 1.27,
-        "pnl_eur": -1.27
+        "risk_theoretical_eur": 2.54,
+        "pnl_eur": -2.54
       },
       {
-        "ticker": "MERY.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-03-19",
-        "exit_date": "2026-03-20",
+        "ticker": "SCR.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-03-18",
+        "exit_date": "2026-03-19",
         "quantity": 13,
-        "entry": 11.1768,
-        "exit": 10.8128,
+        "entry": 29.8875,
+        "exit": 28.6619,
         "reason": "STOP",
-        "risk_theoretical_eur": 5.73,
-        "pnl_eur": -5.73
+        "risk_theoretical_eur": 18.6,
+        "pnl_eur": -18.6
       },
       {
-        "ticker": "EXENS.PA",
+        "ticker": "GTT.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-03-10",
         "exit_date": "2026-03-23",
+        "quantity": 2,
+        "entry": 190.3519,
+        "exit": 194.5504,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 18.96,
+        "pnl_eur": 5.7
+      },
+      {
+        "ticker": "CS.PA",
+        "strategy": "REBOND_POTENTIEL",
+        "entry_date": "2026-03-19",
+        "exit_date": "2026-03-23",
         "quantity": 1,
-        "entry": 66.7594,
-        "exit": 62.084,
+        "entry": 36.5771,
+        "exit": 35.0714,
+        "reason": "GAP_BELOW_STOP",
+        "risk_theoretical_eur": 1.42,
+        "pnl_eur": -1.76
+      },
+      {
+        "ticker": "BN.PA",
+        "strategy": "REBOND_POTENTIEL",
+        "entry_date": "2026-03-19",
+        "exit_date": "2026-03-24",
+        "quantity": 1,
+        "entry": 67.5723,
+        "exit": 65.2284,
         "reason": "STOP",
-        "risk_theoretical_eur": 5.13,
-        "pnl_eur": -5.13
+        "risk_theoretical_eur": 2.81,
+        "pnl_eur": -2.81
       },
       {
         "ticker": "DEC.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-03-16",
-        "exit_date": "2026-03-23",
-        "quantity": 17,
-        "entry": 19.0647,
-        "exit": 18.0542,
-        "reason": "STOP",
-        "risk_theoretical_eur": 19.39,
-        "pnl_eur": -19.39
-      },
-      {
-        "ticker": "SOI.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-03-11",
-        "exit_date": "2026-03-24",
-        "quantity": 4,
-        "entry": 43.8338,
-        "exit": 50.6493,
+        "entry_date": "2026-03-13",
+        "exit_date": "2026-03-26",
+        "quantity": 16,
+        "entry": 18.3593,
+        "exit": 18.3034,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 16.75,
-        "pnl_eur": 25.94
+        "risk_theoretical_eur": 17.21,
+        "pnl_eur": -2.95
       },
       {
         "ticker": "EXA.PA",
         "strategy": "TENDANCE",
-        "entry_date": "2026-03-12",
-        "exit_date": "2026-03-24",
-        "quantity": 1,
-        "entry": 135.9358,
-        "exit": 124.1186,
-        "reason": "STOP",
-        "risk_theoretical_eur": 12.73,
-        "pnl_eur": -12.73
-      },
-      {
-        "ticker": "DEC.PA",
-        "strategy": "TENDANCE",
         "entry_date": "2026-03-24",
-        "exit_date": "2026-03-27",
-        "quantity": 16,
-        "entry": 18.8328,
-        "exit": 17.7421,
+        "exit_date": "2026-03-26",
+        "quantity": 1,
+        "entry": 130.13,
+        "exit": 116.3043,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.5,
-        "pnl_eur": -19.5
+        "risk_theoretical_eur": 14.69,
+        "pnl_eur": -14.69
       },
       {
         "ticker": "VLTSA.PA",
         "strategy": "REBOND_POTENTIEL",
         "entry_date": "2026-03-24",
         "exit_date": "2026-03-27",
-        "quantity": 11,
+        "quantity": 30,
         "entry": 6.8669,
-        "exit": 6.4406,
+        "exit": 6.4399,
         "reason": "STOP",
-        "risk_theoretical_eur": 5.2,
-        "pnl_eur": -5.2
+        "risk_theoretical_eur": 14.21,
+        "pnl_eur": -14.21
+      },
+      {
+        "ticker": "VIRI.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-03-20",
+        "exit_date": "2026-04-02",
+        "quantity": 1,
+        "entry": 133.0329,
+        "exit": 129.2706,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 10.93,
+        "pnl_eur": -4.68
       },
       {
         "ticker": "SAN.PA",
         "strategy": "REBOND_POTENTIEL",
-        "entry_date": "2026-03-23",
-        "exit_date": "2026-04-07",
-        "quantity": 2,
-        "entry": 72.4365,
-        "exit": 76.1708,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 5.48,
-        "pnl_eur": 6.43
-      },
-      {
-        "ticker": "VIRI.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-03-30",
-        "exit_date": "2026-04-08",
-        "quantity": 1,
-        "entry": 133.3332,
-        "exit": 122.8963,
-        "reason": "STOP",
-        "risk_theoretical_eur": 11.33,
-        "pnl_eur": -11.33
-      },
-      {
-        "ticker": "TE.PA",
-        "strategy": "REBOND_POTENTIEL",
         "entry_date": "2026-03-25",
         "exit_date": "2026-04-09",
-        "quantity": 9,
-        "entry": 33.3304,
-        "exit": 39.9516,
+        "quantity": 1,
+        "entry": 74.7212,
+        "exit": 76.5587,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 19.64,
-        "pnl_eur": 57.28
+        "risk_theoretical_eur": 2.88,
+        "pnl_eur": 1.31
+      },
+      {
+        "ticker": "DEC.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-03-27",
+        "exit_date": "2026-04-13",
+        "quantity": 17,
+        "entry": 18.2627,
+        "exit": 18.8048,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 19.63,
+        "pnl_eur": 7.01
+      },
+      {
+        "ticker": "AKE.PA",
+        "strategy": "REBOND_POTENTIEL",
+        "entry_date": "2026-03-27",
+        "exit_date": "2026-04-13",
+        "quantity": 3,
+        "entry": 52.8116,
+        "exit": 57.2708,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 11.52,
+        "pnl_eur": 12.22
       },
       {
         "ticker": "VK.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-03-26",
-        "exit_date": "2026-04-10",
-        "quantity": 9,
-        "entry": 20.9209,
-        "exit": 23.1169,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 9.98,
-        "pnl_eur": 18.38
-      },
-      {
-        "ticker": "MMT.PA",
-        "strategy": "REBOND_POTENTIEL",
+        "strategy": "TENDANCE",
         "entry_date": "2026-03-30",
         "exit_date": "2026-04-14",
-        "quantity": 35,
-        "entry": 10.4029,
-        "exit": 11.1585,
+        "quantity": 13,
+        "entry": 21.2212,
+        "exit": 23.6164,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 13.55,
-        "pnl_eur": 23.81
+        "risk_theoretical_eur": 14.71,
+        "pnl_eur": 29.1
       },
       {
         "ticker": "IPS.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-04-15",
         "exit_date": "2026-04-17",
-        "quantity": 8,
+        "quantity": 7,
         "entry": 35.8733,
         "exit": 33.6923,
         "reason": "GAP_BELOW_STOP",
-        "risk_theoretical_eur": 15.2,
-        "pnl_eur": -19.4
+        "risk_theoretical_eur": 13.3,
+        "pnl_eur": -16.97
       },
       {
-        "ticker": "GET.PA",
+        "ticker": "STLAP.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-04-08",
-        "exit_date": "2026-04-21",
-        "quantity": 7,
-        "entry": 18.8765,
-        "exit": 18.5997,
+        "entry_date": "2026-04-07",
+        "exit_date": "2026-04-20",
+        "quantity": 24,
+        "entry": 6.5125,
+        "exit": 7.3347,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 5.11,
-        "pnl_eur": -2.86
+        "risk_theoretical_eur": 10.91,
+        "pnl_eur": 18.57
       },
       {
         "ticker": "MERY.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-04-10",
         "exit_date": "2026-04-21",
-        "quantity": 42,
+        "quantity": 6,
         "entry": 11.453,
-        "exit": 11.0624,
+        "exit": 11.0626,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.72,
-        "pnl_eur": -19.72
+        "risk_theoretical_eur": 2.82,
+        "pnl_eur": -2.82
       },
       {
         "ticker": "AC.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-04-09",
-        "exit_date": "2026-04-22",
-        "quantity": 4,
-        "entry": 43.4603,
-        "exit": 42.0344,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 11.08,
-        "pnl_eur": -6.9
-      },
-      {
-        "ticker": "NEX.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-04-13",
-        "exit_date": "2026-04-24",
-        "quantity": 1,
-        "entry": 125.8258,
-        "exit": 134.8944,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 7.33,
-        "pnl_eur": 8.16
-      },
-      {
-        "ticker": "AF.PA",
-        "strategy": "CASSURE",
         "entry_date": "2026-04-20",
-        "exit_date": "2026-04-24",
-        "quantity": 18,
-        "entry": 10.1101,
-        "exit": 9.2713,
+        "exit_date": "2026-04-22",
+        "quantity": 6,
+        "entry": 44.2478,
+        "exit": 42.0728,
         "reason": "STOP",
-        "risk_theoretical_eur": 16.32,
-        "pnl_eur": -16.32
+        "risk_theoretical_eur": 14.86,
+        "pnl_eur": -14.86
       },
       {
-        "ticker": "SK.PA",
+        "ticker": "APAM.AS",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-04-14",
+        "exit_date": "2026-04-27",
+        "quantity": 7,
+        "entry": 39.4154,
+        "exit": 39.6261,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 19.97,
+        "pnl_eur": -0.46
+      },
+      {
+        "ticker": "AYV.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-04-14",
+        "exit_date": "2026-04-27",
+        "quantity": 21,
+        "entry": 9.9409,
+        "exit": 9.9945,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 11.12,
+        "pnl_eur": -0.34
+      },
+      {
+        "ticker": "VLTSA.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-04-27",
-        "exit_date": "2026-05-04",
-        "quantity": 6,
-        "entry": 50.8283,
-        "exit": 48.2631,
+        "entry_date": "2026-04-28",
+        "exit_date": "2026-04-29",
+        "quantity": 32,
+        "entry": 7.3073,
+        "exit": 6.9682,
         "reason": "STOP",
-        "risk_theoretical_eur": 17.47,
-        "pnl_eur": -17.47
+        "risk_theoretical_eur": 12.45,
+        "pnl_eur": -12.45
       },
       {
         "ticker": "SAVE.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-04-22",
-        "exit_date": "2026-05-06",
-        "quantity": 9,
-        "entry": 61.0743,
-        "exit": 63.8827,
+        "entry_date": "2026-04-21",
+        "exit_date": "2026-05-05",
+        "quantity": 5,
+        "entry": 60.6828,
+        "exit": 64.4688,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 19.62,
-        "pnl_eur": 21.34
+        "risk_theoretical_eur": 11.09,
+        "pnl_eur": 16.74
       },
       {
         "ticker": "TFI.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-04-22",
         "exit_date": "2026-05-06",
-        "quantity": 22,
+        "quantity": 11,
         "entry": 6.8068,
         "exit": 6.8132,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 5.59,
-        "pnl_eur": -0.91
+        "risk_theoretical_eur": 2.79,
+        "pnl_eur": -0.45
       },
       {
         "ticker": "SESG.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-04-23",
         "exit_date": "2026-05-07",
-        "quantity": 32,
+        "quantity": 43,
         "entry": 6.2168,
         "exit": 6.9145,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 11.1,
-        "pnl_eur": 20.86
+        "risk_theoretical_eur": 14.93,
+        "pnl_eur": 28.03
       },
       {
-        "ticker": "AIR.PA",
+        "ticker": "TEP.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-05-07",
-        "exit_date": "2026-05-08",
-        "quantity": 1,
-        "entry": 189.0489,
-        "exit": 179.2666,
+        "entry_date": "2026-05-06",
+        "exit_date": "2026-05-07",
+        "quantity": 3,
+        "entry": 60.2731,
+        "exit": 56.8103,
         "reason": "STOP",
-        "risk_theoretical_eur": 11.07,
-        "pnl_eur": -11.07
+        "risk_theoretical_eur": 11.62,
+        "pnl_eur": -11.62
       },
       {
         "ticker": "AKE.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-04-27",
-        "exit_date": "2026-05-11",
-        "quantity": 2,
-        "entry": 58.0928,
-        "exit": 61.3649,
+        "strategy": "CASSURE",
+        "entry_date": "2026-05-07",
+        "exit_date": "2026-05-07",
+        "quantity": 1,
+        "entry": 60.8748,
+        "exit": 58.2004,
+        "reason": "STOP",
+        "risk_theoretical_eur": 3.09,
+        "pnl_eur": -3.09
+      },
+      {
+        "ticker": "BB.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-04-28",
+        "exit_date": "2026-05-08",
+        "quantity": 9,
+        "entry": 56.6319,
+        "exit": 54.9703,
+        "reason": "STOP",
+        "risk_theoretical_eur": 18.47,
+        "pnl_eur": -18.47
+      },
+      {
+        "ticker": "AMUN.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-04-30",
+        "exit_date": "2026-05-14",
+        "quantity": 3,
+        "entry": 76.5562,
+        "exit": 81.481,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 6.11,
-        "pnl_eur": 5.71
+        "risk_theoretical_eur": 9.77,
+        "pnl_eur": 13.11
       },
       {
         "ticker": "FII.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-05-08",
         "exit_date": "2026-05-15",
-        "quantity": 3,
+        "quantity": 4,
         "entry": 66.7667,
-        "exit": 63.0609,
+        "exit": 63.0604,
         "reason": "STOP",
-        "risk_theoretical_eur": 12.48,
-        "pnl_eur": -12.48
+        "risk_theoretical_eur": 16.64,
+        "pnl_eur": -16.64
       },
       {
-        "ticker": "APAM.AS",
+        "ticker": "FR.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-05-05",
-        "exit_date": "2026-05-18",
-        "quantity": 6,
-        "entry": 46.1633,
-        "exit": 46.5995,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 16.82,
-        "pnl_eur": 0.67
-      },
-      {
-        "ticker": "ATE.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-05-07",
+        "entry_date": "2026-05-15",
         "exit_date": "2026-05-20",
-        "quantity": 3,
-        "entry": 60.592,
-        "exit": 60.8115,
+        "quantity": 12,
+        "entry": 12.3557,
+        "exit": 11.6776,
+        "reason": "STOP",
+        "risk_theoretical_eur": 9.15,
+        "pnl_eur": -9.15
+      },
+      {
+        "ticker": "BOL.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-05-08",
+        "exit_date": "2026-05-21",
+        "quantity": 111,
+        "entry": 3.7788,
+        "exit": 3.8212,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 11.4,
-        "pnl_eur": -0.62
+        "risk_theoretical_eur": 15.03,
+        "pnl_eur": 1.75
       },
       {
         "ticker": "DBG.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-05-11",
         "exit_date": "2026-05-22",
-        "quantity": 26,
+        "quantity": 37,
         "entry": 9.5095,
         "exit": 9.4306,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 13.02,
-        "pnl_eur": -3.78
-      },
-      {
-        "ticker": "TEP.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-05-12",
-        "exit_date": "2026-05-25",
-        "quantity": 1,
-        "entry": 63.3516,
-        "exit": 67.5524,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 4.3,
-        "pnl_eur": 3.74
+        "risk_theoretical_eur": 18.54,
+        "pnl_eur": -5.37
       },
       {
         "ticker": "SCR.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-05-18",
         "exit_date": "2026-05-29",
-        "quantity": 11,
+        "quantity": 13,
         "entry": 31.7117,
         "exit": 30.6576,
         "reason": "STOP",
-        "risk_theoretical_eur": 14.0,
-        "pnl_eur": -14.0
+        "risk_theoretical_eur": 16.54,
+        "pnl_eur": -16.54
       },
       {
-        "ticker": "VLTSA.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-05-19",
-        "exit_date": "2026-06-01",
-        "quantity": 40,
-        "entry": 7.4875,
-        "exit": 8.5215,
+        "ticker": "SESG.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-05-18",
+        "exit_date": "2026-05-29",
+        "quantity": 1,
+        "entry": 7.0361,
+        "exit": 8.8254,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 17.23,
-        "pnl_eur": 39.12
+        "risk_theoretical_eur": 0.6,
+        "pnl_eur": 1.73
       },
       {
         "ticker": "MERY.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-05-21",
         "exit_date": "2026-06-01",
-        "quantity": 27,
+        "quantity": 22,
         "entry": 11.992,
         "exit": 11.6641,
         "reason": "STOP",
-        "risk_theoretical_eur": 11.09,
-        "pnl_eur": -11.09
+        "risk_theoretical_eur": 9.04,
+        "pnl_eur": -9.03
+      },
+      {
+        "ticker": "VLA.PA",
+        "strategy": "REBOND_POTENTIEL",
+        "entry_date": "2026-06-01",
+        "exit_date": "2026-06-02",
+        "quantity": 1,
+        "entry": 2.6126,
+        "exit": 2.3881,
+        "reason": "STOP",
+        "risk_theoretical_eur": 0.24,
+        "pnl_eur": -0.24
       },
       {
         "ticker": "IPS.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-06-02",
         "exit_date": "2026-06-03",
-        "quantity": 12,
+        "quantity": 5,
         "entry": 37.3829,
         "exit": 35.9789,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.93,
-        "pnl_eur": -19.93
+        "risk_theoretical_eur": 8.3,
+        "pnl_eur": -8.3
+      },
+      {
+        "ticker": "SAVE.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-05-22",
+        "exit_date": "2026-06-04",
+        "quantity": 4,
+        "entry": 69.069,
+        "exit": 74.1258,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 12.36,
+        "pnl_eur": 18.22
       },
       {
         "ticker": "MT.AS",
         "strategy": "CASSURE",
         "entry_date": "2026-05-25",
         "exit_date": "2026-06-05",
-        "quantity": 3,
-        "entry": 57.8612,
-        "exit": 59.0417,
+        "quantity": 5,
+        "entry": 57.7154,
+        "exit": 58.8929,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 11.98,
-        "pnl_eur": 2.31
+        "risk_theoretical_eur": 19.92,
+        "pnl_eur": 3.85
       },
       {
         "ticker": "AKE.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-06-04",
         "exit_date": "2026-06-05",
-        "quantity": 6,
+        "quantity": 2,
         "entry": 63.113,
-        "exit": 60.4563,
+        "exit": 60.4562,
         "reason": "STOP",
-        "risk_theoretical_eur": 18.54,
-        "pnl_eur": -18.54
-      },
-      {
-        "ticker": "AF.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-05-26",
-        "exit_date": "2026-06-08",
-        "quantity": 7,
-        "entry": 11.021,
-        "exit": 11.0889,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 5.61,
-        "pnl_eur": -0.07
+        "risk_theoretical_eur": 6.18,
+        "pnl_eur": -6.18
       },
       {
         "ticker": "ACA.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-06-01",
         "exit_date": "2026-06-12",
-        "quantity": 23,
+        "quantity": 31,
         "entry": 15.998,
         "exit": 16.1251,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 13.6,
-        "pnl_eur": 0.34
+        "risk_theoretical_eur": 18.33,
+        "pnl_eur": 0.46
       },
       {
-        "ticker": "SOP.PA",
+        "ticker": "FR.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-06-02",
-        "exit_date": "2026-06-12",
+        "entry_date": "2026-06-03",
+        "exit_date": "2026-06-16",
         "quantity": 1,
-        "entry": 151.6515,
-        "exit": 144.2052,
-        "reason": "STOP",
-        "risk_theoretical_eur": 8.48,
-        "pnl_eur": -8.48
+        "entry": 13.994,
+        "exit": 14.5504,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 0.9,
+        "pnl_eur": 0.46
       },
       {
-        "ticker": "MMT.PA",
+        "ticker": "PUB.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-06-09",
-        "exit_date": "2026-06-12",
-        "quantity": 13,
-        "entry": 12.8328,
-        "exit": 12.405,
-        "reason": "STOP",
-        "risk_theoretical_eur": 6.71,
-        "pnl_eur": -6.71
+        "entry_date": "2026-06-05",
+        "exit_date": "2026-06-18",
+        "quantity": 3,
+        "entry": 85.1675,
+        "exit": 85.2458,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 11.44,
+        "pnl_eur": -1.55
       },
       {
         "ticker": "SK.PA",
@@ -2530,7 +2592,7 @@
         "entry": 52.2522,
         "exit": 51.8481,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 18.57,
+        "risk_theoretical_eur": 18.58,
         "pnl_eur": -5.38
       },
       {
@@ -2538,24 +2600,12 @@
         "strategy": "TENDANCE",
         "entry_date": "2026-06-08",
         "exit_date": "2026-06-19",
-        "quantity": 4,
+        "quantity": 3,
         "entry": 58.9589,
         "exit": 58.0419,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 12.31,
-        "pnl_eur": -5.31
-      },
-      {
-        "ticker": "AYV.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-06-15",
-        "exit_date": "2026-06-24",
-        "quantity": 6,
-        "entry": 11.6431,
-        "exit": 11.2603,
-        "reason": "STOP",
-        "risk_theoretical_eur": 2.78,
-        "pnl_eur": -2.78
+        "risk_theoretical_eur": 9.23,
+        "pnl_eur": -3.98
       },
       {
         "ticker": "AC.PA",
@@ -2570,64 +2620,64 @@
         "pnl_eur": 8.36
       },
       {
-        "ticker": "BNP.PA",
+        "ticker": "ACA.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-06-15",
-        "exit_date": "2026-06-26",
-        "quantity": 2,
-        "entry": 95.4492,
-        "exit": 97.7625,
+        "entry_date": "2026-06-17",
+        "exit_date": "2026-06-30",
+        "quantity": 4,
+        "entry": 16.6549,
+        "exit": 16.9639,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 8.06,
-        "pnl_eur": 3.27
+        "risk_theoretical_eur": 2.37,
+        "pnl_eur": 0.77
       },
       {
-        "ticker": "ACA.PA",
+        "ticker": "ADP.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-06-19",
+        "exit_date": "2026-07-02",
+        "quantity": 2,
+        "entry": 112.7126,
+        "exit": 114.0858,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 10.62,
+        "pnl_eur": 1.16
+      },
+      {
+        "ticker": "BNP.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-06-22",
         "exit_date": "2026-07-03",
-        "quantity": 34,
-        "entry": 17.1717,
-        "exit": 17.0844,
+        "quantity": 5,
+        "entry": 98.7138,
+        "exit": 99.2707,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 19.62,
-        "pnl_eur": -7.05
+        "risk_theoretical_eur": 19.03,
+        "pnl_eur": -0.68
       },
       {
         "ticker": "AMUN.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-06-22",
         "exit_date": "2026-07-03",
-        "quantity": 4,
+        "quantity": 3,
         "entry": 84.0339,
         "exit": 87.2127,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 11.37,
-        "pnl_eur": 10.32
+        "risk_theoretical_eur": 8.53,
+        "pnl_eur": 7.74
       },
       {
-        "ticker": "AF.PA",
+        "ticker": "AIR.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-06-25",
+        "entry_date": "2026-07-03",
         "exit_date": "2026-07-08",
-        "quantity": 3,
-        "entry": 13.5986,
-        "exit": 12.8312,
+        "quantity": 1,
+        "entry": 208.208,
+        "exit": 200.2788,
         "reason": "STOP",
-        "risk_theoretical_eur": 2.58,
-        "pnl_eur": -2.58
-      },
-      {
-        "ticker": "AC.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-06-29",
-        "exit_date": "2026-07-08",
-        "quantity": 3,
-        "entry": 50.4304,
-        "exit": 48.5155,
-        "reason": "STOP",
-        "risk_theoretical_eur": 6.78,
-        "pnl_eur": -6.78
+        "risk_theoretical_eur": 9.36,
+        "pnl_eur": -9.36
       },
       {
         "ticker": "BN.PA",
@@ -2640,6 +2690,18 @@
         "reason": "TIME_EXIT",
         "risk_theoretical_eur": 18.39,
         "pnl_eur": -0.91
+      },
+      {
+        "ticker": "BVI.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-07-01",
+        "exit_date": "2026-07-14",
+        "quantity": 3,
+        "entry": 26.8068,
+        "exit": 27.1628,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 3.1,
+        "pnl_eur": 0.5
       },
       {
         "ticker": "BB.PA",
@@ -2658,12 +2720,12 @@
         "strategy": "CASSURE",
         "entry_date": "2026-07-06",
         "exit_date": "2026-07-17",
-        "quantity": 18,
+        "quantity": 14,
         "entry": 12.5325,
         "exit": 13.4765,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 13.2,
-        "pnl_eur": 15.35
+        "risk_theoretical_eur": 10.27,
+        "pnl_eur": 11.94
       },
       {
         "ticker": "AI.PA",
@@ -2680,38 +2742,62 @@
       {
         "ticker": "AMUN.PA",
         "strategy": "TENDANCE",
-        "entry_date": "2026-07-09",
-        "exit_date": "2026-07-22",
-        "quantity": 1,
-        "entry": 87.7877,
-        "exit": 87.8121,
+        "entry_date": "2026-07-13",
+        "exit_date": "2026-07-24",
+        "quantity": 6,
+        "entry": 87.087,
+        "exit": 87.4625,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 3.14,
-        "pnl_eur": -0.59
+        "risk_theoretical_eur": 18.73,
+        "pnl_eur": -1.41
       },
       {
         "ticker": "EDEN.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-07-13",
+        "strategy": "CASSURE",
+        "entry_date": "2026-07-20",
         "exit_date": "2026-07-24",
-        "quantity": 14,
-        "entry": 23.5936,
-        "exit": 26.3836,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 18.06,
-        "pnl_eur": 36.61
+        "quantity": 6,
+        "entry": 26.4264,
+        "exit": 25.1875,
+        "reason": "STOP",
+        "risk_theoretical_eur": 8.52,
+        "pnl_eur": -8.52
       },
       {
-        "ticker": "MAU.PA",
+        "ticker": "COFA.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-07-23",
-        "exit_date": "2026-07-27",
+        "entry_date": "2026-07-15",
+        "exit_date": "2026-07-28",
+        "quantity": 12,
+        "entry": 16.006,
+        "exit": 15.8441,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 5.64,
+        "pnl_eur": -3.28
+      },
+      {
+        "ticker": "APAM.AS",
+        "strategy": "CASSURE",
+        "entry_date": "2026-07-27",
+        "exit_date": "2026-07-29",
         "quantity": 3,
-        "entry": 8.2128,
-        "exit": 7.8295,
-        "reason": "GAP_BELOW_STOP",
-        "risk_theoretical_eur": 1.32,
-        "pnl_eur": -1.32
+        "entry": 49.0261,
+        "exit": 46.425,
+        "reason": "STOP",
+        "risk_theoretical_eur": 8.81,
+        "pnl_eur": -8.81
+      },
+      {
+        "ticker": "BVI.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-07-30",
+        "exit_date": "2026-07-30",
+        "quantity": 10,
+        "entry": 29.1791,
+        "exit": 28.1733,
+        "reason": "STOP",
+        "risk_theoretical_eur": 12.07,
+        "pnl_eur": -12.07
       },
       {
         "ticker": "ARG.PA",
@@ -2726,52 +2812,64 @@
         "pnl_eur": 105.06
       },
       {
-        "ticker": "GFC.PA",
+        "ticker": "BIM.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-07-20",
+        "entry_date": "2026-07-29",
         "exit_date": "2026-07-31",
-        "quantity": 5,
-        "entry": 74.4243,
-        "exit": 74.875,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 12.55,
-        "pnl_eur": -0.36
+        "quantity": 1,
+        "entry": 74.1741,
+        "exit": 70.6044,
+        "reason": "STOP",
+        "risk_theoretical_eur": 4.08,
+        "pnl_eur": -4.08
+      },
+      {
+        "ticker": "ADP.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-07-31",
+        "exit_date": "2026-08-03",
+        "quantity": 1,
+        "entry": 123.7236,
+        "exit": 118.0529,
+        "reason": "STOP",
+        "risk_theoretical_eur": 6.52,
+        "pnl_eur": -6.52
       },
       {
         "ticker": "BNP.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-07-23",
         "exit_date": "2026-08-05",
-        "quantity": 2,
+        "quantity": 1,
         "entry": 102.1819,
         "exit": 108.3973,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 7.76,
-        "pnl_eur": 10.96
+        "risk_theoretical_eur": 3.88,
+        "pnl_eur": 5.48
       },
       {
         "ticker": "ACA.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-07-27",
         "exit_date": "2026-08-07",
-        "quantity": 32,
+        "quantity": 35,
         "entry": 17.9735,
         "exit": 18.9018,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 17.92,
-        "pnl_eur": 25.57
+        "risk_theoretical_eur": 19.6,
+        "pnl_eur": 27.97
       },
       {
-        "ticker": "TFI.PA",
+        "ticker": "AMUN.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-07-28",
+        "entry_date": "2026-08-04",
         "exit_date": "2026-08-10",
-        "quantity": 7,
-        "entry": 7.0771,
-        "exit": 6.943,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 1.69,
-        "pnl_eur": -1.28
+        "quantity": 2,
+        "entry": 97.1471,
+        "exit": 94.2991,
+        "reason": "STOP",
+        "risk_theoretical_eur": 7.04,
+        "pnl_eur": -7.04
       },
       {
         "ticker": "ENX.PA",
@@ -2791,11 +2889,11 @@
         "entry_date": "2026-08-03",
         "exit_date": "2026-08-14",
         "quantity": 3,
-        "entry": 61.4376,
-        "exit": 63.6763,
+        "entry": 61.2828,
+        "exit": 63.5158,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 11.19,
-        "pnl_eur": 5.4
+        "risk_theoretical_eur": 11.16,
+        "pnl_eur": 5.39
       },
       {
         "ticker": "ADP.PA",
@@ -2834,28 +2932,28 @@
         "pnl_eur": -19.15
       },
       {
-        "ticker": "ERA.PA",
+        "ticker": "WPEA.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-08-06",
         "exit_date": "2026-08-19",
-        "quantity": 4,
-        "entry": 47.2472,
-        "exit": 46.8531,
+        "quantity": 27,
+        "entry": 7.035,
+        "exit": 6.953,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 10.92,
-        "pnl_eur": -2.89
+        "risk_theoretical_eur": 4.22,
+        "pnl_eur": -3.54
       },
       {
         "ticker": "ACA.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-08-11",
         "exit_date": "2026-08-19",
-        "quantity": 4,
+        "quantity": 14,
         "entry": 19.2149,
         "exit": 18.7151,
         "reason": "STOP",
-        "risk_theoretical_eur": 2.53,
-        "pnl_eur": -2.53
+        "risk_theoretical_eur": 8.86,
+        "pnl_eur": -8.86
       },
       {
         "ticker": "FII.PA",
@@ -2868,6 +2966,18 @@
         "reason": "STOP",
         "risk_theoretical_eur": 18.68,
         "pnl_eur": -18.68
+      },
+      {
+        "ticker": "RUI.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-08-20",
+        "exit_date": "2026-08-27",
+        "quantity": 1,
+        "entry": 34.2342,
+        "exit": 33.3808,
+        "reason": "STOP",
+        "risk_theoretical_eur": 1.09,
+        "pnl_eur": -1.09
       },
       {
         "ticker": "ENX.PA",
@@ -2887,11 +2997,11 @@
         "entry_date": "2026-08-19",
         "exit_date": "2026-09-01",
         "quantity": 6,
-        "entry": 85.6856,
-        "exit": 85.5144,
+        "entry": 83.1828,
+        "exit": 83.0166,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 18.35,
-        "pnl_eur": -4.62
+        "risk_theoretical_eur": 17.81,
+        "pnl_eur": -4.49
       },
       {
         "ticker": "PUB.PA",
@@ -2906,18 +3016,6 @@
         "pnl_eur": -16.41
       },
       {
-        "ticker": "CA.PA",
-        "strategy": "REBOND_POTENTIEL",
-        "entry_date": "2026-08-20",
-        "exit_date": "2026-09-02",
-        "quantity": 1,
-        "entry": 15.6807,
-        "exit": 16.1788,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 0.53,
-        "pnl_eur": 0.39
-      },
-      {
         "ticker": "DIM.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-08-21",
@@ -2930,76 +3028,76 @@
         "pnl_eur": 2.33
       },
       {
-        "ticker": "GTT.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-08-31",
-        "exit_date": "2026-09-03",
-        "quantity": 1,
-        "entry": 212.4122,
-        "exit": 206.3372,
-        "reason": "STOP",
-        "risk_theoretical_eur": 7.54,
-        "pnl_eur": -7.54
-      },
-      {
         "ticker": "BB.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-09-02",
         "exit_date": "2026-09-04",
-        "quantity": 9,
+        "quantity": 8,
         "entry": 68.6686,
         "exit": 66.9619,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.63,
-        "pnl_eur": -19.63
+        "risk_theoretical_eur": 17.45,
+        "pnl_eur": -17.45
       },
       {
-        "ticker": "NK.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-09-07",
-        "exit_date": "2026-09-11",
-        "quantity": 2,
-        "entry": 24.1441,
-        "exit": 23.2658,
+        "ticker": "EDEN.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-08-28",
+        "exit_date": "2026-09-08",
+        "quantity": 6,
+        "entry": 30.4805,
+        "exit": 29.39,
         "reason": "STOP",
-        "risk_theoretical_eur": 2.09,
-        "pnl_eur": -2.09
+        "risk_theoretical_eur": 7.8,
+        "pnl_eur": -7.8
+      },
+      {
+        "ticker": "ITP.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-08-31",
+        "exit_date": "2026-09-11",
+        "quantity": 4,
+        "entry": 28.4684,
+        "exit": 27.4119,
+        "reason": "STOP",
+        "risk_theoretical_eur": 5.01,
+        "pnl_eur": -5.01
       },
       {
         "ticker": "FRVIA.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-09-04",
         "exit_date": "2026-09-14",
-        "quantity": 28,
+        "quantity": 17,
         "entry": 9.8699,
         "exit": 9.2513,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.19,
-        "pnl_eur": -19.19
+        "risk_theoretical_eur": 11.65,
+        "pnl_eur": -11.65
+      },
+      {
+        "ticker": "AC.PA",
+        "strategy": "REBOND_POTENTIEL",
+        "entry_date": "2026-09-09",
+        "exit_date": "2026-09-15",
+        "quantity": 5,
+        "entry": 46.6666,
+        "exit": 45.2264,
+        "reason": "STOP",
+        "risk_theoretical_eur": 8.81,
+        "pnl_eur": -8.81
       },
       {
         "ticker": "CA.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-09-03",
         "exit_date": "2026-09-16",
-        "quantity": 38,
+        "quantity": 34,
         "entry": 16.2863,
         "exit": 16.7932,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 19.68,
-        "pnl_eur": 14.86
-      },
-      {
-        "ticker": "ITP.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-09-03",
-        "exit_date": "2026-09-16",
-        "quantity": 1,
-        "entry": 28.008,
-        "exit": 28.7512,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 1.21,
-        "pnl_eur": 0.54
+        "risk_theoretical_eur": 17.61,
+        "pnl_eur": 13.3
       },
       {
         "ticker": "GTT.PA",
@@ -3018,36 +3116,36 @@
         "strategy": "CASSURE",
         "entry_date": "2026-09-14",
         "exit_date": "2026-09-18",
-        "quantity": 2,
+        "quantity": 3,
         "entry": 36.1761,
         "exit": 35.0379,
         "reason": "STOP",
-        "risk_theoretical_eur": 2.78,
-        "pnl_eur": -2.78
+        "risk_theoretical_eur": 4.16,
+        "pnl_eur": -4.16
       },
       {
         "ticker": "VK.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-09-17",
         "exit_date": "2026-09-18",
-        "quantity": 19,
+        "quantity": 17,
         "entry": 19.7397,
         "exit": 18.8483,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.5,
-        "pnl_eur": -19.5
+        "risk_theoretical_eur": 17.45,
+        "pnl_eur": -17.45
       },
       {
-        "ticker": "CA.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-09-17",
-        "exit_date": "2026-09-18",
-        "quantity": 8,
-        "entry": 16.8819,
-        "exit": 16.4408,
+        "ticker": "BVI.PA",
+        "strategy": "REBOND_POTENTIEL",
+        "entry_date": "2026-09-16",
+        "exit_date": "2026-09-21",
+        "quantity": 15,
+        "entry": 27.7577,
+        "exit": 27.1532,
         "reason": "STOP",
-        "risk_theoretical_eur": 4.46,
-        "pnl_eur": -4.46
+        "risk_theoretical_eur": 11.95,
+        "pnl_eur": -11.95
       },
       {
         "ticker": "COFA.PA",
@@ -3066,108 +3164,108 @@
         "strategy": "TENDANCE",
         "entry_date": "2026-09-22",
         "exit_date": "2026-09-23",
-        "quantity": 14,
+        "quantity": 10,
         "entry": 44.8348,
         "exit": 43.7215,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.93,
-        "pnl_eur": -19.93
+        "risk_theoretical_eur": 14.23,
+        "pnl_eur": -14.23
       },
       {
-        "ticker": "COFA.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-09-24",
-        "exit_date": "2026-09-24",
-        "quantity": 1,
-        "entry": 16.9469,
-        "exit": 16.4137,
-        "reason": "STOP",
-        "risk_theoretical_eur": 0.65,
-        "pnl_eur": -0.65
+        "ticker": "ADP.PA",
+        "strategy": "REBOND_POTENTIEL",
+        "entry_date": "2026-09-15",
+        "exit_date": "2026-09-28",
+        "quantity": 2,
+        "entry": 108.7086,
+        "exit": 110.3895,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 9.14,
+        "pnl_eur": 1.83
       },
       {
         "ticker": "SOI.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-09-15",
+        "strategy": "CASSURE",
+        "entry_date": "2026-09-22",
         "exit_date": "2026-09-28",
         "quantity": 1,
-        "entry": 122.7226,
-        "exit": 142.4075,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 15.92,
-        "pnl_eur": 18.76
+        "entry": 155.3051,
+        "exit": 139.4583,
+        "reason": "STOP",
+        "risk_theoretical_eur": 16.88,
+        "pnl_eur": -16.88
       },
       {
         "ticker": "EXENS.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-09-24",
         "exit_date": "2026-09-29",
-        "quantity": 5,
+        "quantity": 3,
         "entry": 63.063,
         "exit": 59.7327,
         "reason": "STOP",
-        "risk_theoretical_eur": 18.8,
-        "pnl_eur": -18.8
+        "risk_theoretical_eur": 11.28,
+        "pnl_eur": -11.28
       },
       {
         "ticker": "CA.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-09-21",
         "exit_date": "2026-09-30",
-        "quantity": 8,
+        "quantity": 1,
         "entry": 16.4064,
         "exit": 15.9618,
         "reason": "STOP",
-        "risk_theoretical_eur": 4.46,
-        "pnl_eur": -4.46
+        "risk_theoretical_eur": 0.56,
+        "pnl_eur": -0.56
       },
       {
         "ticker": "DEC.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-09-21",
         "exit_date": "2026-10-01",
-        "quantity": 21,
+        "quantity": 20,
         "entry": 25.065,
         "exit": 24.3073,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.54,
-        "pnl_eur": -19.54
+        "risk_theoretical_eur": 18.61,
+        "pnl_eur": -18.61
       },
       {
-        "ticker": "COFA.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-09-25",
+        "ticker": "BIM.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-09-29",
         "exit_date": "2026-10-01",
-        "quantity": 1,
-        "entry": 16.3563,
-        "exit": 15.791,
+        "quantity": 3,
+        "entry": 79.6296,
+        "exit": 76.9372,
         "reason": "STOP",
-        "risk_theoretical_eur": 0.68,
-        "pnl_eur": -0.68
+        "risk_theoretical_eur": 9.72,
+        "pnl_eur": -9.72
       },
       {
         "ticker": "ERF.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-09-30",
         "exit_date": "2026-10-02",
-        "quantity": 5,
+        "quantity": 3,
         "entry": 76.2762,
         "exit": 73.2727,
         "reason": "STOP",
-        "risk_theoretical_eur": 17.64,
-        "pnl_eur": -17.63
+        "risk_theoretical_eur": 10.58,
+        "pnl_eur": -10.58
       },
       {
-        "ticker": "AC.PA",
+        "ticker": "AF.PA",
         "strategy": "REBOND_POTENTIEL",
         "entry_date": "2026-10-01",
         "exit_date": "2026-10-05",
-        "quantity": 4,
-        "entry": 44.9049,
-        "exit": 43.4303,
+        "quantity": 2,
+        "entry": 11.6867,
+        "exit": 11.1133,
         "reason": "STOP",
-        "risk_theoretical_eur": 7.14,
-        "pnl_eur": -7.14
+        "risk_theoretical_eur": 1.31,
+        "pnl_eur": -1.31
       },
       {
         "ticker": "CAP.PA",
@@ -3182,208 +3280,352 @@
         "pnl_eur": -14.01
       },
       {
-        "ticker": "EXENS.PA",
-        "strategy": "REBOND_POTENTIEL",
-        "entry_date": "2026-10-02",
-        "exit_date": "2026-10-07",
-        "quantity": 1,
-        "entry": 59.059,
-        "exit": 55.7774,
-        "reason": "STOP",
-        "risk_theoretical_eur": 3.68,
-        "pnl_eur": -3.68
-      },
-      {
         "ticker": "MRN.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-10-05",
         "exit_date": "2026-10-07",
-        "quantity": 8,
+        "quantity": 5,
         "entry": 42.5425,
         "exit": 40.4903,
         "reason": "STOP",
-        "risk_theoretical_eur": 18.74,
-        "pnl_eur": -18.74
+        "risk_theoretical_eur": 11.71,
+        "pnl_eur": -11.71
       },
       {
         "ticker": "BOL.PA",
         "strategy": "REBOND_POTENTIEL",
         "entry_date": "2026-10-06",
         "exit_date": "2026-10-08",
-        "quantity": 85,
+        "quantity": 1,
         "entry": 3.7578,
         "exit": 3.6461,
         "reason": "STOP",
-        "risk_theoretical_eur": 11.69,
-        "pnl_eur": -11.69
-      },
-      {
-        "ticker": "STMPA.PA",
-        "strategy": "TENDANCE",
-        "entry_date": "2026-10-08",
-        "exit_date": "2026-10-09",
-        "quantity": 1,
-        "entry": 49.1241,
-        "exit": 46.3573,
-        "reason": "STOP",
-        "risk_theoretical_eur": 3.1,
-        "pnl_eur": -3.1
+        "risk_theoretical_eur": 0.14,
+        "pnl_eur": -0.14
       },
       {
         "ticker": "ATE.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-09-29",
         "exit_date": "2026-10-12",
-        "quantity": 3,
+        "quantity": 4,
         "entry": 79.1291,
         "exit": 81.1188,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 14.63,
-        "pnl_eur": 4.29
+        "risk_theoretical_eur": 19.5,
+        "pnl_eur": 5.72
       },
       {
         "ticker": "DIM.PA",
         "strategy": "TENDANCE",
-        "entry_date": "2026-10-06",
-        "exit_date": "2026-10-19",
+        "entry_date": "2026-10-02",
+        "exit_date": "2026-10-15",
         "quantity": 1,
-        "entry": 212.212,
-        "exit": 211.5882,
+        "entry": 206.0058,
+        "exit": 219.1806,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 11.24,
-        "pnl_eur": -2.11
+        "risk_theoretical_eur": 11.22,
+        "pnl_eur": 11.69
+      },
+      {
+        "ticker": "WPEA.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-10-06",
+        "exit_date": "2026-10-15",
+        "quantity": 121,
+        "entry": 7.2232,
+        "exit": 7.1149,
+        "reason": "GAP_BELOW_STOP",
+        "risk_theoretical_eur": 17.42,
+        "pnl_eur": -19.18
       },
       {
         "ticker": "MRN.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-10-08",
         "exit_date": "2026-10-20",
-        "quantity": 7,
+        "quantity": 4,
         "entry": 39.5795,
         "exit": 37.3068,
         "reason": "STOP",
-        "risk_theoretical_eur": 17.79,
-        "pnl_eur": -17.79
+        "risk_theoretical_eur": 10.17,
+        "pnl_eur": -10.17
       },
       {
-        "ticker": "CAP.PA",
-        "strategy": "TENDANCE",
+        "ticker": "EDEN.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-10-16",
+        "exit_date": "2026-10-21",
+        "quantity": 10,
+        "entry": 29.6296,
+        "exit": 28.48,
+        "reason": "STOP",
+        "risk_theoretical_eur": 13.53,
+        "pnl_eur": -13.53
+      },
+      {
+        "ticker": "GET.PA",
+        "strategy": "REBOND_POTENTIEL",
         "entry_date": "2026-10-09",
         "exit_date": "2026-10-22",
-        "quantity": 1,
-        "entry": 112.6125,
-        "exit": 126.6732,
-        "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 7.2,
-        "pnl_eur": 13.22
-      },
-      {
-        "ticker": "RUI.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-10-20",
-        "exit_date": "2026-10-22",
-        "quantity": 10,
-        "entry": 36.1561,
-        "exit": 35.1768,
-        "reason": "STOP",
-        "risk_theoretical_eur": 12.29,
-        "pnl_eur": -12.29
-      },
-      {
-        "ticker": "BIM.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-10-12",
-        "exit_date": "2026-10-23",
         "quantity": 2,
-        "entry": 83.5334,
-        "exit": 89.1108,
+        "entry": 18.8789,
+        "exit": 19.5205,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 7.28,
-        "pnl_eur": 9.95
+        "risk_theoretical_eur": 1.14,
+        "pnl_eur": 1.01
       },
       {
         "ticker": "ATE.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-10-13",
         "exit_date": "2026-10-26",
-        "quantity": 3,
+        "quantity": 4,
         "entry": 81.4313,
         "exit": 89.3605,
         "reason": "TIME_EXIT",
-        "risk_theoretical_eur": 14.5,
-        "pnl_eur": 21.99
+        "risk_theoretical_eur": 19.33,
+        "pnl_eur": 29.33
       },
       {
-        "ticker": "SW.PA",
-        "strategy": "CASSURE",
-        "entry_date": "2026-10-26",
-        "exit_date": "2026-10-29",
-        "quantity": 3,
-        "entry": 59.7097,
-        "exit": 57.8957,
-        "reason": "STOP",
-        "risk_theoretical_eur": 6.68,
-        "pnl_eur": -6.68
-      },
-      {
-        "ticker": "VIRP.PA",
-        "strategy": "CASSURE",
+        "ticker": "DEC.PA",
+        "strategy": "TENDANCE",
         "entry_date": "2026-10-21",
-        "exit_date": "2026-10-30",
-        "quantity": 1,
-        "entry": 344.344,
-        "exit": 346.653,
-        "reason": "END_OF_TEST",
-        "risk_theoretical_eur": 14.0,
-        "pnl_eur": -0.11
+        "exit_date": "2026-10-28",
+        "quantity": 10,
+        "entry": 25.2252,
+        "exit": 24.3469,
+        "reason": "STOP",
+        "risk_theoretical_eur": 10.52,
+        "pnl_eur": -10.52
+      },
+      {
+        "ticker": "CAP.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-10-16",
+        "exit_date": "2026-10-29",
+        "quantity": 2,
+        "entry": 122.4223,
+        "exit": 122.9769,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 14.56,
+        "pnl_eur": -0.61
       },
       {
         "ticker": "BVI.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-10-23",
-        "exit_date": "2026-10-30",
-        "quantity": 20,
-        "entry": 29.1491,
-        "exit": 29.2707,
-        "reason": "END_OF_TEST",
-        "risk_theoretical_eur": 19.64,
-        "pnl_eur": -1.66
+        "entry_date": "2026-10-22",
+        "exit_date": "2026-11-04",
+        "quantity": 14,
+        "entry": 28.9089,
+        "exit": 29.8701,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 13.48,
+        "pnl_eur": 10.58
       },
       {
-        "ticker": "ERF.PA",
+        "ticker": "GET.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-10-23",
-        "exit_date": "2026-10-30",
-        "quantity": 1,
-        "entry": 82.8828,
-        "exit": 87.6323,
-        "reason": "END_OF_TEST",
-        "risk_theoretical_eur": 3.54,
-        "pnl_eur": 4.15
+        "exit_date": "2026-11-05",
+        "quantity": 3,
+        "entry": 19.6696,
+        "exit": 20.3796,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 1.67,
+        "pnl_eur": 1.71
       },
       {
         "ticker": "RF.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-10-27",
-        "exit_date": "2026-10-30",
-        "quantity": 8,
+        "exit_date": "2026-11-09",
+        "quantity": 10,
         "entry": 47.9479,
-        "exit": 49.4305,
-        "reason": "END_OF_TEST",
-        "risk_theoretical_eur": 15.53,
-        "pnl_eur": 9.13
+        "exit": 50.1998,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 19.41,
+        "pnl_eur": 19.08
+      },
+      {
+        "ticker": "BN.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-10-29",
+        "exit_date": "2026-11-11",
+        "quantity": 4,
+        "entry": 63.7437,
+        "exit": 67.9919,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 8.85,
+        "pnl_eur": 15.15
       },
       {
         "ticker": "AI.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-10-30",
-        "exit_date": "2026-10-30",
-        "quantity": 1,
+        "exit_date": "2026-11-12",
+        "quantity": 3,
         "entry": 179.2591,
-        "exit": 180.7191,
+        "exit": 192.6472,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 16.48,
+        "pnl_eur": 36.26
+      },
+      {
+        "ticker": "MMB.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-11-12",
+        "exit_date": "2026-11-13",
+        "quantity": 13,
+        "entry": 19.2192,
+        "exit": 18.6658,
+        "reason": "STOP",
+        "risk_theoretical_eur": 8.92,
+        "pnl_eur": -8.92
+      },
+      {
+        "ticker": "AC.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-11-05",
+        "exit_date": "2026-11-18",
+        "quantity": 5,
+        "entry": 50.05,
+        "exit": 50.2497,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 11.32,
+        "pnl_eur": -0.76
+      },
+      {
+        "ticker": "AIR.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-11-16",
+        "exit_date": "2026-11-18",
+        "quantity": 1,
+        "entry": 207.207,
+        "exit": 198.9421,
+        "reason": "STOP",
+        "risk_theoretical_eur": 9.69,
+        "pnl_eur": -9.69
+      },
+      {
+        "ticker": "AF.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-11-06",
+        "exit_date": "2026-11-19",
+        "quantity": 4,
+        "entry": 12.8578,
+        "exit": 14.6803,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 3.29,
+        "pnl_eur": 6.9
+      },
+      {
+        "ticker": "ENGI.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-11-10",
+        "exit_date": "2026-11-20",
+        "quantity": 19,
+        "entry": 24.9249,
+        "exit": 24.0761,
+        "reason": "STOP",
+        "risk_theoretical_eur": 19.39,
+        "pnl_eur": -19.39
+      },
+      {
+        "ticker": "AC.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-11-19",
+        "exit_date": "2026-11-20",
+        "quantity": 8,
+        "entry": 50.5505,
+        "exit": 48.4215,
+        "reason": "GAP_BELOW_STOP",
+        "risk_theoretical_eur": 18.86,
+        "pnl_eur": -19.8
+      },
+      {
+        "ticker": "AMUN.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-11-19",
+        "exit_date": "2026-11-20",
+        "quantity": 1,
+        "entry": 96.4964,
+        "exit": 93.7062,
+        "reason": "GAP_BELOW_STOP",
+        "risk_theoretical_eur": 3.2,
+        "pnl_eur": -3.46
+      },
+      {
+        "ticker": "ADP.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-11-13",
+        "exit_date": "2026-11-26",
+        "quantity": 3,
+        "entry": 116.5164,
+        "exit": 117.4824,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 14.44,
+        "pnl_eur": 0.44
+      },
+      {
+        "ticker": "CS.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-11-20",
+        "exit_date": "2026-12-02",
+        "quantity": 2,
+        "entry": 45.5955,
+        "exit": 46.953,
         "reason": "END_OF_TEST",
-        "risk_theoretical_eur": 5.49,
-        "pnl_eur": 0.2
+        "risk_theoretical_eur": 3.04,
+        "pnl_eur": 2.07
+      },
+      {
+        "ticker": "DEC.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-11-23",
+        "exit_date": "2026-12-02",
+        "quantity": 18,
+        "entry": 27.1671,
+        "exit": 26.933,
+        "reason": "END_OF_TEST",
+        "risk_theoretical_eur": 19.92,
+        "pnl_eur": -7.62
+      },
+      {
+        "ticker": "LI.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-11-23",
+        "exit_date": "2026-12-02",
+        "quantity": 18,
+        "entry": 37.2372,
+        "exit": 38.6813,
+        "reason": "END_OF_TEST",
+        "risk_theoretical_eur": 19.82,
+        "pnl_eur": 21.21
+      },
+      {
+        "ticker": "RUI.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-11-23",
+        "exit_date": "2026-12-02",
+        "quantity": 2,
+        "entry": 35.7557,
+        "exit": 36.3037,
+        "reason": "END_OF_TEST",
+        "risk_theoretical_eur": 2.6,
+        "pnl_eur": 0.59
+      },
+      {
+        "ticker": "CARM.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-11-27",
+        "exit_date": "2026-12-02",
+        "quantity": 24,
+        "entry": 15.5956,
+        "exit": 16.004,
+        "reason": "END_OF_TEST",
+        "risk_theoretical_eur": 14.2,
+        "pnl_eur": 7.15
       }
     ],
     "equity_curve": [
@@ -4237,1611 +4479,1683 @@
       },
       {
         "date": "2025-04-04",
-        "equity_eur": 4940.52
+        "equity_eur": 4940.53
       },
       {
         "date": "2025-04-07",
-        "equity_eur": 4898.76
+        "equity_eur": 4898.9
       },
       {
         "date": "2025-04-08",
-        "equity_eur": 4912.0
+        "equity_eur": 4912.14
       },
       {
         "date": "2025-04-09",
-        "equity_eur": 4899.75
+        "equity_eur": 4899.9
       },
       {
         "date": "2025-04-10",
-        "equity_eur": 4917.46
+        "equity_eur": 4917.6
       },
       {
         "date": "2025-04-11",
-        "equity_eur": 4924.87
+        "equity_eur": 4925.02
       },
       {
         "date": "2025-04-14",
-        "equity_eur": 4935.79
+        "equity_eur": 4935.94
       },
       {
         "date": "2025-04-15",
-        "equity_eur": 4942.86
+        "equity_eur": 4943.0
       },
       {
         "date": "2025-04-16",
-        "equity_eur": 4936.5
+        "equity_eur": 4936.65
       },
       {
         "date": "2025-04-17",
-        "equity_eur": 4941.13
+        "equity_eur": 4941.28
       },
       {
         "date": "2025-04-22",
-        "equity_eur": 4972.06
+        "equity_eur": 4972.21
       },
       {
         "date": "2025-04-23",
-        "equity_eur": 4961.58
+        "equity_eur": 4961.73
       },
       {
         "date": "2025-04-24",
-        "equity_eur": 4969.56
+        "equity_eur": 4969.7
       },
       {
         "date": "2025-04-25",
-        "equity_eur": 4979.14
+        "equity_eur": 4979.29
       },
       {
         "date": "2025-04-28",
-        "equity_eur": 4982.0
+        "equity_eur": 4982.15
       },
       {
         "date": "2025-04-29",
-        "equity_eur": 4985.59
+        "equity_eur": 4985.74
       },
       {
         "date": "2025-04-30",
-        "equity_eur": 5002.23
+        "equity_eur": 5002.37
       },
       {
         "date": "2025-05-02",
-        "equity_eur": 4995.28
+        "equity_eur": 4995.42
       },
       {
         "date": "2025-05-05",
-        "equity_eur": 5003.9
+        "equity_eur": 5004.05
       },
       {
         "date": "2025-05-06",
-        "equity_eur": 4997.23
+        "equity_eur": 4997.38
       },
       {
         "date": "2025-05-07",
-        "equity_eur": 4982.95
+        "equity_eur": 4983.1
       },
       {
         "date": "2025-05-08",
-        "equity_eur": 4965.03
+        "equity_eur": 4965.18
       },
       {
         "date": "2025-05-09",
-        "equity_eur": 4966.66
+        "equity_eur": 4966.8
       },
       {
         "date": "2025-05-12",
-        "equity_eur": 4966.81
+        "equity_eur": 4966.95
       },
       {
         "date": "2025-05-13",
-        "equity_eur": 4960.63
+        "equity_eur": 4960.77
       },
       {
         "date": "2025-05-14",
-        "equity_eur": 4955.36
+        "equity_eur": 4955.5
       },
       {
         "date": "2025-05-15",
-        "equity_eur": 4957.14
+        "equity_eur": 4957.28
       },
       {
         "date": "2025-05-16",
-        "equity_eur": 4963.72
+        "equity_eur": 4963.86
       },
       {
         "date": "2025-05-19",
-        "equity_eur": 4961.66
+        "equity_eur": 4961.81
       },
       {
         "date": "2025-05-20",
-        "equity_eur": 4959.82
+        "equity_eur": 4959.97
       },
       {
         "date": "2025-05-21",
-        "equity_eur": 4963.33
+        "equity_eur": 4963.47
       },
       {
         "date": "2025-05-22",
-        "equity_eur": 4956.6
+        "equity_eur": 4956.74
       },
       {
         "date": "2025-05-23",
-        "equity_eur": 4936.43
+        "equity_eur": 4936.58
       },
       {
         "date": "2025-05-26",
-        "equity_eur": 4952.41
+        "equity_eur": 4952.55
       },
       {
         "date": "2025-05-27",
-        "equity_eur": 4947.68
+        "equity_eur": 4947.82
       },
       {
         "date": "2025-05-28",
-        "equity_eur": 4942.19
+        "equity_eur": 4942.33
       },
       {
         "date": "2025-05-29",
-        "equity_eur": 4949.59
+        "equity_eur": 4949.73
       },
       {
         "date": "2025-05-30",
-        "equity_eur": 4953.87
+        "equity_eur": 4954.02
       },
       {
         "date": "2025-06-02",
-        "equity_eur": 4968.09
+        "equity_eur": 4968.23
       },
       {
         "date": "2025-06-03",
-        "equity_eur": 4964.59
+        "equity_eur": 4964.73
       },
       {
         "date": "2025-06-04",
-        "equity_eur": 4963.68
+        "equity_eur": 4963.83
       },
       {
         "date": "2025-06-05",
-        "equity_eur": 4953.47
+        "equity_eur": 4953.62
       },
       {
         "date": "2025-06-06",
-        "equity_eur": 4949.03
+        "equity_eur": 4949.18
       },
       {
         "date": "2025-06-09",
-        "equity_eur": 4945.58
+        "equity_eur": 4945.73
       },
       {
         "date": "2025-06-10",
-        "equity_eur": 4955.58
+        "equity_eur": 4955.72
       },
       {
         "date": "2025-06-11",
-        "equity_eur": 4945.84
+        "equity_eur": 4945.98
       },
       {
         "date": "2025-06-12",
-        "equity_eur": 4946.7
+        "equity_eur": 4946.84
       },
       {
         "date": "2025-06-13",
-        "equity_eur": 4931.09
+        "equity_eur": 4931.23
       },
       {
         "date": "2025-06-16",
-        "equity_eur": 4928.02
+        "equity_eur": 4928.16
       },
       {
         "date": "2025-06-17",
-        "equity_eur": 4908.55
+        "equity_eur": 4908.69
       },
       {
         "date": "2025-06-18",
-        "equity_eur": 4894.22
+        "equity_eur": 4894.36
       },
       {
         "date": "2025-06-19",
-        "equity_eur": 4900.44
+        "equity_eur": 4900.59
       },
       {
         "date": "2025-06-20",
-        "equity_eur": 4924.76
+        "equity_eur": 4924.91
       },
       {
         "date": "2025-06-23",
-        "equity_eur": 4930.97
+        "equity_eur": 4931.11
       },
       {
         "date": "2025-06-24",
-        "equity_eur": 4899.37
+        "equity_eur": 4899.52
       },
       {
         "date": "2025-06-25",
-        "equity_eur": 4891.01
+        "equity_eur": 4891.15
       },
       {
         "date": "2025-06-26",
-        "equity_eur": 4892.23
+        "equity_eur": 4892.37
       },
       {
         "date": "2025-06-27",
-        "equity_eur": 4876.34
+        "equity_eur": 4876.49
       },
       {
         "date": "2025-06-30",
-        "equity_eur": 4876.37
+        "equity_eur": 4876.52
       },
       {
         "date": "2025-07-01",
-        "equity_eur": 4872.43
+        "equity_eur": 4872.58
       },
       {
         "date": "2025-07-02",
-        "equity_eur": 4876.43
+        "equity_eur": 4876.57
       },
       {
         "date": "2025-07-03",
-        "equity_eur": 4869.03
+        "equity_eur": 4869.16
       },
       {
         "date": "2025-07-04",
-        "equity_eur": 4870.73
+        "equity_eur": 4870.87
       },
       {
         "date": "2025-07-07",
-        "equity_eur": 4868.42
+        "equity_eur": 4868.55
       },
       {
         "date": "2025-07-08",
-        "equity_eur": 4875.29
+        "equity_eur": 4875.42
       },
       {
         "date": "2025-07-09",
-        "equity_eur": 4882.97
+        "equity_eur": 4883.1
       },
       {
         "date": "2025-07-10",
-        "equity_eur": 4919.38
+        "equity_eur": 4919.51
       },
       {
         "date": "2025-07-11",
-        "equity_eur": 4910.46
+        "equity_eur": 4910.59
       },
       {
         "date": "2025-07-14",
-        "equity_eur": 4901.91
+        "equity_eur": 4902.04
       },
       {
         "date": "2025-07-15",
-        "equity_eur": 4890.19
+        "equity_eur": 4890.32
       },
       {
         "date": "2025-07-16",
-        "equity_eur": 4891.49
+        "equity_eur": 4891.62
       },
       {
         "date": "2025-07-17",
-        "equity_eur": 4908.08
+        "equity_eur": 4908.21
       },
       {
         "date": "2025-07-18",
-        "equity_eur": 4920.71
+        "equity_eur": 4920.84
       },
       {
         "date": "2025-07-21",
-        "equity_eur": 4917.34
+        "equity_eur": 4917.49
       },
       {
         "date": "2025-07-22",
-        "equity_eur": 4928.75
+        "equity_eur": 4915.61
       },
       {
         "date": "2025-07-23",
-        "equity_eur": 4930.64
+        "equity_eur": 4925.24
       },
       {
         "date": "2025-07-24",
-        "equity_eur": 4922.51
+        "equity_eur": 4928.65
       },
       {
         "date": "2025-07-25",
-        "equity_eur": 4927.97
+        "equity_eur": 4924.37
       },
       {
         "date": "2025-07-28",
-        "equity_eur": 4900.06
+        "equity_eur": 4900.0
       },
       {
         "date": "2025-07-29",
-        "equity_eur": 4893.66
+        "equity_eur": 4910.05
       },
       {
         "date": "2025-07-30",
-        "equity_eur": 4906.95
+        "equity_eur": 4912.58
       },
       {
         "date": "2025-07-31",
-        "equity_eur": 4883.0
+        "equity_eur": 4883.38
       },
       {
         "date": "2025-08-01",
-        "equity_eur": 4867.03
+        "equity_eur": 4867.51
       },
       {
         "date": "2025-08-04",
-        "equity_eur": 4926.81
+        "equity_eur": 4926.97
       },
       {
         "date": "2025-08-05",
-        "equity_eur": 4927.01
+        "equity_eur": 4924.68
       },
       {
         "date": "2025-08-06",
-        "equity_eur": 4937.56
+        "equity_eur": 4934.77
       },
       {
         "date": "2025-08-07",
-        "equity_eur": 4935.48
+        "equity_eur": 4933.96
       },
       {
         "date": "2025-08-08",
-        "equity_eur": 4939.64
+        "equity_eur": 4940.53
       },
       {
         "date": "2025-08-11",
-        "equity_eur": 4923.51
+        "equity_eur": 4923.82
       },
       {
         "date": "2025-08-12",
-        "equity_eur": 4935.66
+        "equity_eur": 4935.61
       },
       {
         "date": "2025-08-13",
-        "equity_eur": 4941.9
+        "equity_eur": 4942.85
       },
       {
         "date": "2025-08-14",
-        "equity_eur": 4942.01
+        "equity_eur": 4943.4
       },
       {
         "date": "2025-08-15",
-        "equity_eur": 4947.74
+        "equity_eur": 4949.14
       },
       {
         "date": "2025-08-18",
-        "equity_eur": 4951.58
+        "equity_eur": 4952.97
       },
       {
         "date": "2025-08-19",
-        "equity_eur": 4961.43
+        "equity_eur": 4962.83
       },
       {
         "date": "2025-08-20",
-        "equity_eur": 4953.25
+        "equity_eur": 4954.64
       },
       {
         "date": "2025-08-21",
-        "equity_eur": 4952.33
+        "equity_eur": 4953.72
       },
       {
         "date": "2025-08-22",
-        "equity_eur": 4976.71
+        "equity_eur": 4978.1
       },
       {
         "date": "2025-08-25",
-        "equity_eur": 4954.85
+        "equity_eur": 4956.27
       },
       {
         "date": "2025-08-26",
-        "equity_eur": 4894.22
+        "equity_eur": 4895.37
       },
       {
         "date": "2025-08-27",
-        "equity_eur": 4866.99
+        "equity_eur": 4867.84
       },
       {
         "date": "2025-08-28",
-        "equity_eur": 4857.32
+        "equity_eur": 4858.36
       },
       {
         "date": "2025-08-29",
-        "equity_eur": 4849.01
+        "equity_eur": 4848.23
       },
       {
         "date": "2025-09-01",
-        "equity_eur": 4857.64
-      },
-      {
-        "date": "2025-09-02",
-        "equity_eur": 4870.63
-      },
-      {
-        "date": "2025-09-03",
-        "equity_eur": 4866.85
-      },
-      {
-        "date": "2025-09-04",
-        "equity_eur": 4869.91
-      },
-      {
-        "date": "2025-09-05",
-        "equity_eur": 4862.12
-      },
-      {
-        "date": "2025-09-08",
-        "equity_eur": 4852.08
-      },
-      {
-        "date": "2025-09-09",
-        "equity_eur": 4838.25
-      },
-      {
-        "date": "2025-09-10",
-        "equity_eur": 4816.91
-      },
-      {
-        "date": "2025-09-11",
-        "equity_eur": 4829.87
-      },
-      {
-        "date": "2025-09-12",
-        "equity_eur": 4832.77
-      },
-      {
-        "date": "2025-09-15",
-        "equity_eur": 4830.51
-      },
-      {
-        "date": "2025-09-16",
-        "equity_eur": 4820.06
-      },
-      {
-        "date": "2025-09-17",
-        "equity_eur": 4817.87
-      },
-      {
-        "date": "2025-09-18",
-        "equity_eur": 4835.59
-      },
-      {
-        "date": "2025-09-19",
-        "equity_eur": 4833.81
-      },
-      {
-        "date": "2025-09-22",
-        "equity_eur": 4837.88
-      },
-      {
-        "date": "2025-09-23",
-        "equity_eur": 4840.22
-      },
-      {
-        "date": "2025-09-24",
-        "equity_eur": 4837.15
-      },
-      {
-        "date": "2025-09-25",
-        "equity_eur": 4825.83
-      },
-      {
-        "date": "2025-09-26",
-        "equity_eur": 4843.98
-      },
-      {
-        "date": "2025-09-29",
         "equity_eur": 4857.73
       },
       {
-        "date": "2025-09-30",
-        "equity_eur": 4836.65
+        "date": "2025-09-02",
+        "equity_eur": 4869.27
       },
       {
-        "date": "2025-10-01",
-        "equity_eur": 4889.18
+        "date": "2025-09-03",
+        "equity_eur": 4866.72
       },
       {
-        "date": "2025-10-02",
-        "equity_eur": 4895.32
+        "date": "2025-09-04",
+        "equity_eur": 4870.47
       },
       {
-        "date": "2025-10-03",
-        "equity_eur": 4921.46
-      },
-      {
-        "date": "2025-10-06",
-        "equity_eur": 4903.29
-      },
-      {
-        "date": "2025-10-07",
-        "equity_eur": 4899.46
-      },
-      {
-        "date": "2025-10-08",
-        "equity_eur": 4938.8
-      },
-      {
-        "date": "2025-10-09",
-        "equity_eur": 4919.79
-      },
-      {
-        "date": "2025-10-10",
-        "equity_eur": 4883.39
-      },
-      {
-        "date": "2025-10-13",
-        "equity_eur": 4891.82
-      },
-      {
-        "date": "2025-10-14",
-        "equity_eur": 4881.62
-      },
-      {
-        "date": "2025-10-15",
-        "equity_eur": 4904.79
-      },
-      {
-        "date": "2025-10-16",
-        "equity_eur": 4894.42
-      },
-      {
-        "date": "2025-10-17",
-        "equity_eur": 4880.07
-      },
-      {
-        "date": "2025-10-20",
-        "equity_eur": 4891.44
-      },
-      {
-        "date": "2025-10-21",
-        "equity_eur": 4877.17
-      },
-      {
-        "date": "2025-10-22",
-        "equity_eur": 4887.3
-      },
-      {
-        "date": "2025-10-23",
-        "equity_eur": 4873.81
-      },
-      {
-        "date": "2025-10-24",
-        "equity_eur": 4884.24
-      },
-      {
-        "date": "2025-10-27",
-        "equity_eur": 4880.02
-      },
-      {
-        "date": "2025-10-28",
-        "equity_eur": 4887.81
-      },
-      {
-        "date": "2025-10-29",
-        "equity_eur": 4882.54
-      },
-      {
-        "date": "2025-10-30",
-        "equity_eur": 4869.31
-      },
-      {
-        "date": "2025-10-31",
-        "equity_eur": 4864.18
-      },
-      {
-        "date": "2025-11-03",
-        "equity_eur": 4891.27
-      },
-      {
-        "date": "2025-11-04",
-        "equity_eur": 4852.44
-      },
-      {
-        "date": "2025-11-05",
-        "equity_eur": 4846.22
-      },
-      {
-        "date": "2025-11-06",
-        "equity_eur": 4818.28
-      },
-      {
-        "date": "2025-11-07",
-        "equity_eur": 4810.02
-      },
-      {
-        "date": "2025-11-10",
-        "equity_eur": 4832.8
-      },
-      {
-        "date": "2025-11-11",
-        "equity_eur": 4850.31
-      },
-      {
-        "date": "2025-11-12",
-        "equity_eur": 4850.16
-      },
-      {
-        "date": "2025-11-13",
-        "equity_eur": 4857.77
-      },
-      {
-        "date": "2025-11-14",
-        "equity_eur": 4853.0
-      },
-      {
-        "date": "2025-11-17",
-        "equity_eur": 4837.42
-      },
-      {
-        "date": "2025-11-18",
-        "equity_eur": 4822.52
-      },
-      {
-        "date": "2025-11-19",
-        "equity_eur": 4819.1
-      },
-      {
-        "date": "2025-11-20",
-        "equity_eur": 4818.57
-      },
-      {
-        "date": "2025-11-21",
-        "equity_eur": 4816.53
-      },
-      {
-        "date": "2025-11-24",
-        "equity_eur": 4835.57
-      },
-      {
-        "date": "2025-11-25",
-        "equity_eur": 4860.62
-      },
-      {
-        "date": "2025-11-26",
-        "equity_eur": 4878.88
-      },
-      {
-        "date": "2025-11-27",
-        "equity_eur": 4875.87
-      },
-      {
-        "date": "2025-11-28",
-        "equity_eur": 4892.03
-      },
-      {
-        "date": "2025-12-01",
-        "equity_eur": 4893.37
-      },
-      {
-        "date": "2025-12-02",
-        "equity_eur": 4892.91
-      },
-      {
-        "date": "2025-12-03",
-        "equity_eur": 4890.06
-      },
-      {
-        "date": "2025-12-04",
-        "equity_eur": 4891.03
-      },
-      {
-        "date": "2025-12-05",
-        "equity_eur": 4885.29
-      },
-      {
-        "date": "2025-12-08",
-        "equity_eur": 4883.25
-      },
-      {
-        "date": "2025-12-09",
-        "equity_eur": 4856.1
-      },
-      {
-        "date": "2025-12-10",
-        "equity_eur": 4853.31
-      },
-      {
-        "date": "2025-12-11",
-        "equity_eur": 4868.5
-      },
-      {
-        "date": "2025-12-12",
-        "equity_eur": 4850.57
-      },
-      {
-        "date": "2025-12-15",
-        "equity_eur": 4858.78
-      },
-      {
-        "date": "2025-12-16",
-        "equity_eur": 4860.44
-      },
-      {
-        "date": "2025-12-17",
-        "equity_eur": 4868.74
-      },
-      {
-        "date": "2025-12-18",
-        "equity_eur": 4869.79
-      },
-      {
-        "date": "2025-12-19",
-        "equity_eur": 4875.88
-      },
-      {
-        "date": "2025-12-22",
-        "equity_eur": 4872.2
-      },
-      {
-        "date": "2025-12-23",
-        "equity_eur": 4857.42
-      },
-      {
-        "date": "2025-12-24",
-        "equity_eur": 4848.69
-      },
-      {
-        "date": "2025-12-29",
-        "equity_eur": 4852.77
-      },
-      {
-        "date": "2025-12-30",
-        "equity_eur": 4862.28
-      },
-      {
-        "date": "2025-12-31",
-        "equity_eur": 4862.38
-      },
-      {
-        "date": "2026-01-02",
-        "equity_eur": 4887.81
-      },
-      {
-        "date": "2026-01-05",
-        "equity_eur": 4879.46
-      },
-      {
-        "date": "2026-01-06",
-        "equity_eur": 4871.65
-      },
-      {
-        "date": "2026-01-07",
-        "equity_eur": 4907.02
-      },
-      {
-        "date": "2026-01-08",
-        "equity_eur": 4912.4
-      },
-      {
-        "date": "2026-01-09",
-        "equity_eur": 4890.26
-      },
-      {
-        "date": "2026-01-12",
-        "equity_eur": 4893.22
-      },
-      {
-        "date": "2026-01-13",
-        "equity_eur": 4886.06
-      },
-      {
-        "date": "2026-01-14",
-        "equity_eur": 4873.74
-      },
-      {
-        "date": "2026-01-15",
-        "equity_eur": 4883.13
-      },
-      {
-        "date": "2026-01-16",
-        "equity_eur": 4891.74
-      },
-      {
-        "date": "2026-01-19",
-        "equity_eur": 4895.08
-      },
-      {
-        "date": "2026-01-20",
-        "equity_eur": 4878.85
-      },
-      {
-        "date": "2026-01-21",
-        "equity_eur": 4863.78
-      },
-      {
-        "date": "2026-01-22",
-        "equity_eur": 4891.83
-      },
-      {
-        "date": "2026-01-23",
-        "equity_eur": 4897.75
-      },
-      {
-        "date": "2026-01-26",
-        "equity_eur": 4880.7
-      },
-      {
-        "date": "2026-01-27",
-        "equity_eur": 4868.6
-      },
-      {
-        "date": "2026-01-28",
-        "equity_eur": 4872.53
-      },
-      {
-        "date": "2026-01-29",
-        "equity_eur": 4861.78
-      },
-      {
-        "date": "2026-01-30",
-        "equity_eur": 4858.56
-      },
-      {
-        "date": "2026-02-02",
-        "equity_eur": 4862.42
-      },
-      {
-        "date": "2026-02-03",
-        "equity_eur": 4841.87
-      },
-      {
-        "date": "2026-02-04",
-        "equity_eur": 4827.38
-      },
-      {
-        "date": "2026-02-05",
-        "equity_eur": 4813.79
-      },
-      {
-        "date": "2026-02-06",
-        "equity_eur": 4818.52
-      },
-      {
-        "date": "2026-02-09",
-        "equity_eur": 4827.3
-      },
-      {
-        "date": "2026-02-10",
-        "equity_eur": 4862.84
-      },
-      {
-        "date": "2026-02-11",
-        "equity_eur": 4870.25
-      },
-      {
-        "date": "2026-02-12",
+        "date": "2025-09-05",
         "equity_eur": 4867.45
       },
       {
+        "date": "2025-09-08",
+        "equity_eur": 4865.59
+      },
+      {
+        "date": "2025-09-09",
+        "equity_eur": 4864.35
+      },
+      {
+        "date": "2025-09-10",
+        "equity_eur": 4836.07
+      },
+      {
+        "date": "2025-09-11",
+        "equity_eur": 4843.13
+      },
+      {
+        "date": "2025-09-12",
+        "equity_eur": 4852.48
+      },
+      {
+        "date": "2025-09-15",
+        "equity_eur": 4849.44
+      },
+      {
+        "date": "2025-09-16",
+        "equity_eur": 4844.94
+      },
+      {
+        "date": "2025-09-17",
+        "equity_eur": 4845.98
+      },
+      {
+        "date": "2025-09-18",
+        "equity_eur": 4855.56
+      },
+      {
+        "date": "2025-09-19",
+        "equity_eur": 4853.38
+      },
+      {
+        "date": "2025-09-22",
+        "equity_eur": 4857.27
+      },
+      {
+        "date": "2025-09-23",
+        "equity_eur": 4858.85
+      },
+      {
+        "date": "2025-09-24",
+        "equity_eur": 4841.09
+      },
+      {
+        "date": "2025-09-25",
+        "equity_eur": 4829.67
+      },
+      {
+        "date": "2025-09-26",
+        "equity_eur": 4852.74
+      },
+      {
+        "date": "2025-09-29",
+        "equity_eur": 4841.26
+      },
+      {
+        "date": "2025-09-30",
+        "equity_eur": 4831.08
+      },
+      {
+        "date": "2025-10-01",
+        "equity_eur": 4894.71
+      },
+      {
+        "date": "2025-10-02",
+        "equity_eur": 4903.97
+      },
+      {
+        "date": "2025-10-03",
+        "equity_eur": 4928.95
+      },
+      {
+        "date": "2025-10-06",
+        "equity_eur": 4910.27
+      },
+      {
+        "date": "2025-10-07",
+        "equity_eur": 4905.78
+      },
+      {
+        "date": "2025-10-08",
+        "equity_eur": 4924.94
+      },
+      {
+        "date": "2025-10-09",
+        "equity_eur": 4912.56
+      },
+      {
+        "date": "2025-10-10",
+        "equity_eur": 4894.92
+      },
+      {
+        "date": "2025-10-13",
+        "equity_eur": 4880.45
+      },
+      {
+        "date": "2025-10-14",
+        "equity_eur": 4880.28
+      },
+      {
+        "date": "2025-10-15",
+        "equity_eur": 4888.3
+      },
+      {
+        "date": "2025-10-16",
+        "equity_eur": 4883.76
+      },
+      {
+        "date": "2025-10-17",
+        "equity_eur": 4860.75
+      },
+      {
+        "date": "2025-10-20",
+        "equity_eur": 4884.3
+      },
+      {
+        "date": "2025-10-21",
+        "equity_eur": 4890.92
+      },
+      {
+        "date": "2025-10-22",
+        "equity_eur": 4887.33
+      },
+      {
+        "date": "2025-10-23",
+        "equity_eur": 4892.21
+      },
+      {
+        "date": "2025-10-24",
+        "equity_eur": 4897.36
+      },
+      {
+        "date": "2025-10-27",
+        "equity_eur": 4890.22
+      },
+      {
+        "date": "2025-10-28",
+        "equity_eur": 4866.42
+      },
+      {
+        "date": "2025-10-29",
+        "equity_eur": 4856.03
+      },
+      {
+        "date": "2025-10-30",
+        "equity_eur": 4833.51
+      },
+      {
+        "date": "2025-10-31",
+        "equity_eur": 4844.35
+      },
+      {
+        "date": "2025-11-03",
+        "equity_eur": 4879.15
+      },
+      {
+        "date": "2025-11-04",
+        "equity_eur": 4857.87
+      },
+      {
+        "date": "2025-11-05",
+        "equity_eur": 4853.44
+      },
+      {
+        "date": "2025-11-06",
+        "equity_eur": 4821.53
+      },
+      {
+        "date": "2025-11-07",
+        "equity_eur": 4812.59
+      },
+      {
+        "date": "2025-11-10",
+        "equity_eur": 4832.95
+      },
+      {
+        "date": "2025-11-11",
+        "equity_eur": 4850.07
+      },
+      {
+        "date": "2025-11-12",
+        "equity_eur": 4847.34
+      },
+      {
+        "date": "2025-11-13",
+        "equity_eur": 4853.77
+      },
+      {
+        "date": "2025-11-14",
+        "equity_eur": 4847.36
+      },
+      {
+        "date": "2025-11-17",
+        "equity_eur": 4829.18
+      },
+      {
+        "date": "2025-11-18",
+        "equity_eur": 4819.13
+      },
+      {
+        "date": "2025-11-19",
+        "equity_eur": 4817.51
+      },
+      {
+        "date": "2025-11-20",
+        "equity_eur": 4814.41
+      },
+      {
+        "date": "2025-11-21",
+        "equity_eur": 4811.33
+      },
+      {
+        "date": "2025-11-24",
+        "equity_eur": 4825.18
+      },
+      {
+        "date": "2025-11-25",
+        "equity_eur": 4856.52
+      },
+      {
+        "date": "2025-11-26",
+        "equity_eur": 4874.7
+      },
+      {
+        "date": "2025-11-27",
+        "equity_eur": 4873.04
+      },
+      {
+        "date": "2025-11-28",
+        "equity_eur": 4887.08
+      },
+      {
+        "date": "2025-12-01",
+        "equity_eur": 4888.08
+      },
+      {
+        "date": "2025-12-02",
+        "equity_eur": 4889.39
+      },
+      {
+        "date": "2025-12-03",
+        "equity_eur": 4872.14
+      },
+      {
+        "date": "2025-12-04",
+        "equity_eur": 4874.02
+      },
+      {
+        "date": "2025-12-05",
+        "equity_eur": 4867.27
+      },
+      {
+        "date": "2025-12-08",
+        "equity_eur": 4860.27
+      },
+      {
+        "date": "2025-12-09",
+        "equity_eur": 4833.43
+      },
+      {
+        "date": "2025-12-10",
+        "equity_eur": 4823.68
+      },
+      {
+        "date": "2025-12-11",
+        "equity_eur": 4848.22
+      },
+      {
+        "date": "2025-12-12",
+        "equity_eur": 4838.87
+      },
+      {
+        "date": "2025-12-15",
+        "equity_eur": 4845.69
+      },
+      {
+        "date": "2025-12-16",
+        "equity_eur": 4859.35
+      },
+      {
+        "date": "2025-12-17",
+        "equity_eur": 4859.15
+      },
+      {
+        "date": "2025-12-18",
+        "equity_eur": 4864.73
+      },
+      {
+        "date": "2025-12-19",
+        "equity_eur": 4857.72
+      },
+      {
+        "date": "2025-12-23",
+        "equity_eur": 4846.35
+      },
+      {
+        "date": "2025-12-24",
+        "equity_eur": 4840.19
+      },
+      {
+        "date": "2026-01-05",
+        "equity_eur": 4841.01
+      },
+      {
+        "date": "2026-01-06",
+        "equity_eur": 4857.7
+      },
+      {
+        "date": "2026-01-07",
+        "equity_eur": 4873.28
+      },
+      {
+        "date": "2026-01-08",
+        "equity_eur": 4873.97
+      },
+      {
+        "date": "2026-01-09",
+        "equity_eur": 4872.15
+      },
+      {
+        "date": "2026-01-12",
+        "equity_eur": 4860.96
+      },
+      {
+        "date": "2026-01-13",
+        "equity_eur": 4845.44
+      },
+      {
+        "date": "2026-01-14",
+        "equity_eur": 4836.8
+      },
+      {
+        "date": "2026-01-15",
+        "equity_eur": 4838.01
+      },
+      {
+        "date": "2026-01-16",
+        "equity_eur": 4834.71
+      },
+      {
+        "date": "2026-01-19",
+        "equity_eur": 4831.72
+      },
+      {
+        "date": "2026-01-20",
+        "equity_eur": 4814.64
+      },
+      {
+        "date": "2026-01-21",
+        "equity_eur": 4791.91
+      },
+      {
+        "date": "2026-01-22",
+        "equity_eur": 4799.1
+      },
+      {
+        "date": "2026-01-23",
+        "equity_eur": 4804.97
+      },
+      {
+        "date": "2026-01-26",
+        "equity_eur": 4800.66
+      },
+      {
+        "date": "2026-01-27",
+        "equity_eur": 4794.34
+      },
+      {
+        "date": "2026-01-28",
+        "equity_eur": 4799.19
+      },
+      {
+        "date": "2026-01-29",
+        "equity_eur": 4800.14
+      },
+      {
+        "date": "2026-01-30",
+        "equity_eur": 4799.82
+      },
+      {
+        "date": "2026-02-02",
+        "equity_eur": 4809.9
+      },
+      {
+        "date": "2026-02-03",
+        "equity_eur": 4792.79
+      },
+      {
+        "date": "2026-02-04",
+        "equity_eur": 4787.65
+      },
+      {
+        "date": "2026-02-05",
+        "equity_eur": 4774.93
+      },
+      {
+        "date": "2026-02-06",
+        "equity_eur": 4771.88
+      },
+      {
+        "date": "2026-02-09",
+        "equity_eur": 4792.25
+      },
+      {
+        "date": "2026-02-10",
+        "equity_eur": 4833.15
+      },
+      {
+        "date": "2026-02-11",
+        "equity_eur": 4827.94
+      },
+      {
+        "date": "2026-02-12",
+        "equity_eur": 4821.28
+      },
+      {
         "date": "2026-02-13",
-        "equity_eur": 4862.13
+        "equity_eur": 4839.38
       },
       {
         "date": "2026-02-16",
-        "equity_eur": 4863.73
+        "equity_eur": 4828.65
       },
       {
         "date": "2026-02-17",
-        "equity_eur": 4865.2
+        "equity_eur": 4839.27
       },
       {
         "date": "2026-02-18",
-        "equity_eur": 4850.56
+        "equity_eur": 4830.28
       },
       {
         "date": "2026-02-19",
-        "equity_eur": 4842.88
+        "equity_eur": 4825.64
       },
       {
         "date": "2026-02-20",
-        "equity_eur": 4835.48
+        "equity_eur": 4808.45
       },
       {
         "date": "2026-02-23",
-        "equity_eur": 4858.95
+        "equity_eur": 4826.66
       },
       {
         "date": "2026-02-24",
-        "equity_eur": 4848.07
+        "equity_eur": 4832.94
       },
       {
         "date": "2026-02-25",
-        "equity_eur": 4853.2
+        "equity_eur": 4809.62
       },
       {
         "date": "2026-02-26",
-        "equity_eur": 4878.92
+        "equity_eur": 4827.23
       },
       {
         "date": "2026-02-27",
-        "equity_eur": 4877.13
+        "equity_eur": 4811.74
       },
       {
         "date": "2026-03-02",
-        "equity_eur": 4861.58
+        "equity_eur": 4786.1
       },
       {
         "date": "2026-03-03",
-        "equity_eur": 4799.65
+        "equity_eur": 4727.05
       },
       {
         "date": "2026-03-04",
-        "equity_eur": 4796.74
+        "equity_eur": 4751.76
       },
       {
         "date": "2026-03-05",
-        "equity_eur": 4794.1
+        "equity_eur": 4718.17
       },
       {
         "date": "2026-03-06",
-        "equity_eur": 4786.03
+        "equity_eur": 4722.93
       },
       {
         "date": "2026-03-09",
-        "equity_eur": 4756.06
+        "equity_eur": 4714.87
       },
       {
         "date": "2026-03-10",
-        "equity_eur": 4759.97
+        "equity_eur": 4728.13
       },
       {
         "date": "2026-03-11",
-        "equity_eur": 4776.8
+        "equity_eur": 4722.86
       },
       {
         "date": "2026-03-12",
-        "equity_eur": 4791.27
+        "equity_eur": 4721.14
       },
       {
         "date": "2026-03-13",
-        "equity_eur": 4786.13
+        "equity_eur": 4723.1
       },
       {
         "date": "2026-03-16",
-        "equity_eur": 4813.07
+        "equity_eur": 4741.89
       },
       {
         "date": "2026-03-17",
-        "equity_eur": 4811.16
+        "equity_eur": 4746.97
       },
       {
         "date": "2026-03-18",
-        "equity_eur": 4833.38
+        "equity_eur": 4752.36
       },
       {
         "date": "2026-03-19",
-        "equity_eur": 4789.57
+        "equity_eur": 4749.96
       },
       {
         "date": "2026-03-20",
-        "equity_eur": 4765.04
+        "equity_eur": 4718.24
       },
       {
         "date": "2026-03-23",
-        "equity_eur": 4738.0
+        "equity_eur": 4708.04
       },
       {
         "date": "2026-03-24",
-        "equity_eur": 4708.63
+        "equity_eur": 4692.43
       },
       {
         "date": "2026-03-25",
-        "equity_eur": 4707.8
+        "equity_eur": 4691.96
       },
       {
         "date": "2026-03-26",
-        "equity_eur": 4726.17
+        "equity_eur": 4685.45
       },
       {
         "date": "2026-03-27",
-        "equity_eur": 4707.48
+        "equity_eur": 4676.2
       },
       {
         "date": "2026-03-30",
-        "equity_eur": 4716.73
+        "equity_eur": 4678.5
       },
       {
         "date": "2026-03-31",
-        "equity_eur": 4729.65
+        "equity_eur": 4683.56
       },
       {
         "date": "2026-04-01",
-        "equity_eur": 4722.04
+        "equity_eur": 4677.86
       },
       {
         "date": "2026-04-02",
-        "equity_eur": 4751.81
+        "equity_eur": 4680.06
       },
       {
         "date": "2026-04-07",
-        "equity_eur": 4746.8
+        "equity_eur": 4674.3
       },
       {
         "date": "2026-04-08",
-        "equity_eur": 4760.11
+        "equity_eur": 4697.01
       },
       {
         "date": "2026-04-09",
-        "equity_eur": 4782.45
+        "equity_eur": 4716.71
       },
       {
         "date": "2026-04-10",
-        "equity_eur": 4782.12
+        "equity_eur": 4728.94
       },
       {
         "date": "2026-04-13",
-        "equity_eur": 4777.01
+        "equity_eur": 4725.08
       },
       {
         "date": "2026-04-14",
-        "equity_eur": 4800.5
+        "equity_eur": 4731.53
       },
       {
         "date": "2026-04-15",
-        "equity_eur": 4806.47
+        "equity_eur": 4749.94
       },
       {
         "date": "2026-04-16",
-        "equity_eur": 4816.38
+        "equity_eur": 4748.19
       },
       {
         "date": "2026-04-17",
-        "equity_eur": 4795.99
+        "equity_eur": 4745.42
       },
       {
         "date": "2026-04-20",
-        "equity_eur": 4792.05
+        "equity_eur": 4732.45
       },
       {
         "date": "2026-04-21",
-        "equity_eur": 4745.68
+        "equity_eur": 4721.06
       },
       {
         "date": "2026-04-22",
-        "equity_eur": 4752.15
+        "equity_eur": 4722.69
       },
       {
         "date": "2026-04-23",
-        "equity_eur": 4775.27
+        "equity_eur": 4734.36
       },
       {
         "date": "2026-04-24",
-        "equity_eur": 4791.93
+        "equity_eur": 4741.06
       },
       {
         "date": "2026-04-27",
-        "equity_eur": 4770.42
+        "equity_eur": 4727.19
       },
       {
         "date": "2026-04-28",
-        "equity_eur": 4768.98
+        "equity_eur": 4723.11
       },
       {
         "date": "2026-04-29",
-        "equity_eur": 4754.82
+        "equity_eur": 4708.57
       },
       {
         "date": "2026-04-30",
-        "equity_eur": 4762.02
+        "equity_eur": 4722.07
       },
       {
         "date": "2026-05-04",
-        "equity_eur": 4761.05
+        "equity_eur": 4730.98
       },
       {
         "date": "2026-05-05",
-        "equity_eur": 4773.55
+        "equity_eur": 4739.08
       },
       {
         "date": "2026-05-06",
-        "equity_eur": 4779.92
-      },
-      {
-        "date": "2026-05-07",
-        "equity_eur": 4753.69
-      },
-      {
-        "date": "2026-05-08",
-        "equity_eur": 4741.65
-      },
-      {
-        "date": "2026-05-11",
-        "equity_eur": 4748.68
-      },
-      {
-        "date": "2026-05-12",
-        "equity_eur": 4724.85
-      },
-      {
-        "date": "2026-05-13",
         "equity_eur": 4744.01
       },
       {
+        "date": "2026-05-07",
+        "equity_eur": 4722.94
+      },
+      {
+        "date": "2026-05-08",
+        "equity_eur": 4701.74
+      },
+      {
+        "date": "2026-05-11",
+        "equity_eur": 4708.56
+      },
+      {
+        "date": "2026-05-12",
+        "equity_eur": 4695.25
+      },
+      {
+        "date": "2026-05-13",
+        "equity_eur": 4708.66
+      },
+      {
         "date": "2026-05-14",
-        "equity_eur": 4765.69
+        "equity_eur": 4734.04
       },
       {
         "date": "2026-05-15",
-        "equity_eur": 4753.32
+        "equity_eur": 4716.37
       },
       {
         "date": "2026-05-18",
-        "equity_eur": 4767.59
+        "equity_eur": 4726.79
       },
       {
         "date": "2026-05-19",
-        "equity_eur": 4763.56
+        "equity_eur": 4715.58
       },
       {
         "date": "2026-05-20",
-        "equity_eur": 4777.52
+        "equity_eur": 4725.16
       },
       {
         "date": "2026-05-21",
-        "equity_eur": 4763.14
+        "equity_eur": 4689.86
       },
       {
         "date": "2026-05-22",
-        "equity_eur": 4758.97
+        "equity_eur": 4690.1
       },
       {
         "date": "2026-05-25",
-        "equity_eur": 4770.85
+        "equity_eur": 4701.68
       },
       {
         "date": "2026-05-26",
-        "equity_eur": 4759.48
+        "equity_eur": 4696.29
       },
       {
         "date": "2026-05-27",
-        "equity_eur": 4755.81
+        "equity_eur": 4686.34
       },
       {
         "date": "2026-05-28",
-        "equity_eur": 4756.24
+        "equity_eur": 4683.29
       },
       {
         "date": "2026-05-29",
-        "equity_eur": 4761.58
+        "equity_eur": 4684.45
       },
       {
         "date": "2026-06-01",
-        "equity_eur": 4754.86
+        "equity_eur": 4670.89
       },
       {
         "date": "2026-06-02",
-        "equity_eur": 4747.28
+        "equity_eur": 4686.82
       },
       {
         "date": "2026-06-03",
-        "equity_eur": 4732.35
+        "equity_eur": 4683.62
       },
       {
         "date": "2026-06-04",
-        "equity_eur": 4728.63
+        "equity_eur": 4684.82
       },
       {
         "date": "2026-06-05",
-        "equity_eur": 4711.62
+        "equity_eur": 4661.85
       },
       {
         "date": "2026-06-08",
-        "equity_eur": 4708.02
+        "equity_eur": 4660.51
       },
       {
         "date": "2026-06-09",
-        "equity_eur": 4705.21
+        "equity_eur": 4662.26
       },
       {
         "date": "2026-06-10",
-        "equity_eur": 4698.42
+        "equity_eur": 4656.21
       },
       {
         "date": "2026-06-11",
-        "equity_eur": 4692.29
+        "equity_eur": 4654.26
       },
       {
         "date": "2026-06-12",
-        "equity_eur": 4710.49
+        "equity_eur": 4684.23
       },
       {
         "date": "2026-06-15",
-        "equity_eur": 4710.8
+        "equity_eur": 4685.83
       },
       {
         "date": "2026-06-16",
-        "equity_eur": 4709.18
+        "equity_eur": 4687.08
       },
       {
         "date": "2026-06-17",
-        "equity_eur": 4701.69
+        "equity_eur": 4675.95
       },
       {
         "date": "2026-06-18",
-        "equity_eur": 4699.88
+        "equity_eur": 4668.75
       },
       {
         "date": "2026-06-19",
-        "equity_eur": 4687.02
+        "equity_eur": 4650.12
       },
       {
         "date": "2026-06-22",
-        "equity_eur": 4684.2
+        "equity_eur": 4650.66
       },
       {
         "date": "2026-06-23",
-        "equity_eur": 4687.44
+        "equity_eur": 4653.13
       },
       {
         "date": "2026-06-24",
-        "equity_eur": 4683.79
+        "equity_eur": 4663.16
       },
       {
         "date": "2026-06-25",
-        "equity_eur": 4704.95
+        "equity_eur": 4685.14
       },
       {
         "date": "2026-06-26",
-        "equity_eur": 4683.71
+        "equity_eur": 4664.91
       },
       {
         "date": "2026-06-29",
-        "equity_eur": 4673.64
+        "equity_eur": 4654.55
       },
       {
         "date": "2026-06-30",
-        "equity_eur": 4684.75
+        "equity_eur": 4664.69
       },
       {
         "date": "2026-07-01",
-        "equity_eur": 4681.3
+        "equity_eur": 4659.06
       },
       {
         "date": "2026-07-02",
-        "equity_eur": 4711.93
+        "equity_eur": 4686.92
       },
       {
         "date": "2026-07-03",
-        "equity_eur": 4709.05
+        "equity_eur": 4683.04
       },
       {
         "date": "2026-07-06",
-        "equity_eur": 4701.52
+        "equity_eur": 4681.42
       },
       {
         "date": "2026-07-07",
-        "equity_eur": 4724.54
+        "equity_eur": 4698.19
       },
       {
         "date": "2026-07-08",
-        "equity_eur": 4694.42
+        "equity_eur": 4671.68
       },
       {
         "date": "2026-07-09",
-        "equity_eur": 4690.53
+        "equity_eur": 4667.4
       },
       {
         "date": "2026-07-10",
-        "equity_eur": 4695.6
+        "equity_eur": 4671.66
       },
       {
         "date": "2026-07-13",
-        "equity_eur": 4723.82
+        "equity_eur": 4691.33
       },
       {
         "date": "2026-07-14",
-        "equity_eur": 4730.7
+        "equity_eur": 4698.39
       },
       {
         "date": "2026-07-15",
-        "equity_eur": 4757.52
+        "equity_eur": 4709.33
       },
       {
         "date": "2026-07-16",
-        "equity_eur": 4771.89
+        "equity_eur": 4719.93
       },
       {
         "date": "2026-07-17",
-        "equity_eur": 4760.53
+        "equity_eur": 4704.46
       },
       {
         "date": "2026-07-20",
-        "equity_eur": 4776.29
+        "equity_eur": 4711.78
       },
       {
         "date": "2026-07-21",
-        "equity_eur": 4767.76
+        "equity_eur": 4705.26
       },
       {
         "date": "2026-07-22",
-        "equity_eur": 4774.11
+        "equity_eur": 4706.6
       },
       {
         "date": "2026-07-23",
-        "equity_eur": 4766.17
+        "equity_eur": 4704.0
       },
       {
         "date": "2026-07-24",
-        "equity_eur": 4853.74
+        "equity_eur": 4784.9
       },
       {
         "date": "2026-07-27",
-        "equity_eur": 4872.35
+        "equity_eur": 4791.64
       },
       {
         "date": "2026-07-28",
-        "equity_eur": 4882.78
+        "equity_eur": 4794.86
       },
       {
         "date": "2026-07-29",
-        "equity_eur": 4865.18
+        "equity_eur": 4772.68
       },
       {
         "date": "2026-07-30",
-        "equity_eur": 4872.02
+        "equity_eur": 4767.39
       },
       {
         "date": "2026-07-31",
-        "equity_eur": 4883.21
+        "equity_eur": 4777.72
       },
       {
         "date": "2026-08-03",
-        "equity_eur": 4887.83
+        "equity_eur": 4778.24
       },
       {
         "date": "2026-08-04",
-        "equity_eur": 4892.96
+        "equity_eur": 4782.32
       },
       {
         "date": "2026-08-05",
-        "equity_eur": 4903.94
+        "equity_eur": 4793.97
       },
       {
         "date": "2026-08-06",
-        "equity_eur": 4900.24
+        "equity_eur": 4794.4
       },
       {
         "date": "2026-08-07",
-        "equity_eur": 4905.63
+        "equity_eur": 4796.42
       },
       {
         "date": "2026-08-10",
-        "equity_eur": 4908.11
+        "equity_eur": 4789.86
       },
       {
         "date": "2026-08-11",
-        "equity_eur": 4894.65
+        "equity_eur": 4780.36
       },
       {
         "date": "2026-08-12",
-        "equity_eur": 4895.73
+        "equity_eur": 4783.42
       },
       {
         "date": "2026-08-13",
-        "equity_eur": 4888.32
+        "equity_eur": 4779.06
       },
       {
         "date": "2026-08-14",
-        "equity_eur": 4874.98
+        "equity_eur": 4767.77
       },
       {
         "date": "2026-08-17",
-        "equity_eur": 4864.06
+        "equity_eur": 4751.83
       },
       {
         "date": "2026-08-18",
-        "equity_eur": 4835.81
+        "equity_eur": 4721.93
       },
       {
         "date": "2026-08-19",
-        "equity_eur": 4825.33
+        "equity_eur": 4703.62
       },
       {
         "date": "2026-08-20",
-        "equity_eur": 4816.02
+        "equity_eur": 4694.11
       },
       {
         "date": "2026-08-21",
-        "equity_eur": 4820.68
+        "equity_eur": 4698.12
       },
       {
         "date": "2026-08-24",
-        "equity_eur": 4826.57
+        "equity_eur": 4703.69
       },
       {
         "date": "2026-08-25",
-        "equity_eur": 4830.21
+        "equity_eur": 4707.44
       },
       {
         "date": "2026-08-26",
-        "equity_eur": 4822.16
+        "equity_eur": 4699.5
       },
       {
         "date": "2026-08-27",
-        "equity_eur": 4816.71
+        "equity_eur": 4694.12
       },
       {
         "date": "2026-08-28",
-        "equity_eur": 4823.9
+        "equity_eur": 4700.46
       },
       {
         "date": "2026-08-31",
-        "equity_eur": 4809.79
+        "equity_eur": 4686.37
       },
       {
         "date": "2026-09-01",
-        "equity_eur": 4802.81
+        "equity_eur": 4676.42
       },
       {
         "date": "2026-09-02",
-        "equity_eur": 4788.37
+        "equity_eur": 4663.77
       },
       {
         "date": "2026-09-03",
-        "equity_eur": 4779.78
+        "equity_eur": 4659.92
       },
       {
         "date": "2026-09-04",
-        "equity_eur": 4778.35
+        "equity_eur": 4661.46
       },
       {
         "date": "2026-09-07",
-        "equity_eur": 4777.95
+        "equity_eur": 4656.68
       },
       {
         "date": "2026-09-08",
-        "equity_eur": 4790.31
+        "equity_eur": 4665.35
       },
       {
         "date": "2026-09-09",
-        "equity_eur": 4769.55
+        "equity_eur": 4648.31
       },
       {
         "date": "2026-09-10",
-        "equity_eur": 4768.58
+        "equity_eur": 4641.32
       },
       {
         "date": "2026-09-11",
-        "equity_eur": 4759.07
+        "equity_eur": 4634.79
       },
       {
         "date": "2026-09-14",
-        "equity_eur": 4755.77
+        "equity_eur": 4631.26
       },
       {
         "date": "2026-09-15",
-        "equity_eur": 4767.44
+        "equity_eur": 4638.59
       },
       {
         "date": "2026-09-16",
-        "equity_eur": 4793.06
+        "equity_eur": 4645.61
       },
       {
         "date": "2026-09-17",
-        "equity_eur": 4791.1
+        "equity_eur": 4642.82
       },
       {
         "date": "2026-09-18",
-        "equity_eur": 4774.2
+        "equity_eur": 4622.93
       },
       {
         "date": "2026-09-21",
-        "equity_eur": 4760.3
+        "equity_eur": 4591.13
       },
       {
         "date": "2026-09-22",
-        "equity_eur": 4748.8
+        "equity_eur": 4591.68
       },
       {
         "date": "2026-09-23",
-        "equity_eur": 4740.74
+        "equity_eur": 4582.23
       },
       {
         "date": "2026-09-24",
-        "equity_eur": 4718.56
+        "equity_eur": 4560.8
       },
       {
         "date": "2026-09-25",
-        "equity_eur": 4724.89
+        "equity_eur": 4571.71
       },
       {
         "date": "2026-09-28",
-        "equity_eur": 4715.05
+        "equity_eur": 4559.93
       },
       {
         "date": "2026-09-29",
-        "equity_eur": 4716.61
+        "equity_eur": 4562.28
       },
       {
         "date": "2026-09-30",
-        "equity_eur": 4700.77
+        "equity_eur": 4550.29
       },
       {
         "date": "2026-10-01",
-        "equity_eur": 4682.67
+        "equity_eur": 4533.54
       },
       {
         "date": "2026-10-02",
-        "equity_eur": 4658.43
+        "equity_eur": 4510.62
       },
       {
         "date": "2026-10-05",
-        "equity_eur": 4650.38
+        "equity_eur": 4505.34
       },
       {
         "date": "2026-10-06",
-        "equity_eur": 4658.0
+        "equity_eur": 4512.47
       },
       {
         "date": "2026-10-07",
-        "equity_eur": 4634.34
+        "equity_eur": 4498.64
       },
       {
         "date": "2026-10-08",
-        "equity_eur": 4607.21
+        "equity_eur": 4481.08
       },
       {
         "date": "2026-10-09",
-        "equity_eur": 4630.49
+        "equity_eur": 4506.87
       },
       {
         "date": "2026-10-12",
-        "equity_eur": 4630.12
+        "equity_eur": 4511.4
       },
       {
         "date": "2026-10-13",
-        "equity_eur": 4638.56
+        "equity_eur": 4512.84
       },
       {
         "date": "2026-10-14",
-        "equity_eur": 4653.96
+        "equity_eur": 4526.55
       },
       {
         "date": "2026-10-15",
-        "equity_eur": 4653.04
+        "equity_eur": 4505.93
       },
       {
         "date": "2026-10-16",
-        "equity_eur": 4645.71
+        "equity_eur": 4504.33
       },
       {
         "date": "2026-10-19",
-        "equity_eur": 4636.08
+        "equity_eur": 4506.11
       },
       {
         "date": "2026-10-20",
-        "equity_eur": 4614.82
+        "equity_eur": 4489.44
       },
       {
         "date": "2026-10-21",
-        "equity_eur": 4625.02
+        "equity_eur": 4496.38
       },
       {
         "date": "2026-10-22",
-        "equity_eur": 4631.64
+        "equity_eur": 4504.19
       },
       {
         "date": "2026-10-23",
-        "equity_eur": 4632.59
+        "equity_eur": 4494.4
       },
       {
         "date": "2026-10-26",
-        "equity_eur": 4636.26
+        "equity_eur": 4500.65
       },
       {
         "date": "2026-10-27",
-        "equity_eur": 4631.48
+        "equity_eur": 4500.33
       },
       {
         "date": "2026-10-28",
-        "equity_eur": 4633.86
+        "equity_eur": 4492.08
       },
       {
         "date": "2026-10-29",
-        "equity_eur": 4632.46
+        "equity_eur": 4500.62
       },
       {
         "date": "2026-10-30",
-        "equity_eur": 4637.67
+        "equity_eur": 4516.01
+      },
+      {
+        "date": "2026-11-02",
+        "equity_eur": 4534.31
+      },
+      {
+        "date": "2026-11-03",
+        "equity_eur": 4534.49
+      },
+      {
+        "date": "2026-11-04",
+        "equity_eur": 4577.97
+      },
+      {
+        "date": "2026-11-05",
+        "equity_eur": 4569.21
+      },
+      {
+        "date": "2026-11-06",
+        "equity_eur": 4551.53
+      },
+      {
+        "date": "2026-11-09",
+        "equity_eur": 4571.88
+      },
+      {
+        "date": "2026-11-10",
+        "equity_eur": 4579.06
+      },
+      {
+        "date": "2026-11-11",
+        "equity_eur": 4584.96
+      },
+      {
+        "date": "2026-11-12",
+        "equity_eur": 4582.47
+      },
+      {
+        "date": "2026-11-13",
+        "equity_eur": 4580.47
+      },
+      {
+        "date": "2026-11-16",
+        "equity_eur": 4579.7
+      },
+      {
+        "date": "2026-11-17",
+        "equity_eur": 4562.46
+      },
+      {
+        "date": "2026-11-18",
+        "equity_eur": 4547.28
+      },
+      {
+        "date": "2026-11-19",
+        "equity_eur": 4536.08
+      },
+      {
+        "date": "2026-11-20",
+        "equity_eur": 4512.3
+      },
+      {
+        "date": "2026-11-23",
+        "equity_eur": 4522.59
+      },
+      {
+        "date": "2026-11-24",
+        "equity_eur": 4535.93
+      },
+      {
+        "date": "2026-11-25",
+        "equity_eur": 4525.65
+      },
+      {
+        "date": "2026-11-26",
+        "equity_eur": 4546.68
+      },
+      {
+        "date": "2026-11-27",
+        "equity_eur": 4547.63
+      },
+      {
+        "date": "2026-11-30",
+        "equity_eur": 4549.39
+      },
+      {
+        "date": "2026-12-01",
+        "equity_eur": 4525.19
+      },
+      {
+        "date": "2026-12-02",
+        "equity_eur": 4540.44
       }
     ]
   },

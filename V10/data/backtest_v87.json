@@ -1,8 +1,8 @@
 {
   "schema_version": "8.7",
-  "genere_utc": "2026-10-30T22:18:36.640046+00:00",
+  "genere_utc": "2026-12-02T20:19:03.022006+00:00",
   "univers_configure": 120,
-  "titres_calcules": 109,
+  "titres_calcules": 108,
   "erreurs": {
     "ABVX.PA": "GAP_AJUSTE_EXTREME",
     "ALO.PA": "GAP_AJUSTE_EXTREME",
@@ -10,6 +10,7 @@
     "CLARI.PA": "GAP_AJUSTE_EXTREME",
     "DBV.PA": "GAP_AJUSTE_EXTREME",
     "EMEIS.PA": "GAP_AJUSTE_EXTREME",
+    "ERA.PA": "GAP_AJUSTE_EXTREME",
     "ETL.PA": "GAP_AJUSTE_EXTREME",
     "NANO.PA": "GAP_AJUSTE_EXTREME",
     "VIV.PA": "GAP_AJUSTE_EXTREME",
@@ -18,27 +19,27 @@
   },
   "strategies": {
     "TENDANCE": {
-      "trades": 313,
-      "taux_reussite_pct": 36.74,
-      "pnl_net_eur_somme_trades": 91.55,
-      "gain_moyen_eur": 0.29,
-      "profit_factor": 1.028,
+      "trades": 318,
+      "taux_reussite_pct": 37.11,
+      "pnl_net_eur_somme_trades": 5.58,
+      "gain_moyen_eur": 0.02,
+      "profit_factor": 1.002,
       "statut": "EXPLORATOIRE"
     },
     "REBOND_POTENTIEL": {
       "trades": 603,
-      "taux_reussite_pct": 32.67,
-      "pnl_net_eur_somme_trades": -808.52,
-      "gain_moyen_eur": -1.34,
-      "profit_factor": 0.885,
+      "taux_reussite_pct": 34.16,
+      "pnl_net_eur_somme_trades": -323.63,
+      "gain_moyen_eur": -0.54,
+      "profit_factor": 0.953,
       "statut": "EXPLORATOIRE"
     },
     "CASSURE": {
-      "trades": 434,
-      "taux_reussite_pct": 38.48,
-      "pnl_net_eur_somme_trades": -51.58,
-      "gain_moyen_eur": -0.12,
-      "profit_factor": 0.989,
+      "trades": 437,
+      "taux_reussite_pct": 40.05,
+      "pnl_net_eur_somme_trades": 315.02,
+      "gain_moyen_eur": 0.72,
+      "profit_factor": 1.07,
       "statut": "EXPLORATOIRE"
     }
   },
@@ -46,30 +47,15 @@
     "AC.PA": {
       "TENDANCE": {
         "resume": {
-          "trades": 10,
-          "taux_reussite_pct": 50.0,
-          "pnl_net_eur_somme_trades": 89.81,
-          "gain_moyen_eur": 8.98,
-          "profit_factor": 1.956,
+          "trades": 11,
+          "taux_reussite_pct": 45.45,
+          "pnl_net_eur_somme_trades": 79.43,
+          "gain_moyen_eur": 7.22,
+          "profit_factor": 1.761,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "AC.PA",
-            "strategie": "TENDANCE",
-            "signal": "2024-11-18",
-            "achat": "2024-11-19",
-            "vente": "2025-02-13",
-            "quantite": 5,
-            "prix_achat_ajuste": 41.61726,
-            "stop_ajuste": 38.39627,
-            "prix_vente_ajuste": 47.14249,
-            "pnl_net_eur": 25.24,
-            "risque_initial_eur": 18.53,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "AC.PA",
             "strategie": "TENDANCE",
@@ -129,6 +115,21 @@
             "risque_initial_eur": 19.36,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "AC.PA",
+            "strategie": "TENDANCE",
+            "signal": "2026-11-13",
+            "achat": "2026-11-16",
+            "vente": "2026-12-02",
+            "quantite": 3,
+            "prix_achat_ajuste": 51.89184,
+            "stop_ajuste": 46.38559,
+            "prix_vente_ajuste": 48.99096,
+            "pnl_net_eur": -10.38,
+            "risque_initial_eur": 18.31,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       },
@@ -136,9 +137,9 @@
         "resume": {
           "trades": 13,
           "taux_reussite_pct": 46.15,
-          "pnl_net_eur_somme_trades": 38.27,
-          "gain_moyen_eur": 2.94,
-          "profit_factor": 1.267,
+          "pnl_net_eur_somme_trades": 57.23,
+          "gain_moyen_eur": 4.4,
+          "profit_factor": 1.4,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -208,12 +209,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-12",
             "achat": "2026-10-13",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 7,
             "prix_achat_ajuste": 45.50546,
             "stop_ajuste": 43.19831,
-            "prix_vente_ajuste": 46.27368,
-            "pnl_net_eur": 1.85,
+            "prix_vente_ajuste": 48.99096,
+            "pnl_net_eur": 20.81,
             "risque_initial_eur": 19.9,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -222,30 +223,15 @@
       },
       "CASSURE": {
         "resume": {
-          "trades": 11,
-          "taux_reussite_pct": 63.64,
-          "pnl_net_eur_somme_trades": 222.31,
-          "gain_moyen_eur": 20.21,
-          "profit_factor": 4.337,
+          "trades": 12,
+          "taux_reussite_pct": 66.67,
+          "pnl_net_eur_somme_trades": 225.08,
+          "gain_moyen_eur": 18.76,
+          "profit_factor": 4.379,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "AC.PA",
-            "strategie": "CASSURE",
-            "signal": "2024-08-23",
-            "achat": "2024-08-26",
-            "vente": "2024-11-15",
-            "quantite": 13,
-            "prix_achat_ajuste": 35.03267,
-            "stop_ajuste": 33.93177,
-            "prix_vente_ajuste": 41.34527,
-            "pnl_net_eur": 76.77,
-            "risque_initial_eur": 19.71,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "AC.PA",
             "strategie": "CASSURE",
@@ -303,6 +289,21 @@
             "prix_vente_ajuste": 50.66928,
             "pnl_net_eur": 13.41,
             "risque_initial_eur": 15.62,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
+          },
+          {
+            "ticker": "AC.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-03",
+            "achat": "2026-11-04",
+            "vente": "2026-12-02",
+            "quantite": 6,
+            "prix_achat_ajuste": 47.99795,
+            "stop_ajuste": 45.65782,
+            "prix_vente_ajuste": 48.99096,
+            "pnl_net_eur": 2.77,
+            "risque_initial_eur": 17.43,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           }
@@ -400,30 +401,15 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 13,
-          "taux_reussite_pct": 53.85,
-          "pnl_net_eur_somme_trades": 61.19,
-          "gain_moyen_eur": 4.71,
-          "profit_factor": 1.514,
+          "trades": 14,
+          "taux_reussite_pct": 57.14,
+          "pnl_net_eur_somme_trades": 63.22,
+          "gain_moyen_eur": 4.52,
+          "profit_factor": 1.532,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "ACA.PA",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-04-30",
-            "achat": "2025-05-02",
-            "vente": "2025-07-24",
-            "quantite": 28,
-            "prix_achat_ajuste": 14.0829,
-            "stop_ajuste": 13.54825,
-            "prix_vente_ajuste": 14.81487,
-            "pnl_net_eur": 16.09,
-            "risque_initial_eur": 19.63,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "ACA.PA",
             "strategie": "REBOND_POTENTIEL",
@@ -481,6 +467,21 @@
             "prix_vente_ajuste": 16.96868,
             "pnl_net_eur": 13.43,
             "risque_initial_eur": 19.94,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
+          },
+          {
+            "ticker": "ACA.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-27",
+            "achat": "2026-11-30",
+            "vente": "2026-12-02",
+            "quantite": 18,
+            "prix_achat_ajuste": 15.65564,
+            "stop_ajuste": 14.74415,
+            "prix_vente_ajuste": 15.93904,
+            "pnl_net_eur": 1.98,
+            "risque_initial_eur": 19.71,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           }
@@ -631,10 +632,10 @@
       "TENDANCE": {
         "resume": {
           "trades": 11,
-          "taux_reussite_pct": 27.27,
-          "pnl_net_eur_somme_trades": -42.35,
-          "gain_moyen_eur": -3.85,
-          "profit_factor": 0.527,
+          "taux_reussite_pct": 36.36,
+          "pnl_net_eur_somme_trades": -29.98,
+          "gain_moyen_eur": -2.73,
+          "profit_factor": 0.663,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -704,12 +705,12 @@
             "strategie": "TENDANCE",
             "signal": "2026-10-29",
             "achat": "2026-10-30",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 1,
             "prix_achat_ajuste": 179.25908,
             "stop_ajuste": 169.25548,
-            "prix_vente_ajuste": 180.71909,
-            "pnl_net_eur": -0.52,
+            "prix_vente_ajuste": 193.12669,
+            "pnl_net_eur": 11.85,
             "risque_initial_eur": 12.11,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -720,9 +721,9 @@
         "resume": {
           "trades": 24,
           "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -83.55,
-          "gain_moyen_eur": -3.48,
-          "profit_factor": 0.69,
+          "pnl_net_eur_somme_trades": -58.82,
+          "gain_moyen_eur": -2.45,
+          "profit_factor": 0.782,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -792,12 +793,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-09-24",
             "achat": "2026-09-25",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 2,
             "prix_achat_ajuste": 168.3682,
             "stop_ajuste": 161.95656,
-            "prix_vente_ajuste": 180.71909,
-            "pnl_net_eur": 20.91,
+            "prix_vente_ajuste": 193.12669,
+            "pnl_net_eur": 45.64,
             "risque_initial_eur": 16.81,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -807,10 +808,10 @@
       "CASSURE": {
         "resume": {
           "trades": 11,
-          "taux_reussite_pct": 36.36,
-          "pnl_net_eur_somme_trades": -11.5,
-          "gain_moyen_eur": -1.05,
-          "profit_factor": 0.838,
+          "taux_reussite_pct": 45.45,
+          "pnl_net_eur_somme_trades": 0.87,
+          "gain_moyen_eur": 0.08,
+          "profit_factor": 1.012,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -880,12 +881,12 @@
             "strategie": "CASSURE",
             "signal": "2026-10-29",
             "achat": "2026-10-30",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 1,
             "prix_achat_ajuste": 179.25908,
             "stop_ajuste": 169.25548,
-            "prix_vente_ajuste": 180.71909,
-            "pnl_net_eur": -0.52,
+            "prix_vente_ajuste": 193.12669,
+            "pnl_net_eur": 11.85,
             "risque_initial_eur": 12.11,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -897,10 +898,10 @@
       "TENDANCE": {
         "resume": {
           "trades": 11,
-          "taux_reussite_pct": 36.36,
-          "pnl_net_eur_somme_trades": 20.64,
-          "gain_moyen_eur": 1.88,
-          "profit_factor": 1.276,
+          "taux_reussite_pct": 45.45,
+          "pnl_net_eur_somme_trades": 30.8,
+          "gain_moyen_eur": 2.8,
+          "profit_factor": 1.454,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -970,12 +971,12 @@
             "strategie": "TENDANCE",
             "signal": "2026-10-16",
             "achat": "2026-10-19",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 1,
             "prix_achat_ajuste": 197.8977,
             "stop_ajuste": 182.95714,
-            "prix_vente_ajuste": 192.20759,
-            "pnl_net_eur": -7.06,
+            "prix_vente_ajuste": 202.39741,
+            "pnl_net_eur": 3.1,
             "risque_initial_eur": 16.46,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
@@ -985,10 +986,10 @@
       "REBOND_POTENTIEL": {
         "resume": {
           "trades": 13,
-          "taux_reussite_pct": 46.15,
-          "pnl_net_eur_somme_trades": 145.3,
-          "gain_moyen_eur": 11.18,
-          "profit_factor": 2.298,
+          "taux_reussite_pct": 53.85,
+          "pnl_net_eur_somme_trades": 155.46,
+          "gain_moyen_eur": 11.96,
+          "profit_factor": 2.402,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -1058,12 +1059,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-19",
             "achat": "2026-10-20",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 1,
             "prix_achat_ajuste": 191.85166,
             "stop_ajuste": 182.92049,
-            "prix_vente_ajuste": 192.20759,
-            "pnl_net_eur": -0.99,
+            "prix_vente_ajuste": 202.39741,
+            "pnl_net_eur": 9.17,
             "risque_initial_eur": 10.43,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
@@ -1073,10 +1074,10 @@
       "CASSURE": {
         "resume": {
           "trades": 15,
-          "taux_reussite_pct": 46.67,
-          "pnl_net_eur_somme_trades": 37.93,
-          "gain_moyen_eur": 2.53,
-          "profit_factor": 1.337,
+          "taux_reussite_pct": 53.33,
+          "pnl_net_eur_somme_trades": 48.09,
+          "gain_moyen_eur": 3.21,
+          "profit_factor": 1.456,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -1146,12 +1147,12 @@
             "strategie": "CASSURE",
             "signal": "2026-10-16",
             "achat": "2026-10-19",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 1,
             "prix_achat_ajuste": 197.8977,
             "stop_ajuste": 182.95714,
-            "prix_vente_ajuste": 192.20759,
-            "pnl_net_eur": -7.06,
+            "prix_vente_ajuste": 202.39741,
+            "pnl_net_eur": 3.1,
             "risque_initial_eur": 16.46,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
@@ -1486,9 +1487,9 @@
         "resume": {
           "trades": 18,
           "taux_reussite_pct": 44.44,
-          "pnl_net_eur_somme_trades": 176.15,
-          "gain_moyen_eur": 9.79,
-          "profit_factor": 2.056,
+          "pnl_net_eur_somme_trades": 202.12,
+          "gain_moyen_eur": 11.23,
+          "profit_factor": 2.212,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -1558,12 +1559,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-27",
             "achat": "2026-10-28",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 8,
             "prix_achat_ajuste": 62.78272,
             "stop_ajuste": 61.15776,
-            "prix_vente_ajuste": 65.45448,
-            "pnl_net_eur": 15.77,
+            "prix_vente_ajuste": 68.71122,
+            "pnl_net_eur": 41.74,
             "risque_initial_eur": 18.97,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -1574,9 +1575,9 @@
         "resume": {
           "trades": 9,
           "taux_reussite_pct": 55.56,
-          "pnl_net_eur_somme_trades": 94.71,
-          "gain_moyen_eur": 10.52,
-          "profit_factor": 2.26,
+          "pnl_net_eur_somme_trades": 114.18,
+          "gain_moyen_eur": 12.69,
+          "profit_factor": 2.52,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -1646,12 +1647,12 @@
             "strategie": "CASSURE",
             "signal": "2026-10-28",
             "achat": "2026-10-29",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 6,
             "prix_achat_ajuste": 63.74368,
             "stop_ajuste": 61.44796,
-            "prix_vente_ajuste": 65.45448,
-            "pnl_net_eur": 6.02,
+            "prix_vente_ajuste": 68.71122,
+            "pnl_net_eur": 25.49,
             "risque_initial_eur": 18.3,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -1662,30 +1663,15 @@
     "BNP.PA": {
       "TENDANCE": {
         "resume": {
-          "trades": 12,
-          "taux_reussite_pct": 25.0,
-          "pnl_net_eur_somme_trades": -10.68,
-          "gain_moyen_eur": -0.89,
-          "profit_factor": 0.932,
+          "trades": 13,
+          "taux_reussite_pct": 23.08,
+          "pnl_net_eur_somme_trades": -25.73,
+          "gain_moyen_eur": -1.98,
+          "profit_factor": 0.851,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "BNP.PA",
-            "strategie": "TENDANCE",
-            "signal": "2025-08-13",
-            "achat": "2025-08-14",
-            "vente": "2025-08-26",
-            "quantite": 3,
-            "prix_achat_ajuste": 75.73817,
-            "stop_ajuste": 70.0331,
-            "prix_vente_ajuste": 69.96306,
-            "pnl_net_eur": -19.76,
-            "risque_initial_eur": 19.76,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
           {
             "ticker": "BNP.PA",
             "strategie": "TENDANCE",
@@ -1745,35 +1731,35 @@
             "risque_initial_eur": 11.67,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "GAP_STOP"
+          },
+          {
+            "ticker": "BNP.PA",
+            "strategie": "TENDANCE",
+            "signal": "2026-11-09",
+            "achat": "2026-11-10",
+            "vente": "2026-11-18",
+            "quantite": 3,
+            "prix_achat_ajuste": 95.66557,
+            "stop_ajuste": 91.77858,
+            "prix_vente_ajuste": 91.6868,
+            "pnl_net_eur": -15.05,
+            "risque_initial_eur": 15.05,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "STOP"
           }
         ]
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 14,
-          "taux_reussite_pct": 42.86,
-          "pnl_net_eur_somme_trades": 85.16,
-          "gain_moyen_eur": 6.08,
-          "profit_factor": 1.662,
+          "trades": 15,
+          "taux_reussite_pct": 40.0,
+          "pnl_net_eur_somme_trades": 67.47,
+          "gain_moyen_eur": 4.5,
+          "profit_factor": 1.461,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "BNP.PA",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-07-22",
-            "achat": "2025-07-23",
-            "vente": "2025-08-01",
-            "quantite": 7,
-            "prix_achat_ajuste": 71.18933,
-            "stop_ajuste": 69.21177,
-            "prix_vente_ajuste": 69.14255,
-            "pnl_net_eur": -19.76,
-            "risque_initial_eur": 19.76,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
           {
             "ticker": "BNP.PA",
             "strategie": "REBOND_POTENTIEL",
@@ -1833,6 +1819,21 @@
             "risque_initial_eur": 18.79,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
+          },
+          {
+            "ticker": "BNP.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-18",
+            "achat": "2026-11-19",
+            "vente": "2026-11-20",
+            "quantite": 4,
+            "prix_achat_ajuste": 92.84275,
+            "stop_ajuste": 89.51789,
+            "prix_vente_ajuste": 89.42837,
+            "pnl_net_eur": -17.69,
+            "risque_initial_eur": 17.69,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "STOP"
           }
         ]
       },
@@ -2068,11 +2069,11 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 15,
-          "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -106.36,
-          "gain_moyen_eur": -7.09,
-          "profit_factor": 0.447,
+          "trades": 13,
+          "taux_reussite_pct": 38.46,
+          "pnl_net_eur_somme_trades": -66.83,
+          "gain_moyen_eur": -5.14,
+          "profit_factor": 0.563,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -2248,9 +2249,9 @@
         "resume": {
           "trades": 4,
           "taux_reussite_pct": 50.0,
-          "pnl_net_eur_somme_trades": 22.53,
-          "gain_moyen_eur": 5.63,
-          "profit_factor": 1.621,
+          "pnl_net_eur_somme_trades": 10.08,
+          "gain_moyen_eur": 2.52,
+          "profit_factor": 1.278,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -2305,12 +2306,12 @@
             "strategie": "TENDANCE",
             "signal": "2026-10-08",
             "achat": "2026-10-09",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 2,
             "prix_achat_ajuste": 112.6125,
             "stop_ajuste": 106.28992,
-            "prix_vente_ajuste": 127.52235,
-            "pnl_net_eur": 27.24,
+            "prix_vente_ajuste": 121.2786,
+            "pnl_net_eur": 14.79,
             "risque_initial_eur": 15.29,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -2319,11 +2320,11 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 12,
-          "taux_reussite_pct": 41.67,
-          "pnl_net_eur_somme_trades": -34.31,
-          "gain_moyen_eur": -2.86,
-          "profit_factor": 0.716,
+          "trades": 11,
+          "taux_reussite_pct": 45.45,
+          "pnl_net_eur_somme_trades": -27.79,
+          "gain_moyen_eur": -2.53,
+          "profit_factor": 0.728,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -2393,12 +2394,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-05",
             "achat": "2026-10-06",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 2,
             "prix_achat_ajuste": 109.65955,
             "stop_ajuste": 103.37358,
-            "prix_vente_ajuste": 127.52235,
-            "pnl_net_eur": 33.19,
+            "prix_vente_ajuste": 121.2786,
+            "pnl_net_eur": 20.74,
             "risque_initial_eur": 15.15,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -2575,30 +2576,15 @@
     "CS.PA": {
       "TENDANCE": {
         "resume": {
-          "trades": 11,
-          "taux_reussite_pct": 36.36,
-          "pnl_net_eur_somme_trades": -32.33,
-          "gain_moyen_eur": -2.94,
-          "profit_factor": 0.736,
+          "trades": 12,
+          "taux_reussite_pct": 41.67,
+          "pnl_net_eur_somme_trades": -31.86,
+          "gain_moyen_eur": -2.66,
+          "profit_factor": 0.739,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "CS.PA",
-            "strategie": "TENDANCE",
-            "signal": "2025-01-23",
-            "achat": "2025-01-24",
-            "vente": "2025-04-17",
-            "quantite": 8,
-            "prix_achat_ajuste": 32.36167,
-            "stop_ajuste": 30.30945,
-            "prix_vente_ajuste": 35.34778,
-            "pnl_net_eur": 20.96,
-            "risque_initial_eur": 19.45,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "CS.PA",
             "strategie": "TENDANCE",
@@ -2658,16 +2644,31 @@
             "risque_initial_eur": 19.38,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "CS.PA",
+            "strategie": "TENDANCE",
+            "signal": "2026-11-11",
+            "achat": "2026-11-12",
+            "vente": "2026-12-02",
+            "quantite": 5,
+            "prix_achat_ajuste": 46.3463,
+            "stop_ajuste": 43.16754,
+            "prix_vente_ajuste": 46.953,
+            "pnl_net_eur": 0.47,
+            "risque_initial_eur": 18.6,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       },
       "REBOND_POTENTIEL": {
         "resume": {
           "trades": 22,
-          "taux_reussite_pct": 27.27,
-          "pnl_net_eur_somme_trades": -83.8,
-          "gain_moyen_eur": -3.81,
-          "profit_factor": 0.689,
+          "taux_reussite_pct": 31.82,
+          "pnl_net_eur_somme_trades": -39.99,
+          "gain_moyen_eur": -1.82,
+          "profit_factor": 0.849,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -2737,12 +2738,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-27",
             "achat": "2026-10-28",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 10,
             "prix_achat_ajuste": 42.49245,
             "stop_ajuste": 41.03819,
-            "prix_vente_ajuste": 42.5574,
-            "pnl_net_eur": -4.03,
+            "prix_vente_ajuste": 46.953,
+            "pnl_net_eur": 39.78,
             "risque_initial_eur": 19.57,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -2752,29 +2753,14 @@
       "CASSURE": {
         "resume": {
           "trades": 12,
-          "taux_reussite_pct": 41.67,
-          "pnl_net_eur_somme_trades": -42.86,
-          "gain_moyen_eur": -3.57,
-          "profit_factor": 0.685,
+          "taux_reussite_pct": 50.0,
+          "pnl_net_eur_somme_trades": -17.55,
+          "gain_moyen_eur": -1.46,
+          "profit_factor": 0.85,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "CS.PA",
-            "strategie": "CASSURE",
-            "signal": "2025-01-16",
-            "achat": "2025-01-17",
-            "vente": "2025-04-10",
-            "quantite": 11,
-            "prix_achat_ajuste": 31.60866,
-            "stop_ajuste": 30.17896,
-            "prix_vente_ajuste": 33.28113,
-            "pnl_net_eur": 14.51,
-            "risque_initial_eur": 19.83,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "CS.PA",
             "strategie": "CASSURE",
@@ -2834,6 +2820,21 @@
             "risque_initial_eur": 19.38,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "CS.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-04",
+            "achat": "2026-11-05",
+            "vente": "2026-12-02",
+            "quantite": 6,
+            "prix_achat_ajuste": 45.4454,
+            "stop_ajuste": 42.94962,
+            "prix_vente_ajuste": 46.953,
+            "pnl_net_eur": 6.01,
+            "risque_initial_eur": 18.18,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       }
@@ -2893,11 +2894,11 @@
     "DG.PA": {
       "TENDANCE": {
         "resume": {
-          "trades": 10,
-          "taux_reussite_pct": 20.0,
-          "pnl_net_eur_somme_trades": -66.67,
-          "gain_moyen_eur": -6.67,
-          "profit_factor": 0.497,
+          "trades": 9,
+          "taux_reussite_pct": 22.22,
+          "pnl_net_eur_somme_trades": -49.94,
+          "gain_moyen_eur": -5.55,
+          "profit_factor": 0.569,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -2982,10 +2983,10 @@
       "REBOND_POTENTIEL": {
         "resume": {
           "trades": 19,
-          "taux_reussite_pct": 26.32,
-          "pnl_net_eur_somme_trades": -125.66,
-          "gain_moyen_eur": -6.61,
-          "profit_factor": 0.418,
+          "taux_reussite_pct": 31.58,
+          "pnl_net_eur_somme_trades": -101.57,
+          "gain_moyen_eur": -5.35,
+          "profit_factor": 0.521,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -3055,12 +3056,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-27",
             "achat": "2026-10-28",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 2,
             "prix_achat_ajuste": 109.3092,
             "stop_ajuste": 102.79324,
-            "prix_vente_ajuste": 108.4914,
-            "pnl_net_eur": -4.03,
+            "prix_vente_ajuste": 120.5793,
+            "pnl_net_eur": 20.06,
             "risque_initial_eur": 15.6,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -3070,29 +3071,14 @@
       "CASSURE": {
         "resume": {
           "trades": 14,
-          "taux_reussite_pct": 35.71,
-          "pnl_net_eur_somme_trades": -73.16,
-          "gain_moyen_eur": -5.23,
-          "profit_factor": 0.548,
+          "taux_reussite_pct": 42.86,
+          "pnl_net_eur_somme_trades": -17.53,
+          "gain_moyen_eur": -1.25,
+          "profit_factor": 0.879,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "DG.PA",
-            "strategie": "CASSURE",
-            "signal": "2025-10-14",
-            "achat": "2025-10-15",
-            "vente": "2025-10-28",
-            "quantite": 4,
-            "prix_achat_ajuste": 116.80611,
-            "stop_ajuste": 113.46476,
-            "prix_vente_ajuste": 113.3513,
-            "pnl_net_eur": -18.91,
-            "risque_initial_eur": 18.91,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
           {
             "ticker": "DG.PA",
             "strategie": "CASSURE",
@@ -3152,6 +3138,21 @@
             "risque_initial_eur": 15.91,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "DG.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-02",
+            "achat": "2026-11-03",
+            "vente": "2026-12-02",
+            "quantite": 4,
+            "prix_achat_ajuste": 109.6095,
+            "stop_ajuste": 106.85846,
+            "prix_vente_ajuste": 120.5793,
+            "pnl_net_eur": 38.9,
+            "risque_initial_eur": 16.21,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       }
@@ -3186,10 +3187,10 @@
       "TENDANCE": {
         "resume": {
           "trades": 3,
-          "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -27.38,
-          "gain_moyen_eur": -9.13,
-          "profit_factor": 0.255,
+          "taux_reussite_pct": 0.0,
+          "pnl_net_eur_somme_trades": -54.93,
+          "gain_moyen_eur": -18.31,
+          "profit_factor": 0.0,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -3229,15 +3230,15 @@
             "strategie": "TENDANCE",
             "signal": "2026-10-28",
             "achat": "2026-10-29",
-            "vente": "2026-10-30",
+            "vente": "2026-12-01",
             "quantite": 8,
             "prix_achat_ajuste": 23.79377,
             "stop_ajuste": 21.80011,
-            "prix_vente_ajuste": 25.23474,
-            "pnl_net_eur": 9.39,
+            "prix_vente_ajuste": 21.77831,
+            "pnl_net_eur": -18.16,
             "risque_initial_eur": 18.16,
             "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
+            "raison_sortie": "STOP"
           }
         ]
       },
@@ -3333,9 +3334,9 @@
         "resume": {
           "trades": 12,
           "taux_reussite_pct": 16.67,
-          "pnl_net_eur_somme_trades": -55.7,
-          "gain_moyen_eur": -4.64,
-          "profit_factor": 0.674,
+          "pnl_net_eur_somme_trades": -72.71,
+          "gain_moyen_eur": -6.06,
+          "profit_factor": 0.613,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -3405,15 +3406,15 @@
             "strategie": "CASSURE",
             "signal": "2026-10-29",
             "achat": "2026-10-30",
-            "vente": "2026-10-30",
+            "vente": "2026-12-01",
             "quantite": 5,
             "prix_achat_ajuste": 25.27525,
             "stop_ajuste": 21.84209,
-            "prix_vente_ajuste": 25.23474,
-            "pnl_net_eur": -1.59,
+            "prix_vente_ajuste": 21.82025,
+            "pnl_net_eur": -18.6,
             "risque_initial_eur": 18.6,
             "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
+            "raison_sortie": "STOP"
           }
         ]
       }
@@ -3775,11 +3776,11 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 17,
-          "taux_reussite_pct": 41.18,
-          "pnl_net_eur_somme_trades": 18.45,
-          "gain_moyen_eur": 1.09,
-          "profit_factor": 1.123,
+          "trades": 16,
+          "taux_reussite_pct": 43.75,
+          "pnl_net_eur_somme_trades": 22.91,
+          "gain_moyen_eur": 1.43,
+          "profit_factor": 1.174,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -3849,12 +3850,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-15",
             "achat": "2026-10-16",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 1,
             "prix_achat_ajuste": 149.99986,
             "stop_ajuste": 137.49088,
-            "prix_vente_ajuste": 184.1157,
-            "pnl_net_eur": 32.35,
+            "prix_vente_ajuste": 170.42941,
+            "pnl_net_eur": 18.71,
             "risque_initial_eur": 14.25,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -3865,9 +3866,9 @@
         "resume": {
           "trades": 13,
           "taux_reussite_pct": 46.15,
-          "pnl_net_eur_somme_trades": 63.4,
-          "gain_moyen_eur": 4.88,
-          "profit_factor": 1.742,
+          "pnl_net_eur_somme_trades": 49.76,
+          "gain_moyen_eur": 3.83,
+          "profit_factor": 1.582,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -3937,12 +3938,12 @@
             "strategie": "CASSURE",
             "signal": "2026-10-16",
             "achat": "2026-10-19",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 1,
             "prix_achat_ajuste": 151.75161,
             "stop_ajuste": 137.46724,
-            "prix_vente_ajuste": 184.1157,
-            "pnl_net_eur": 30.58,
+            "prix_vente_ajuste": 170.42941,
+            "pnl_net_eur": 16.94,
             "risque_initial_eur": 16.04,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -4068,29 +4069,14 @@
       "REBOND_POTENTIEL": {
         "resume": {
           "trades": 18,
-          "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -36.62,
-          "gain_moyen_eur": -2.03,
-          "profit_factor": 0.839,
+          "taux_reussite_pct": 38.89,
+          "pnl_net_eur_somme_trades": 10.5,
+          "gain_moyen_eur": 0.58,
+          "profit_factor": 1.051,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "EN.PA",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-07-10",
-            "achat": "2025-07-11",
-            "vente": "2025-07-31",
-            "quantite": 15,
-            "prix_achat_ajuste": 37.04751,
-            "stop_ajuste": 36.21353,
-            "prix_vente_ajuste": 35.25802,
-            "pnl_net_eur": -32.86,
-            "risque_initial_eur": 19.12,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "GAP_STOP"
-          },
           {
             "ticker": "EN.PA",
             "strategie": "REBOND_POTENTIEL",
@@ -4150,35 +4136,35 @@
             "risque_initial_eur": 16.88,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "EN.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-19",
+            "achat": "2026-11-20",
+            "vente": "2026-12-02",
+            "quantite": 12,
+            "prix_achat_ajuste": 42.72268,
+            "stop_ajuste": 41.56531,
+            "prix_vente_ajuste": 45.37458,
+            "pnl_net_eur": 26.07,
+            "risque_initial_eur": 19.98,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       },
       "CASSURE": {
         "resume": {
-          "trades": 12,
-          "taux_reussite_pct": 58.33,
-          "pnl_net_eur_somme_trades": 64.9,
-          "gain_moyen_eur": 5.41,
-          "profit_factor": 1.759,
+          "trades": 13,
+          "taux_reussite_pct": 61.54,
+          "pnl_net_eur_somme_trades": 89.91,
+          "gain_moyen_eur": 6.92,
+          "profit_factor": 2.052,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "EN.PA",
-            "strategie": "CASSURE",
-            "signal": "2025-05-14",
-            "achat": "2025-05-15",
-            "vente": "2025-08-06",
-            "quantite": 6,
-            "prix_achat_ajuste": 36.26968,
-            "stop_ajuste": 33.38269,
-            "prix_vente_ajuste": 35.3826,
-            "pnl_net_eur": -7.7,
-            "risque_initial_eur": 19.85,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "EN.PA",
             "strategie": "CASSURE",
@@ -4238,6 +4224,21 @@
             "risque_initial_eur": 19.88,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "EN.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-05",
+            "achat": "2026-11-06",
+            "vente": "2026-12-02",
+            "quantite": 11,
+            "prix_achat_ajuste": 42.62258,
+            "stop_ajuste": 41.45161,
+            "prix_vente_ajuste": 45.37458,
+            "pnl_net_eur": 25.01,
+            "risque_initial_eur": 18.45,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       }
@@ -4247,9 +4248,9 @@
         "resume": {
           "trades": 13,
           "taux_reussite_pct": 53.85,
-          "pnl_net_eur_somme_trades": 187.55,
-          "gain_moyen_eur": 14.43,
-          "profit_factor": 2.791,
+          "pnl_net_eur_somme_trades": 187.42,
+          "gain_moyen_eur": 14.42,
+          "profit_factor": 2.788,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -4335,9 +4336,9 @@
         "resume": {
           "trades": 14,
           "taux_reussite_pct": 57.14,
-          "pnl_net_eur_somme_trades": 122.1,
-          "gain_moyen_eur": 8.72,
-          "profit_factor": 2.031,
+          "pnl_net_eur_somme_trades": 167.97,
+          "gain_moyen_eur": 12.0,
+          "profit_factor": 2.419,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -4407,12 +4408,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-26",
             "achat": "2026-10-27",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 16,
             "prix_achat_ajuste": 23.1231,
             "stop_ajuste": 22.16755,
-            "prix_vente_ajuste": 23.40657,
-            "pnl_net_eur": 0.45,
+            "prix_vente_ajuste": 26.28369,
+            "pnl_net_eur": 46.32,
             "risque_initial_eur": 19.66,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -4422,29 +4423,14 @@
       "CASSURE": {
         "resume": {
           "trades": 14,
-          "taux_reussite_pct": 42.86,
-          "pnl_net_eur_somme_trades": 51.29,
-          "gain_moyen_eur": 3.66,
-          "profit_factor": 1.368,
+          "taux_reussite_pct": 50.0,
+          "pnl_net_eur_somme_trades": 101.0,
+          "gain_moyen_eur": 7.21,
+          "profit_factor": 1.843,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "ENGI.PA",
-            "strategie": "CASSURE",
-            "signal": "2025-06-13",
-            "achat": "2025-06-16",
-            "vente": "2025-08-01",
-            "quantite": 11,
-            "prix_achat_ajuste": 18.87713,
-            "stop_ajuste": 17.3509,
-            "prix_vente_ajuste": 17.33355,
-            "pnl_net_eur": -19.2,
-            "risque_initial_eur": 19.2,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
           {
             "ticker": "ENGI.PA",
             "strategie": "CASSURE",
@@ -4504,6 +4490,21 @@
             "risque_initial_eur": 19.13,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
+          },
+          {
+            "ticker": "ENGI.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-04",
+            "achat": "2026-11-05",
+            "vente": "2026-12-02",
+            "quantite": 17,
+            "prix_achat_ajuste": 24.23421,
+            "stop_ajuste": 23.393,
+            "prix_vente_ajuste": 26.28369,
+            "pnl_net_eur": 30.19,
+            "risque_initial_eur": 19.18,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       }
@@ -4534,40 +4535,14 @@
         "derniers_trades": []
       }
     },
-    "ERA.PA": {
-      "TENDANCE": {
-        "resume": {
-          "trades": 0,
-          "statut": "ECHANTILLON_INSUFFISANT"
-        },
-        "limite": "TTF_INCONNUE",
-        "derniers_trades": []
-      },
-      "REBOND_POTENTIEL": {
-        "resume": {
-          "trades": 0,
-          "statut": "ECHANTILLON_INSUFFISANT"
-        },
-        "limite": "TTF_INCONNUE",
-        "derniers_trades": []
-      },
-      "CASSURE": {
-        "resume": {
-          "trades": 0,
-          "statut": "ECHANTILLON_INSUFFISANT"
-        },
-        "limite": "TTF_INCONNUE",
-        "derniers_trades": []
-      }
-    },
     "ERF.PA": {
       "TENDANCE": {
         "resume": {
           "trades": 9,
           "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -25.54,
-          "gain_moyen_eur": -2.84,
-          "profit_factor": 0.725,
+          "pnl_net_eur_somme_trades": -20.16,
+          "gain_moyen_eur": -2.24,
+          "profit_factor": 0.783,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -4637,12 +4612,12 @@
             "strategie": "TENDANCE",
             "signal": "2026-09-29",
             "achat": "2026-09-30",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 3,
             "prix_achat_ajuste": 76.2762,
             "stop_ajuste": 71.54331,
-            "prix_vente_ajuste": 87.63228,
-            "pnl_net_eur": 31.43,
+            "prix_vente_ajuste": 89.43048,
+            "pnl_net_eur": 36.81,
             "risque_initial_eur": 16.88,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -4651,11 +4626,11 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 18,
-          "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -98.82,
-          "gain_moyen_eur": -5.49,
-          "profit_factor": 0.564,
+          "trades": 17,
+          "taux_reussite_pct": 35.29,
+          "pnl_net_eur_somme_trades": -79.45,
+          "gain_moyen_eur": -4.67,
+          "profit_factor": 0.617,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -4741,9 +4716,9 @@
         "resume": {
           "trades": 14,
           "taux_reussite_pct": 28.57,
-          "pnl_net_eur_somme_trades": -89.81,
-          "gain_moyen_eur": -6.42,
-          "profit_factor": 0.463,
+          "pnl_net_eur_somme_trades": -89.09,
+          "gain_moyen_eur": -6.36,
+          "profit_factor": 0.467,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -4813,12 +4788,12 @@
             "strategie": "CASSURE",
             "signal": "2026-08-20",
             "achat": "2026-08-21",
-            "vente": "2026-10-30",
+            "vente": "2026-11-12",
             "quantite": 3,
             "prix_achat_ajuste": 72.25218,
             "stop_ajuste": 67.88736,
-            "prix_vente_ajuste": 87.63228,
-            "pnl_net_eur": 43.59,
+            "prix_vente_ajuste": 87.87204,
+            "pnl_net_eur": 44.31,
             "risque_initial_eur": 15.64,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -5099,30 +5074,15 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 11,
-          "taux_reussite_pct": 63.64,
-          "pnl_net_eur_somme_trades": 286.36,
-          "gain_moyen_eur": 26.03,
-          "profit_factor": 4.673,
+          "trades": 12,
+          "taux_reussite_pct": 66.67,
+          "pnl_net_eur_somme_trades": 289.55,
+          "gain_moyen_eur": 24.13,
+          "profit_factor": 4.714,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "GLE.PA",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-04-17",
-            "achat": "2025-04-22",
-            "vente": "2025-07-15",
-            "quantite": 6,
-            "prix_achat_ajuste": 37.47388,
-            "stop_ajuste": 34.8294,
-            "prix_vente_ajuste": 47.46496,
-            "pnl_net_eur": 57.26,
-            "risque_initial_eur": 18.49,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "GLE.PA",
             "strategie": "REBOND_POTENTIEL",
@@ -5182,16 +5142,31 @@
             "risque_initial_eur": 19.97,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
+          },
+          {
+            "ticker": "GLE.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-17",
+            "achat": "2026-11-18",
+            "vente": "2026-12-02",
+            "quantite": 2,
+            "prix_achat_ajuste": 65.67561,
+            "stop_ajuste": 58.24435,
+            "prix_vente_ajuste": 68.00193,
+            "pnl_net_eur": 3.19,
+            "risque_initial_eur": 16.37,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       },
       "CASSURE": {
         "resume": {
-          "trades": 13,
-          "taux_reussite_pct": 46.15,
-          "pnl_net_eur_somme_trades": 183.79,
-          "gain_moyen_eur": 14.14,
-          "profit_factor": 2.824,
+          "trades": 12,
+          "taux_reussite_pct": 50.0,
+          "pnl_net_eur_somme_trades": 202.01,
+          "gain_moyen_eur": 16.83,
+          "profit_factor": 3.448,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -5305,9 +5280,9 @@
         "resume": {
           "trades": 11,
           "taux_reussite_pct": 18.18,
-          "pnl_net_eur_somme_trades": -75.28,
-          "gain_moyen_eur": -6.84,
-          "profit_factor": 0.471,
+          "pnl_net_eur_somme_trades": -104.77,
+          "gain_moyen_eur": -9.52,
+          "profit_factor": 0.261,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -5319,26 +5294,26 @@
             "achat": "2023-10-12",
             "vente": "2023-11-03",
             "quantite": 2,
-            "prix_achat_ajuste": 131.95716,
-            "stop_ajuste": 126.62969,
-            "prix_vente_ajuste": 126.50306,
-            "pnl_net_eur": -13.77,
-            "risque_initial_eur": 13.77,
+            "prix_achat_ajuste": 131.37913,
+            "stop_ajuste": 126.07498,
+            "prix_vente_ajuste": 125.94891,
+            "pnl_net_eur": -13.71,
+            "risque_initial_eur": 13.71,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
           {
             "ticker": "HO.PA",
             "strategie": "TENDANCE",
-            "signal": "2024-03-08",
-            "achat": "2024-03-11",
-            "vente": "2024-06-05",
-            "quantite": 2,
-            "prix_achat_ajuste": 135.96963,
-            "stop_ajuste": 129.61941,
-            "prix_vente_ajuste": 162.45965,
-            "pnl_net_eur": 49.8,
-            "risque_initial_eur": 15.91,
+            "signal": "2024-03-07",
+            "achat": "2024-03-08",
+            "vente": "2024-06-04",
+            "quantite": 1,
+            "prix_achat_ajuste": 138.87914,
+            "stop_ajuste": 128.88347,
+            "prix_vente_ajuste": 160.25964,
+            "pnl_net_eur": 19.78,
+            "risque_initial_eur": 11.62,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           },
@@ -5349,11 +5324,11 @@
             "achat": "2024-06-07",
             "vente": "2024-06-14",
             "quantite": 1,
-            "prix_achat_ajuste": 166.5054,
-            "stop_ajuste": 154.55189,
-            "prix_vente_ajuste": 154.39733,
-            "pnl_net_eur": -13.9,
-            "risque_initial_eur": 13.9,
+            "prix_achat_ajuste": 165.77605,
+            "stop_ajuste": 153.87486,
+            "prix_vente_ajuste": 153.72099,
+            "pnl_net_eur": -13.84,
+            "risque_initial_eur": 13.84,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -5364,11 +5339,11 @@
             "achat": "2025-06-09",
             "vente": "2025-06-11",
             "quantite": 1,
-            "prix_achat_ajuste": 256.6326,
-            "stop_ajuste": 243.41941,
-            "prix_vente_ajuste": 243.16668,
-            "pnl_net_eur": -16.24,
-            "risque_initial_eur": 16.23,
+            "prix_achat_ajuste": 255.50843,
+            "stop_ajuste": 242.35312,
+            "prix_vente_ajuste": 242.1015,
+            "pnl_net_eur": -16.17,
+            "risque_initial_eur": 16.16,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "GAP_STOP"
           },
@@ -5379,11 +5354,11 @@
             "achat": "2025-09-12",
             "vente": "2025-11-19",
             "quantite": 1,
-            "prix_achat_ajuste": 240.7037,
-            "stop_ajuste": 230.43026,
-            "prix_vente_ajuste": 230.19983,
-            "pnl_net_eur": -13.11,
-            "risque_initial_eur": 13.11,
+            "prix_achat_ajuste": 239.64931,
+            "stop_ajuste": 229.42087,
+            "prix_vente_ajuste": 229.19145,
+            "pnl_net_eur": -13.06,
+            "risque_initial_eur": 13.06,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           }
@@ -5393,8 +5368,8 @@
         "resume": {
           "trades": 18,
           "taux_reussite_pct": 16.67,
-          "pnl_net_eur_somme_trades": -72.44,
-          "gain_moyen_eur": -4.02,
+          "pnl_net_eur_somme_trades": -72.14,
+          "gain_moyen_eur": -4.01,
           "profit_factor": 0.689,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
@@ -5407,11 +5382,11 @@
             "achat": "2026-02-24",
             "vente": "2026-03-05",
             "quantite": 1,
-            "prix_achat_ajuste": 250.3416,
-            "stop_ajuste": 238.78427,
-            "prix_vente_ajuste": 238.54548,
-            "pnl_net_eur": -14.51,
-            "risque_initial_eur": 14.51,
+            "prix_achat_ajuste": 249.245,
+            "stop_ajuste": 237.73829,
+            "prix_vente_ajuste": 237.50055,
+            "pnl_net_eur": -14.45,
+            "risque_initial_eur": 14.45,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -5422,11 +5397,11 @@
             "achat": "2026-03-17",
             "vente": "2026-04-24",
             "quantite": 1,
-            "prix_achat_ajuste": 245.99642,
-            "stop_ajuste": 230.23293,
-            "prix_vente_ajuste": 230.0027,
-            "pnl_net_eur": -18.64,
-            "risque_initial_eur": 18.64,
+            "prix_achat_ajuste": 244.91884,
+            "stop_ajuste": 229.2244,
+            "prix_vente_ajuste": 228.99518,
+            "pnl_net_eur": -18.56,
+            "risque_initial_eur": 18.56,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -5437,11 +5412,11 @@
             "achat": "2026-06-18",
             "vente": "2026-06-24",
             "quantite": 1,
-            "prix_achat_ajuste": 231.33111,
-            "stop_ajuste": 222.07275,
-            "prix_vente_ajuste": 221.85067,
-            "pnl_net_eur": -11.99,
-            "risque_initial_eur": 11.99,
+            "prix_achat_ajuste": 230.31777,
+            "stop_ajuste": 221.09996,
+            "prix_vente_ajuste": 220.87886,
+            "pnl_net_eur": -11.94,
+            "risque_initial_eur": 11.94,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -5452,11 +5427,11 @@
             "achat": "2026-07-09",
             "vente": "2026-07-10",
             "quantite": 1,
-            "prix_achat_ajuste": 233.233,
-            "stop_ajuste": 222.18433,
-            "prix_vente_ajuste": 221.96215,
-            "pnl_net_eur": -13.8,
-            "risque_initial_eur": 13.8,
+            "prix_achat_ajuste": 232.21134,
+            "stop_ajuste": 221.21107,
+            "prix_vente_ajuste": 220.98986,
+            "pnl_net_eur": -13.74,
+            "risque_initial_eur": 13.74,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -5467,11 +5442,11 @@
             "achat": "2026-09-18",
             "vente": "2026-10-06",
             "quantite": 1,
-            "prix_achat_ajuste": 239.13889,
-            "stop_ajuste": 221.9665,
-            "prix_vente_ajuste": 221.74454,
-            "pnl_net_eur": -19.96,
-            "risque_initial_eur": 19.96,
+            "prix_achat_ajuste": 238.09135,
+            "stop_ajuste": 220.99419,
+            "prix_vente_ajuste": 220.7732,
+            "pnl_net_eur": -19.88,
+            "risque_initial_eur": 19.88,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           }
@@ -5479,11 +5454,11 @@
       },
       "CASSURE": {
         "resume": {
-          "trades": 16,
-          "taux_reussite_pct": 18.75,
-          "pnl_net_eur_somme_trades": -104.01,
-          "gain_moyen_eur": -6.5,
-          "profit_factor": 0.48,
+          "trades": 15,
+          "taux_reussite_pct": 20.0,
+          "pnl_net_eur_somme_trades": -83.42,
+          "gain_moyen_eur": -5.56,
+          "profit_factor": 0.534,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -5495,11 +5470,11 @@
             "achat": "2025-01-09",
             "vente": "2025-01-13",
             "quantite": 3,
-            "prix_achat_ajuste": 141.60015,
-            "stop_ajuste": 137.81137,
-            "prix_vente_ajuste": 137.67356,
-            "pnl_net_eur": -16.41,
-            "risque_initial_eur": 16.41,
+            "prix_achat_ajuste": 140.97988,
+            "stop_ajuste": 137.20769,
+            "prix_vente_ajuste": 137.07049,
+            "pnl_net_eur": -16.34,
+            "risque_initial_eur": 16.34,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -5510,11 +5485,11 @@
             "achat": "2025-02-14",
             "vente": "2025-05-13",
             "quantite": 1,
-            "prix_achat_ajuste": 157.83582,
-            "stop_ajuste": 141.50731,
-            "prix_vente_ajuste": 232.18137,
-            "pnl_net_eur": 72.35,
-            "risque_initial_eur": 18.15,
+            "prix_achat_ajuste": 157.14445,
+            "stop_ajuste": 140.88744,
+            "prix_vente_ajuste": 231.16431,
+            "pnl_net_eur": 72.03,
+            "risque_initial_eur": 18.07,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           },
@@ -5525,11 +5500,11 @@
             "achat": "2025-09-12",
             "vente": "2025-11-19",
             "quantite": 1,
-            "prix_achat_ajuste": 240.7037,
-            "stop_ajuste": 230.43026,
-            "prix_vente_ajuste": 230.19983,
-            "pnl_net_eur": -13.11,
-            "risque_initial_eur": 13.11,
+            "prix_achat_ajuste": 239.64931,
+            "stop_ajuste": 229.42087,
+            "prix_vente_ajuste": 229.19145,
+            "pnl_net_eur": -13.06,
+            "risque_initial_eur": 13.06,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -5540,11 +5515,11 @@
             "achat": "2026-01-06",
             "vente": "2026-03-30",
             "quantite": 1,
-            "prix_achat_ajuste": 243.92259,
-            "stop_ajuste": 230.20932,
-            "prix_vente_ajuste": 242.54822,
-            "pnl_net_eur": -4.05,
-            "risque_initial_eur": 16.58,
+            "prix_achat_ajuste": 242.85409,
+            "stop_ajuste": 229.20089,
+            "prix_vente_ajuste": 241.48575,
+            "pnl_net_eur": -4.03,
+            "risque_initial_eur": 16.51,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           },
@@ -5555,11 +5530,11 @@
             "achat": "2026-04-02",
             "vente": "2026-04-21",
             "quantite": 1,
-            "prix_achat_ajuste": 259.22946,
-            "stop_ajuste": 245.96719,
-            "prix_vente_ajuste": 245.72123,
-            "pnl_net_eur": -16.31,
-            "risque_initial_eur": 16.31,
+            "prix_achat_ajuste": 258.09393,
+            "stop_ajuste": 244.88976,
+            "prix_vente_ajuste": 244.64487,
+            "pnl_net_eur": -16.24,
+            "risque_initial_eur": 16.24,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           }
@@ -6001,28 +5976,13 @@
         "resume": {
           "trades": 19,
           "taux_reussite_pct": 31.58,
-          "pnl_net_eur_somme_trades": -28.8,
-          "gain_moyen_eur": -1.52,
-          "profit_factor": 0.884,
+          "pnl_net_eur_somme_trades": -12.57,
+          "gain_moyen_eur": -0.66,
+          "profit_factor": 0.946,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "LR.PA",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2026-01-15",
-            "achat": "2026-01-16",
-            "vente": "2026-01-20",
-            "quantite": 3,
-            "prix_achat_ajuste": 125.88233,
-            "stop_ajuste": 120.87625,
-            "prix_vente_ajuste": 120.75537,
-            "pnl_net_eur": -19.48,
-            "risque_initial_eur": 19.48,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
           {
             "ticker": "LR.PA",
             "strategie": "REBOND_POTENTIEL",
@@ -6080,6 +6040,21 @@
             "prix_vente_ajuste": 124.71914,
             "pnl_net_eur": -15.9,
             "risque_initial_eur": 15.9,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "LR.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-02",
+            "achat": "2026-11-03",
+            "vente": "2026-11-25",
+            "quantite": 1,
+            "prix_achat_ajuste": 131.03089,
+            "stop_ajuste": 121.39981,
+            "prix_vente_ajuste": 121.27841,
+            "pnl_net_eur": -11.16,
+            "risque_initial_eur": 11.16,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           }
@@ -6211,11 +6186,46 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 0,
+          "trades": 2,
+          "taux_reussite_pct": 0.0,
+          "pnl_net_eur_somme_trades": -23.44,
+          "gain_moyen_eur": -11.72,
+          "profit_factor": 0.0,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
-        "derniers_trades": []
+        "derniers_trades": [
+          {
+            "ticker": "MC.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-16",
+            "achat": "2026-11-17",
+            "vente": "2026-11-18",
+            "quantite": 1,
+            "prix_achat_ajuste": 399.32661,
+            "stop_ajuste": 384.53633,
+            "prix_vente_ajuste": 384.15179,
+            "pnl_net_eur": -19.51,
+            "risque_initial_eur": 19.51,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "MC.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-30",
+            "achat": "2026-12-01",
+            "vente": "2026-12-02",
+            "quantite": 1,
+            "prix_achat_ajuste": 394.64425,
+            "stop_ajuste": 379.46207,
+            "prix_vente_ajuste": 395.05456,
+            "pnl_net_eur": -3.93,
+            "risque_initial_eur": 19.85,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
+          }
+        ]
       },
       "CASSURE": {
         "resume": {
@@ -6369,30 +6379,15 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 18,
-          "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -46.66,
-          "gain_moyen_eur": -2.59,
-          "profit_factor": 0.801,
+          "trades": 19,
+          "taux_reussite_pct": 31.58,
+          "pnl_net_eur_somme_trades": -66.53,
+          "gain_moyen_eur": -3.5,
+          "profit_factor": 0.739,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "ML.PA",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-10-02",
-            "achat": "2025-10-03",
-            "vente": "2025-10-08",
-            "quantite": 19,
-            "prix_achat_ajuste": 29.99693,
-            "stop_ajuste": 29.33276,
-            "prix_vente_ajuste": 29.30343,
-            "pnl_net_eur": -19.4,
-            "risque_initial_eur": 19.4,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
           {
             "ticker": "ML.PA",
             "strategie": "REBOND_POTENTIEL",
@@ -6452,6 +6447,21 @@
             "risque_initial_eur": 19.01,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "GAP_STOP"
+          },
+          {
+            "ticker": "ML.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-04",
+            "achat": "2026-11-05",
+            "vente": "2026-11-17",
+            "quantite": 14,
+            "prix_achat_ajuste": 33.55352,
+            "stop_ajuste": 32.53221,
+            "prix_vente_ajuste": 32.49968,
+            "pnl_net_eur": -19.87,
+            "risque_initial_eur": 19.87,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "STOP"
           }
         ]
       },
@@ -6625,11 +6635,11 @@
     "MT.AS": {
       "TENDANCE": {
         "resume": {
-          "trades": 9,
-          "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": 11.32,
-          "gain_moyen_eur": 1.26,
-          "profit_factor": 1.099,
+          "trades": 10,
+          "taux_reussite_pct": 30.0,
+          "pnl_net_eur_somme_trades": -8.28,
+          "gain_moyen_eur": -0.83,
+          "profit_factor": 0.938,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -6637,30 +6647,15 @@
           {
             "ticker": "MT.AS",
             "strategie": "TENDANCE",
-            "signal": "2025-08-19",
-            "achat": "2025-08-20",
-            "vente": "2025-09-02",
-            "quantite": 9,
-            "prix_achat_ajuste": 29.16109,
-            "stop_ajuste": 27.23642,
-            "prix_vente_ajuste": 27.20918,
-            "pnl_net_eur": -19.34,
-            "risque_initial_eur": 19.34,
-            "taxe_hypothese": "HYPOTHESE_NON",
-            "raison_sortie": "STOP"
-          },
-          {
-            "ticker": "MT.AS",
-            "strategie": "TENDANCE",
             "signal": "2025-09-22",
             "achat": "2025-09-23",
             "vente": "2025-12-15",
             "quantite": 10,
-            "prix_achat_ajuste": 29.81152,
-            "stop_ajuste": 28.07559,
-            "prix_vente_ajuste": 38.91469,
-            "pnl_net_eur": 88.63,
-            "risque_initial_eur": 19.67,
+            "prix_achat_ajuste": 29.73642,
+            "stop_ajuste": 28.00485,
+            "prix_vente_ajuste": 38.81665,
+            "pnl_net_eur": 88.4,
+            "risque_initial_eur": 19.62,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
           },
@@ -6671,11 +6666,11 @@
             "achat": "2025-12-17",
             "vente": "2026-03-13",
             "quantite": 4,
-            "prix_achat_ajuste": 38.76411,
-            "stop_ajuste": 34.34628,
-            "prix_vente_ajuste": 44.46863,
-            "pnl_net_eur": 21.65,
-            "risque_initial_eur": 18.83,
+            "prix_achat_ajuste": 38.66645,
+            "stop_ajuste": 34.25975,
+            "prix_vente_ajuste": 44.3566,
+            "pnl_net_eur": 21.6,
+            "risque_initial_eur": 18.78,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
           },
@@ -6686,11 +6681,11 @@
             "achat": "2026-04-09",
             "vente": "2026-07-02",
             "quantite": 4,
-            "prix_achat_ajuste": 50.90311,
-            "stop_ajuste": 46.84791,
-            "prix_vente_ajuste": 55.17337,
-            "pnl_net_eur": 15.6,
-            "risque_initial_eur": 17.78,
+            "prix_achat_ajuste": 50.77487,
+            "stop_ajuste": 46.72988,
+            "prix_vente_ajuste": 55.03438,
+            "pnl_net_eur": 15.56,
+            "risque_initial_eur": 17.73,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
           },
@@ -6701,11 +6696,26 @@
             "achat": "2026-08-07",
             "vente": "2026-10-01",
             "quantite": 3,
-            "prix_achat_ajuste": 63.40334,
-            "stop_ajuste": 57.34133,
-            "prix_vente_ajuste": 57.28399,
-            "pnl_net_eur": -19.63,
-            "risque_initial_eur": 19.63,
+            "prix_achat_ajuste": 63.24361,
+            "stop_ajuste": 57.19687,
+            "prix_vente_ajuste": 57.13968,
+            "pnl_net_eur": -19.58,
+            "risque_initial_eur": 19.58,
+            "taxe_hypothese": "HYPOTHESE_NON",
+            "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "MT.AS",
+            "strategie": "TENDANCE",
+            "signal": "2026-11-11",
+            "achat": "2026-11-12",
+            "vente": "2026-11-16",
+            "quantite": 5,
+            "prix_achat_ajuste": 59.5595,
+            "stop_ajuste": 56.10474,
+            "prix_vente_ajuste": 56.04864,
+            "pnl_net_eur": -19.58,
+            "risque_initial_eur": 19.58,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "STOP"
           }
@@ -6713,11 +6723,11 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 17,
-          "taux_reussite_pct": 41.18,
-          "pnl_net_eur_somme_trades": 71.51,
-          "gain_moyen_eur": 4.21,
-          "profit_factor": 1.4,
+          "trades": 19,
+          "taux_reussite_pct": 36.84,
+          "pnl_net_eur_somme_trades": 48.42,
+          "gain_moyen_eur": 2.55,
+          "profit_factor": 1.238,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -6725,45 +6735,15 @@
           {
             "ticker": "MT.AS",
             "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-04-25",
-            "achat": "2025-04-28",
-            "vente": "2025-07-21",
-            "quantite": 3,
-            "prix_achat_ajuste": 25.36225,
-            "stop_ajuste": 19.81512,
-            "prix_vente_ajuste": 28.71925,
-            "pnl_net_eur": 9.5,
-            "risque_initial_eur": 17.17,
-            "taxe_hypothese": "HYPOTHESE_NON",
-            "raison_sortie": "TEMPS"
-          },
-          {
-            "ticker": "MT.AS",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-08-21",
-            "achat": "2025-08-22",
-            "vente": "2025-09-02",
-            "quantite": 14,
-            "prix_achat_ajuste": 28.16573,
-            "stop_ajuste": 27.01678,
-            "prix_vente_ajuste": 26.98977,
-            "pnl_net_eur": -19.17,
-            "risque_initial_eur": 19.17,
-            "taxe_hypothese": "HYPOTHESE_NON",
-            "raison_sortie": "STOP"
-          },
-          {
-            "ticker": "MT.AS",
-            "strategie": "REBOND_POTENTIEL",
             "signal": "2025-09-09",
             "achat": "2025-09-10",
             "vente": "2025-12-02",
             "quantite": 15,
-            "prix_achat_ajuste": 28.43182,
-            "stop_ajuste": 27.37157,
-            "prix_vente_ajuste": 37.00118,
-            "pnl_net_eur": 125.11,
-            "risque_initial_eur": 19.24,
+            "prix_achat_ajuste": 28.36019,
+            "stop_ajuste": 27.30261,
+            "prix_vente_ajuste": 36.90796,
+            "pnl_net_eur": 124.79,
+            "risque_initial_eur": 19.19,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
           },
@@ -6774,11 +6754,11 @@
             "achat": "2026-04-02",
             "vente": "2026-06-29",
             "quantite": 3,
-            "prix_achat_ajuste": 44.56761,
-            "stop_ajuste": 39.16759,
-            "prix_vente_ajuste": 51.34494,
-            "pnl_net_eur": 19.32,
-            "risque_initial_eur": 17.2,
+            "prix_achat_ajuste": 44.45534,
+            "stop_ajuste": 39.06892,
+            "prix_vente_ajuste": 51.21558,
+            "pnl_net_eur": 19.28,
+            "risque_initial_eur": 17.15,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
           },
@@ -6789,11 +6769,41 @@
             "achat": "2026-07-07",
             "vente": "2026-09-28",
             "quantite": 5,
-            "prix_achat_ajuste": 56.42267,
-            "stop_ajuste": 53.08849,
-            "prix_vente_ajuste": 61.2387,
-            "pnl_net_eur": 22.02,
-            "risque_initial_eur": 18.85,
+            "prix_achat_ajuste": 56.28053,
+            "stop_ajuste": 52.95474,
+            "prix_vente_ajuste": 61.08442,
+            "pnl_net_eur": 21.97,
+            "risque_initial_eur": 18.8,
+            "taxe_hypothese": "HYPOTHESE_NON",
+            "raison_sortie": "TEMPS"
+          },
+          {
+            "ticker": "MT.AS",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-09",
+            "achat": "2026-11-10",
+            "vente": "2026-11-20",
+            "quantite": 3,
+            "prix_achat_ajuste": 57.59222,
+            "stop_ajuste": 51.85273,
+            "prix_vente_ajuste": 51.80088,
+            "pnl_net_eur": -18.52,
+            "risque_initial_eur": 18.52,
+            "taxe_hypothese": "HYPOTHESE_NON",
+            "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "MT.AS",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-12-01",
+            "achat": "2026-12-02",
+            "vente": "2026-12-02",
+            "quantite": 5,
+            "prix_achat_ajuste": 56.73668,
+            "stop_ajuste": 53.42142,
+            "prix_vente_ajuste": 55.78416,
+            "pnl_net_eur": -6.73,
+            "risque_initial_eur": 18.77,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
           }
@@ -6803,7 +6813,7 @@
         "resume": {
           "trades": 14,
           "taux_reussite_pct": 42.86,
-          "pnl_net_eur_somme_trades": -10.51,
+          "pnl_net_eur_somme_trades": -10.47,
           "gain_moyen_eur": -0.75,
           "profit_factor": 0.933,
           "statut": "ECHANTILLON_INSUFFISANT"
@@ -6817,11 +6827,11 @@
             "achat": "2025-08-20",
             "vente": "2025-09-02",
             "quantite": 9,
-            "prix_achat_ajuste": 29.16109,
-            "stop_ajuste": 27.23642,
-            "prix_vente_ajuste": 27.20918,
-            "pnl_net_eur": -19.34,
-            "risque_initial_eur": 19.34,
+            "prix_achat_ajuste": 29.08762,
+            "stop_ajuste": 27.1678,
+            "prix_vente_ajuste": 27.14063,
+            "pnl_net_eur": -19.29,
+            "risque_initial_eur": 19.29,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "STOP"
           },
@@ -6832,11 +6842,11 @@
             "achat": "2025-09-29",
             "vente": "2025-12-19",
             "quantite": 6,
-            "prix_achat_ajuste": 31.19123,
-            "stop_ajuste": 28.26951,
-            "prix_vente_ajuste": 37.7646,
-            "pnl_net_eur": 37.99,
-            "risque_initial_eur": 18.95,
+            "prix_achat_ajuste": 31.11265,
+            "stop_ajuste": 28.19829,
+            "prix_vente_ajuste": 37.66946,
+            "pnl_net_eur": 37.9,
+            "risque_initial_eur": 18.9,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
           },
@@ -6847,11 +6857,11 @@
             "achat": "2026-01-08",
             "vente": "2026-04-01",
             "quantite": 3,
-            "prix_achat_ajuste": 40.63178,
-            "stop_ajuste": 35.87625,
-            "prix_vente_ajuste": 46.38735,
-            "pnl_net_eur": 16.35,
-            "risque_initial_eur": 15.18,
+            "prix_achat_ajuste": 40.52941,
+            "stop_ajuste": 35.78587,
+            "prix_vente_ajuste": 46.27049,
+            "pnl_net_eur": 16.31,
+            "risque_initial_eur": 15.14,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
           },
@@ -6862,11 +6872,11 @@
             "achat": "2026-04-09",
             "vente": "2026-07-02",
             "quantite": 4,
-            "prix_achat_ajuste": 50.90311,
-            "stop_ajuste": 46.84791,
-            "prix_vente_ajuste": 55.17337,
-            "pnl_net_eur": 15.6,
-            "risque_initial_eur": 17.78,
+            "prix_achat_ajuste": 50.77487,
+            "stop_ajuste": 46.72988,
+            "prix_vente_ajuste": 55.03438,
+            "pnl_net_eur": 15.56,
+            "risque_initial_eur": 17.73,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "TEMPS"
           },
@@ -6877,11 +6887,11 @@
             "achat": "2026-08-03",
             "vente": "2026-10-01",
             "quantite": 4,
-            "prix_achat_ajuste": 61.43758,
-            "stop_ajuste": 56.91126,
-            "prix_vente_ajuste": 56.85435,
-            "pnl_net_eur": -19.99,
-            "risque_initial_eur": 19.99,
+            "prix_achat_ajuste": 61.2828,
+            "stop_ajuste": 56.76789,
+            "prix_vente_ajuste": 56.71112,
+            "pnl_net_eur": -19.94,
+            "risque_initial_eur": 19.94,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "STOP"
           }
@@ -7059,9 +7069,9 @@
         "resume": {
           "trades": 21,
           "taux_reussite_pct": 14.29,
-          "pnl_net_eur_somme_trades": -191.8,
-          "gain_moyen_eur": -9.13,
-          "profit_factor": 0.329,
+          "pnl_net_eur_somme_trades": -172.44,
+          "gain_moyen_eur": -8.21,
+          "profit_factor": 0.396,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -7131,12 +7141,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-12",
             "achat": "2026-10-13",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 1,
             "prix_achat_ajuste": 387.73736,
             "stop_ajuste": 377.2372,
-            "prix_vente_ajuste": 436.51306,
-            "pnl_net_eur": 44.34,
+            "prix_vente_ajuste": 455.94359,
+            "pnl_net_eur": 63.7,
             "risque_initial_eur": 15.1,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -7237,9 +7247,9 @@
         "resume": {
           "trades": 13,
           "taux_reussite_pct": 30.77,
-          "pnl_net_eur_somme_trades": -77.19,
-          "gain_moyen_eur": -5.94,
-          "profit_factor": 0.563,
+          "pnl_net_eur_somme_trades": -77.09,
+          "gain_moyen_eur": -5.93,
+          "profit_factor": 0.562,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -7250,12 +7260,12 @@
             "signal": "2025-07-25",
             "achat": "2025-07-28",
             "vente": "2025-10-17",
-            "quantite": 39,
-            "prix_achat_ajuste": 12.6291,
-            "stop_ajuste": 12.27388,
-            "prix_vente_ajuste": 13.66691,
-            "pnl_net_eur": 34.91,
-            "risque_initial_eur": 19.7,
+            "quantite": 40,
+            "prix_achat_ajuste": 12.38204,
+            "stop_ajuste": 12.03376,
+            "prix_vente_ajuste": 13.39954,
+            "pnl_net_eur": 35.11,
+            "risque_initial_eur": 19.81,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           },
@@ -7265,12 +7275,12 @@
             "signal": "2025-10-20",
             "achat": "2025-10-21",
             "vente": "2025-10-27",
-            "quantite": 35,
-            "prix_achat_ajuste": 13.55097,
-            "stop_ajuste": 13.15227,
-            "prix_vente_ajuste": 13.13912,
-            "pnl_net_eur": -19.58,
-            "risque_initial_eur": 19.58,
+            "quantite": 36,
+            "prix_achat_ajuste": 13.28587,
+            "stop_ajuste": 12.89497,
+            "prix_vente_ajuste": 12.88208,
+            "pnl_net_eur": -19.75,
+            "risque_initial_eur": 19.75,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -7281,11 +7291,11 @@
             "achat": "2025-10-29",
             "vente": "2026-01-23",
             "quantite": 38,
-            "prix_achat_ajuste": 13.23094,
-            "stop_ajuste": 12.86398,
-            "prix_vente_ajuste": 14.59618,
-            "pnl_net_eur": 46.17,
-            "risque_initial_eur": 19.91,
+            "prix_achat_ajuste": 12.97211,
+            "stop_ajuste": 12.61232,
+            "prix_vente_ajuste": 14.31063,
+            "pnl_net_eur": 45.26,
+            "risque_initial_eur": 19.52,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           },
@@ -7296,11 +7306,11 @@
             "achat": "2026-02-19",
             "vente": "2026-05-18",
             "quantite": 7,
-            "prix_achat_ajuste": 16.96293,
-            "stop_ajuste": 14.54066,
-            "prix_vente_ajuste": 17.89822,
-            "pnl_net_eur": 5.22,
-            "risque_initial_eur": 18.3,
+            "prix_achat_ajuste": 16.63108,
+            "stop_ajuste": 14.2562,
+            "prix_vente_ajuste": 17.54807,
+            "pnl_net_eur": 5.12,
+            "risque_initial_eur": 17.95,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           },
@@ -7311,11 +7321,11 @@
             "achat": "2026-07-29",
             "vente": "2026-07-31",
             "quantite": 26,
-            "prix_achat_ajuste": 17.19718,
-            "stop_ajuste": 16.64445,
-            "prix_vente_ajuste": 16.36862,
-            "pnl_net_eur": -26.39,
-            "risque_initial_eur": 19.67,
+            "prix_achat_ajuste": 16.86075,
+            "stop_ajuste": 16.31884,
+            "prix_vente_ajuste": 16.0484,
+            "pnl_net_eur": -25.87,
+            "risque_initial_eur": 19.29,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "GAP_STOP"
           }
@@ -7324,10 +7334,10 @@
       "REBOND_POTENTIEL": {
         "resume": {
           "trades": 17,
-          "taux_reussite_pct": 23.53,
-          "pnl_net_eur_somme_trades": 8.16,
-          "gain_moyen_eur": 0.48,
-          "profit_factor": 1.033,
+          "taux_reussite_pct": 29.41,
+          "pnl_net_eur_somme_trades": 50.47,
+          "gain_moyen_eur": 2.97,
+          "profit_factor": 1.222,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -7335,30 +7345,15 @@
           {
             "ticker": "ORA.PA",
             "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-11-14",
-            "achat": "2025-11-17",
-            "vente": "2025-11-20",
-            "quantite": 38,
-            "prix_achat_ajuste": 13.39812,
-            "stop_ajuste": 13.0383,
-            "prix_vente_ajuste": 13.02526,
-            "pnl_net_eur": -19.72,
-            "risque_initial_eur": 19.72,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
-          {
-            "ticker": "ORA.PA",
-            "strategie": "REBOND_POTENTIEL",
             "signal": "2025-12-05",
             "achat": "2025-12-08",
             "vente": "2026-03-04",
-            "quantite": 41,
-            "prix_achat_ajuste": 13.381,
-            "stop_ajuste": 13.06197,
-            "prix_vente_ajuste": 17.18716,
-            "pnl_net_eur": 149.47,
-            "risque_initial_eur": 19.6,
+            "quantite": 42,
+            "prix_achat_ajuste": 13.11923,
+            "stop_ajuste": 12.80644,
+            "prix_vente_ajuste": 16.85093,
+            "pnl_net_eur": 150.12,
+            "risque_initial_eur": 19.69,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           },
@@ -7368,12 +7363,12 @@
             "signal": "2026-05-07",
             "achat": "2026-05-08",
             "vente": "2026-06-30",
-            "quantite": 23,
-            "prix_achat_ajuste": 17.24109,
-            "stop_ajuste": 16.60277,
-            "prix_vente_ajuste": 16.58617,
-            "pnl_net_eur": -19.37,
-            "risque_initial_eur": 19.37,
+            "quantite": 24,
+            "prix_achat_ajuste": 16.9038,
+            "stop_ajuste": 16.27797,
+            "prix_vente_ajuste": 16.26169,
+            "pnl_net_eur": -19.82,
+            "risque_initial_eur": 19.82,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -7384,11 +7379,11 @@
             "achat": "2026-08-03",
             "vente": "2026-08-27",
             "quantite": 17,
-            "prix_achat_ajuste": 16.48647,
-            "stop_ajuste": 15.53883,
-            "prix_vente_ajuste": 15.52329,
-            "pnl_net_eur": -19.4,
-            "risque_initial_eur": 19.4,
+            "prix_achat_ajuste": 16.16394,
+            "stop_ajuste": 15.23484,
+            "prix_vente_ajuste": 15.2196,
+            "pnl_net_eur": -19.02,
+            "risque_initial_eur": 19.02,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -7399,23 +7394,38 @@
             "achat": "2026-09-15",
             "vente": "2026-09-22",
             "quantite": 17,
-            "prix_achat_ajuste": 15.7157,
-            "stop_ajuste": 14.73558,
-            "prix_vente_ajuste": 14.72084,
-            "pnl_net_eur": -19.79,
-            "risque_initial_eur": 19.79,
+            "prix_achat_ajuste": 15.40825,
+            "stop_ajuste": 14.4473,
+            "prix_vente_ajuste": 14.43286,
+            "pnl_net_eur": -19.41,
+            "risque_initial_eur": 19.41,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "ORA.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-10-30",
+            "achat": "2026-11-02",
+            "vente": "2026-12-02",
+            "quantite": 22,
+            "prix_achat_ajuste": 14.06371,
+            "stop_ajuste": 13.347,
+            "prix_vente_ajuste": 15.21976,
+            "pnl_net_eur": 21.94,
+            "risque_initial_eur": 19.41,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       },
       "CASSURE": {
         "resume": {
-          "trades": 15,
-          "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -10.04,
-          "gain_moyen_eur": -0.67,
-          "profit_factor": 0.952,
+          "trades": 16,
+          "taux_reussite_pct": 37.5,
+          "pnl_net_eur_somme_trades": -3.97,
+          "gain_moyen_eur": -0.25,
+          "profit_factor": 0.981,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -7423,30 +7433,15 @@
           {
             "ticker": "ORA.PA",
             "strategie": "CASSURE",
-            "signal": "2025-05-20",
-            "achat": "2025-05-21",
-            "vente": "2025-08-12",
-            "quantite": 18,
-            "prix_achat_ajuste": 12.22641,
-            "stop_ajuste": 11.2644,
-            "prix_vente_ajuste": 13.44286,
-            "pnl_net_eur": 19.4,
-            "risque_initial_eur": 19.88,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
-          {
-            "ticker": "ORA.PA",
-            "strategie": "CASSURE",
             "signal": "2025-08-14",
             "achat": "2025-08-15",
             "vente": "2025-10-06",
             "quantite": 14,
-            "prix_achat_ajuste": 13.76591,
-            "stop_ajuste": 12.54271,
-            "prix_vente_ajuste": 12.53017,
-            "pnl_net_eur": -19.36,
-            "risque_initial_eur": 19.36,
+            "prix_achat_ajuste": 13.49661,
+            "stop_ajuste": 12.29734,
+            "prix_vente_ajuste": 12.28504,
+            "pnl_net_eur": -18.98,
+            "risque_initial_eur": 18.98,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -7457,11 +7452,11 @@
             "achat": "2025-10-16",
             "vente": "2025-11-04",
             "quantite": 38,
-            "prix_achat_ajuste": 13.35513,
-            "stop_ajuste": 12.98979,
-            "prix_vente_ajuste": 12.9768,
-            "pnl_net_eur": -19.91,
-            "risque_initial_eur": 19.91,
+            "prix_achat_ajuste": 13.09387,
+            "stop_ajuste": 12.73567,
+            "prix_vente_ajuste": 12.72293,
+            "pnl_net_eur": -19.52,
+            "risque_initial_eur": 19.52,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -7471,12 +7466,12 @@
             "signal": "2026-01-16",
             "achat": "2026-01-19",
             "vente": "2026-04-14",
-            "quantite": 19,
-            "prix_achat_ajuste": 14.40092,
-            "stop_ajuste": 13.55019,
-            "prix_vente_ajuste": 17.31379,
-            "pnl_net_eur": 52.14,
-            "risque_initial_eur": 19.37,
+            "quantite": 20,
+            "prix_achat_ajuste": 14.11919,
+            "stop_ajuste": 13.2851,
+            "prix_vente_ajuste": 16.97508,
+            "pnl_net_eur": 53.81,
+            "risque_initial_eur": 19.99,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           },
@@ -7487,13 +7482,28 @@
             "achat": "2026-07-29",
             "vente": "2026-07-31",
             "quantite": 26,
-            "prix_achat_ajuste": 17.19718,
-            "stop_ajuste": 16.64445,
-            "prix_vente_ajuste": 16.36862,
-            "pnl_net_eur": -26.39,
-            "risque_initial_eur": 19.67,
+            "prix_achat_ajuste": 16.86075,
+            "stop_ajuste": 16.31884,
+            "prix_vente_ajuste": 16.0484,
+            "pnl_net_eur": -25.87,
+            "risque_initial_eur": 19.29,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "GAP_STOP"
+          },
+          {
+            "ticker": "ORA.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-04",
+            "achat": "2026-11-05",
+            "vente": "2026-12-02",
+            "quantite": 24,
+            "prix_achat_ajuste": 14.94699,
+            "stop_ajuste": 14.29484,
+            "prix_vente_ajuste": 15.21976,
+            "pnl_net_eur": 2.58,
+            "risque_initial_eur": 19.88,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       }
@@ -7527,30 +7537,15 @@
     "PUB.PA": {
       "TENDANCE": {
         "resume": {
-          "trades": 14,
-          "taux_reussite_pct": 28.57,
-          "pnl_net_eur_somme_trades": -117.5,
-          "gain_moyen_eur": -8.39,
-          "profit_factor": 0.342,
+          "trades": 15,
+          "taux_reussite_pct": 26.67,
+          "pnl_net_eur_somme_trades": -121.62,
+          "gain_moyen_eur": -8.11,
+          "profit_factor": 0.335,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "PUB.PA",
-            "strategie": "TENDANCE",
-            "signal": "2024-11-11",
-            "achat": "2024-11-12",
-            "vente": "2024-11-15",
-            "quantite": 3,
-            "prix_achat_ajuste": 94.64364,
-            "stop_ajuste": 90.43952,
-            "prix_vente_ajuste": 90.34908,
-            "pnl_net_eur": -15.96,
-            "risque_initial_eur": 15.96,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
           {
             "ticker": "PUB.PA",
             "strategie": "TENDANCE",
@@ -7610,6 +7605,21 @@
             "risque_initial_eur": 19.57,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "PUB.PA",
+            "strategie": "TENDANCE",
+            "signal": "2026-11-04",
+            "achat": "2026-11-05",
+            "vente": "2026-12-02",
+            "quantite": 2,
+            "prix_achat_ajuste": 105.105,
+            "stop_ajuste": 98.42,
+            "prix_vente_ajuste": 104.1957,
+            "pnl_net_eur": -4.12,
+            "risque_initial_eur": 15.83,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       },
@@ -7617,9 +7627,9 @@
         "resume": {
           "trades": 16,
           "taux_reussite_pct": 37.5,
-          "pnl_net_eur_somme_trades": 4.02,
-          "gain_moyen_eur": 0.25,
-          "profit_factor": 1.024,
+          "pnl_net_eur_somme_trades": 16.42,
+          "gain_moyen_eur": 1.03,
+          "profit_factor": 1.099,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -7689,12 +7699,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-09",
             "achat": "2026-10-12",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 3,
             "prix_achat_ajuste": 97.83774,
             "stop_ajuste": 92.52794,
-            "prix_vente_ajuste": 100.04985,
-            "pnl_net_eur": 3.38,
+            "prix_vente_ajuste": 104.1957,
+            "pnl_net_eur": 15.78,
             "risque_initial_eur": 19.38,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -7847,8 +7857,8 @@
         "resume": {
           "trades": 1,
           "taux_reussite_pct": 100.0,
-          "pnl_net_eur_somme_trades": 5.91,
-          "gain_moyen_eur": 5.91,
+          "pnl_net_eur_somme_trades": 5.72,
+          "gain_moyen_eur": 5.72,
           "profit_factor": null,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
@@ -7861,11 +7871,11 @@
             "achat": "2023-02-24",
             "vente": "2023-05-23",
             "quantite": 1,
-            "prix_achat_ajuste": 172.84774,
-            "stop_ajuste": 161.17982,
-            "prix_vente_ajuste": 180.68833,
-            "pnl_net_eur": 5.91,
-            "risque_initial_eur": 13.69,
+            "prix_achat_ajuste": 167.21244,
+            "stop_ajuste": 155.92492,
+            "prix_vente_ajuste": 174.79744,
+            "pnl_net_eur": 5.72,
+            "risque_initial_eur": 13.24,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           }
@@ -7873,11 +7883,11 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 15,
-          "taux_reussite_pct": 13.33,
-          "pnl_net_eur_somme_trades": -153.48,
-          "gain_moyen_eur": -10.23,
-          "profit_factor": 0.186,
+          "trades": 14,
+          "taux_reussite_pct": 14.29,
+          "pnl_net_eur_somme_trades": -127.32,
+          "gain_moyen_eur": -9.09,
+          "profit_factor": 0.285,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -7889,11 +7899,11 @@
             "achat": "2024-12-18",
             "vente": "2025-02-05",
             "quantite": 2,
-            "prix_achat_ajuste": 102.03369,
-            "stop_ajuste": 93.7822,
-            "prix_vente_ajuste": 93.68842,
-            "pnl_net_eur": -18.88,
-            "risque_initial_eur": 18.88,
+            "prix_achat_ajuste": 98.70711,
+            "stop_ajuste": 90.72465,
+            "prix_vente_ajuste": 90.63392,
+            "pnl_net_eur": -18.26,
+            "risque_initial_eur": 18.26,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -7904,11 +7914,11 @@
             "achat": "2025-03-03",
             "vente": "2025-03-14",
             "quantite": 2,
-            "prix_achat_ajuste": 94.31147,
-            "stop_ajuste": 87.21075,
-            "prix_vente_ajuste": 87.12354,
-            "pnl_net_eur": -16.4,
-            "risque_initial_eur": 16.4,
+            "prix_achat_ajuste": 91.23667,
+            "stop_ajuste": 84.36745,
+            "prix_vente_ajuste": 84.28308,
+            "pnl_net_eur": -15.87,
+            "risque_initial_eur": 15.87,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -7919,11 +7929,11 @@
             "achat": "2025-04-23",
             "vente": "2025-07-16",
             "quantite": 1,
-            "prix_achat_ajuste": 87.494,
-            "stop_ajuste": 75.22835,
-            "prix_vente_ajuste": 84.23647,
-            "pnl_net_eur": -4.21,
-            "risque_initial_eur": 13.26,
+            "prix_achat_ajuste": 84.64147,
+            "stop_ajuste": 72.77571,
+            "prix_vente_ajuste": 81.49014,
+            "pnl_net_eur": -4.07,
+            "risque_initial_eur": 12.83,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           },
@@ -7934,11 +7944,11 @@
             "achat": "2026-01-14",
             "vente": "2026-03-12",
             "quantite": 3,
-            "prix_achat_ajuste": 73.07217,
-            "stop_ajuste": 68.41314,
-            "prix_vente_ajuste": 68.34473,
-            "pnl_net_eur": -16.54,
-            "risque_initial_eur": 16.54,
+            "prix_achat_ajuste": 70.68983,
+            "stop_ajuste": 66.18269,
+            "prix_vente_ajuste": 66.11651,
+            "pnl_net_eur": -16.0,
+            "risque_initial_eur": 16.0,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -7948,12 +7958,12 @@
             "signal": "2026-05-20",
             "achat": "2026-05-21",
             "vente": "2026-08-12",
-            "quantite": 4,
-            "prix_achat_ajuste": 61.30191,
-            "stop_ajuste": 58.01859,
-            "prix_vente_ajuste": 67.89204,
-            "pnl_net_eur": 23.57,
-            "risque_initial_eur": 16.02,
+            "quantite": 5,
+            "prix_achat_ajuste": 59.3033,
+            "stop_ajuste": 56.12703,
+            "prix_vente_ajuste": 65.67858,
+            "pnl_net_eur": 28.5,
+            "risque_initial_eur": 19.37,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           }
@@ -7963,9 +7973,9 @@
         "resume": {
           "trades": 10,
           "taux_reussite_pct": 30.0,
-          "pnl_net_eur_somme_trades": -61.62,
-          "gain_moyen_eur": -6.16,
-          "profit_factor": 0.432,
+          "pnl_net_eur_somme_trades": -33.55,
+          "gain_moyen_eur": -3.35,
+          "profit_factor": 0.695,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -7977,11 +7987,11 @@
             "achat": "2024-12-10",
             "vente": "2025-02-05",
             "quantite": 2,
-            "prix_achat_ajuste": 101.80521,
-            "stop_ajuste": 93.75383,
-            "prix_vente_ajuste": 93.66008,
-            "pnl_net_eur": -18.47,
-            "risque_initial_eur": 18.47,
+            "prix_achat_ajuste": 98.48609,
+            "stop_ajuste": 90.6972,
+            "prix_vente_ajuste": 90.60651,
+            "pnl_net_eur": -17.87,
+            "risque_initial_eur": 17.87,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -7992,11 +8002,11 @@
             "achat": "2025-07-10",
             "vente": "2025-09-22",
             "quantite": 4,
-            "prix_achat_ajuste": 85.2276,
-            "stop_ajuste": 81.94695,
-            "prix_vente_ajuste": 81.86501,
-            "pnl_net_eur": -17.15,
-            "risque_initial_eur": 17.15,
+            "prix_achat_ajuste": 82.44895,
+            "stop_ajuste": 79.27526,
+            "prix_vente_ajuste": 79.19599,
+            "pnl_net_eur": -16.59,
+            "risque_initial_eur": 16.59,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -8007,11 +8017,11 @@
             "achat": "2026-02-11",
             "vente": "2026-03-03",
             "quantite": 2,
-            "prix_achat_ajuste": 79.97998,
-            "stop_ajuste": 72.47055,
-            "prix_vente_ajuste": 72.39808,
-            "pnl_net_eur": -16.87,
-            "risque_initial_eur": 16.87,
+            "prix_achat_ajuste": 77.37242,
+            "stop_ajuste": 70.10782,
+            "prix_vente_ajuste": 70.03771,
+            "pnl_net_eur": -16.32,
+            "risque_initial_eur": 16.32,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           },
@@ -8021,12 +8031,12 @@
             "signal": "2026-07-27",
             "achat": "2026-07-28",
             "vente": "2026-09-07",
-            "quantite": 3,
-            "prix_achat_ajuste": 65.58552,
-            "stop_ajuste": 61.33758,
-            "prix_vente_ajuste": 61.21872,
-            "pnl_net_eur": -15.22,
-            "risque_initial_eur": 15.05,
+            "quantite": 4,
+            "prix_achat_ajuste": 63.44725,
+            "stop_ajuste": 59.33781,
+            "prix_vente_ajuste": 59.22282,
+            "pnl_net_eur": -19.63,
+            "risque_initial_eur": 19.41,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "GAP_STOP"
           },
@@ -8035,13 +8045,13 @@
             "strategie": "CASSURE",
             "signal": "2026-10-13",
             "achat": "2026-10-14",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 6,
-            "prix_achat_ajuste": 65.42536,
-            "stop_ajuste": 63.02193,
-            "prix_vente_ajuste": 67.61232,
-            "pnl_net_eur": 8.76,
-            "risque_initial_eur": 19.06,
+            "prix_achat_ajuste": 63.29232,
+            "stop_ajuste": 60.96725,
+            "prix_vente_ajuste": 70.58934,
+            "pnl_net_eur": 39.45,
+            "risque_initial_eur": 18.44,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           }
@@ -8166,10 +8176,10 @@
       "REBOND_POTENTIEL": {
         "resume": {
           "trades": 18,
-          "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -0.64,
-          "gain_moyen_eur": -0.04,
-          "profit_factor": 0.997,
+          "taux_reussite_pct": 38.89,
+          "pnl_net_eur_somme_trades": 0.16,
+          "gain_moyen_eur": 0.01,
+          "profit_factor": 1.001,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -8239,12 +8249,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-13",
             "achat": "2026-10-14",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 5,
             "prix_achat_ajuste": 27.4274,
             "stop_ajuste": 24.19734,
-            "prix_vente_ajuste": 27.62235,
-            "pnl_net_eur": -0.54,
+            "prix_vente_ajuste": 27.78219,
+            "pnl_net_eur": 0.26,
             "risque_initial_eur": 17.72,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -8255,28 +8265,13 @@
         "resume": {
           "trades": 12,
           "taux_reussite_pct": 33.33,
-          "pnl_net_eur_somme_trades": -0.58,
-          "gain_moyen_eur": -0.05,
-          "profit_factor": 0.996,
+          "pnl_net_eur_somme_trades": 0.44,
+          "gain_moyen_eur": 0.04,
+          "profit_factor": 1.003,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "RNO.PA",
-            "strategie": "CASSURE",
-            "signal": "2024-12-05",
-            "achat": "2024-12-06",
-            "vente": "2025-03-04",
-            "quantite": 7,
-            "prix_achat_ajuste": 37.85772,
-            "stop_ajuste": 35.46074,
-            "prix_vente_ajuste": 42.68747,
-            "pnl_net_eur": 30.77,
-            "risque_initial_eur": 19.88,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "RNO.PA",
             "strategie": "CASSURE",
@@ -8334,6 +8329,21 @@
             "prix_vente_ajuste": 26.26943,
             "pnl_net_eur": -18.68,
             "risque_initial_eur": 18.68,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "RNO.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-04",
+            "achat": "2026-11-05",
+            "vente": "2026-11-18",
+            "quantite": 8,
+            "prix_achat_ajuste": 29.20918,
+            "stop_ajuste": 27.24434,
+            "prix_vente_ajuste": 27.21709,
+            "pnl_net_eur": -18.45,
+            "risque_initial_eur": 18.45,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
           }
@@ -8483,30 +8493,15 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 14,
-          "taux_reussite_pct": 50.0,
-          "pnl_net_eur_somme_trades": 173.77,
-          "gain_moyen_eur": 12.41,
-          "profit_factor": 2.515,
+          "trades": 15,
+          "taux_reussite_pct": 46.67,
+          "pnl_net_eur_somme_trades": 169.66,
+          "gain_moyen_eur": 11.31,
+          "profit_factor": 2.428,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "SAF.PA",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-04-30",
-            "achat": "2025-05-02",
-            "vente": "2025-07-24",
-            "quantite": 1,
-            "prix_achat_ajuste": 235.89967,
-            "stop_ajuste": 224.44198,
-            "prix_vente_ajuste": 275.7229,
-            "pnl_net_eur": 37.09,
-            "risque_initial_eur": 14.24,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "SAF.PA",
             "strategie": "REBOND_POTENTIEL",
@@ -8566,6 +8561,21 @@
             "risque_initial_eur": 19.91,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "GAP_STOP"
+          },
+          {
+            "ticker": "SAF.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-30",
+            "achat": "2026-12-01",
+            "vente": "2026-12-02",
+            "quantite": 1,
+            "prix_achat_ajuste": 308.60829,
+            "stop_ajuste": 294.63279,
+            "prix_vente_ajuste": 307.89181,
+            "pnl_net_eur": -4.11,
+            "risque_initial_eur": 17.61,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       },
@@ -8661,11 +8671,11 @@
     "SAN.PA": {
       "TENDANCE": {
         "resume": {
-          "trades": 3,
-          "taux_reussite_pct": 66.67,
-          "pnl_net_eur_somme_trades": 74.37,
-          "gain_moyen_eur": 24.79,
-          "profit_factor": 4.832,
+          "trades": 4,
+          "taux_reussite_pct": 75.0,
+          "pnl_net_eur_somme_trades": 88.24,
+          "gain_moyen_eur": 22.06,
+          "profit_factor": 5.546,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -8714,6 +8724,21 @@
             "risque_initial_eur": 17.82,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
+          },
+          {
+            "ticker": "SAN.PA",
+            "strategie": "TENDANCE",
+            "signal": "2026-11-18",
+            "achat": "2026-11-19",
+            "vente": "2026-12-02",
+            "quantite": 1,
+            "prix_achat_ajuste": 85.83575,
+            "stop_ajuste": 76.00221,
+            "prix_vente_ajuste": 100.6992,
+            "pnl_net_eur": 13.87,
+            "risque_initial_eur": 10.82,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       },
@@ -8721,9 +8746,9 @@
         "resume": {
           "trades": 17,
           "taux_reussite_pct": 41.18,
-          "pnl_net_eur_somme_trades": -41.63,
-          "gain_moyen_eur": -2.45,
-          "profit_factor": 0.822,
+          "pnl_net_eur_somme_trades": 21.26,
+          "gain_moyen_eur": 1.25,
+          "profit_factor": 1.091,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -8793,12 +8818,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-20",
             "achat": "2026-10-21",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 3,
             "prix_achat_ajuste": 73.62355,
             "stop_ajuste": 69.43421,
-            "prix_vente_ajuste": 79.66026,
-            "pnl_net_eur": 15.62,
+            "prix_vente_ajuste": 100.6992,
+            "pnl_net_eur": 78.51,
             "risque_initial_eur": 15.16,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -8809,9 +8834,9 @@
         "resume": {
           "trades": 10,
           "taux_reussite_pct": 50.0,
-          "pnl_net_eur_somme_trades": -76.03,
-          "gain_moyen_eur": -7.6,
-          "profit_factor": 0.338,
+          "pnl_net_eur_somme_trades": 49.76,
+          "gain_moyen_eur": 4.98,
+          "profit_factor": 1.433,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -8881,12 +8906,12 @@
             "strategie": "CASSURE",
             "signal": "2026-10-28",
             "achat": "2026-10-29",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 6,
             "prix_achat_ajuste": 76.076,
             "stop_ajuste": 73.83689,
-            "prix_vente_ajuste": 79.66026,
-            "pnl_net_eur": 16.41,
+            "prix_vente_ajuste": 100.6992,
+            "pnl_net_eur": 142.2,
             "risque_initial_eur": 18.85,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -9063,11 +9088,11 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 13,
-          "taux_reussite_pct": 30.77,
-          "pnl_net_eur_somme_trades": -37.02,
-          "gain_moyen_eur": -2.85,
-          "profit_factor": 0.739,
+          "trades": 11,
+          "taux_reussite_pct": 36.36,
+          "pnl_net_eur_somme_trades": 0.89,
+          "gain_moyen_eur": 0.08,
+          "profit_factor": 1.009,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -9151,30 +9176,15 @@
       },
       "CASSURE": {
         "resume": {
-          "trades": 13,
-          "taux_reussite_pct": 38.46,
-          "pnl_net_eur_somme_trades": 11.6,
-          "gain_moyen_eur": 0.89,
-          "profit_factor": 1.083,
+          "trades": 14,
+          "taux_reussite_pct": 35.71,
+          "pnl_net_eur_somme_trades": 7.13,
+          "gain_moyen_eur": 0.51,
+          "profit_factor": 1.049,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "SGO.PA",
-            "strategie": "CASSURE",
-            "signal": "2025-02-06",
-            "achat": "2025-02-07",
-            "vente": "2025-04-04",
-            "quantite": 2,
-            "prix_achat_ajuste": 88.58713,
-            "stop_ajuste": 82.32297,
-            "prix_vente_ajuste": 82.24064,
-            "pnl_net_eur": -14.6,
-            "risque_initial_eur": 14.6,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
           {
             "ticker": "SGO.PA",
             "strategie": "CASSURE",
@@ -9234,6 +9244,21 @@
             "risque_initial_eur": 14.07,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "SGO.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-04",
+            "achat": "2026-11-05",
+            "vente": "2026-12-02",
+            "quantite": 3,
+            "prix_achat_ajuste": 74.91484,
+            "stop_ajuste": 69.39379,
+            "prix_vente_ajuste": 74.24568,
+            "pnl_net_eur": -4.47,
+            "risque_initial_eur": 19.18,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
           }
         ]
       }
@@ -9459,30 +9484,15 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 21,
-          "taux_reussite_pct": 19.05,
-          "pnl_net_eur_somme_trades": -209.23,
-          "gain_moyen_eur": -9.96,
-          "profit_factor": 0.382,
+          "trades": 22,
+          "taux_reussite_pct": 18.18,
+          "pnl_net_eur_somme_trades": -228.94,
+          "gain_moyen_eur": -10.41,
+          "profit_factor": 0.361,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "STLAP.PA",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-08-12",
-            "achat": "2025-08-13",
-            "vente": "2025-11-04",
-            "quantite": 21,
-            "prix_achat_ajuste": 8.25925,
-            "stop_ajuste": 7.38679,
-            "prix_vente_ajuste": 8.64035,
-            "pnl_net_eur": 6.76,
-            "risque_initial_eur": 19.63,
-            "taxe_hypothese": "HYPOTHESE_NON",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "STLAP.PA",
             "strategie": "REBOND_POTENTIEL",
@@ -9540,6 +9550,21 @@
             "prix_vente_ajuste": 4.33342,
             "pnl_net_eur": -19.94,
             "risque_initial_eur": 19.94,
+            "taxe_hypothese": "HYPOTHESE_NON",
+            "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "STLAP.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-10-30",
+            "achat": "2026-11-02",
+            "vente": "2026-11-16",
+            "quantite": 27,
+            "prix_achat_ajuste": 4.17217,
+            "stop_ajuste": 3.46648,
+            "prix_vente_ajuste": 3.46302,
+            "pnl_net_eur": -19.87,
+            "risque_initial_eur": 19.87,
             "taxe_hypothese": "HYPOTHESE_NON",
             "raison_sortie": "STOP"
           }
@@ -9727,28 +9752,13 @@
         "resume": {
           "trades": 17,
           "taux_reussite_pct": 17.65,
-          "pnl_net_eur_somme_trades": -218.81,
-          "gain_moyen_eur": -12.87,
-          "profit_factor": 0.122,
+          "pnl_net_eur_somme_trades": -229.29,
+          "gain_moyen_eur": -13.49,
+          "profit_factor": 0.117,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "STMPA.PA",
-            "strategie": "REBOND_POTENTIEL",
-            "signal": "2025-02-14",
-            "achat": "2025-02-17",
-            "vente": "2025-03-31",
-            "quantite": 6,
-            "prix_achat_ajuste": 22.81845,
-            "stop_ajuste": 20.06335,
-            "prix_vente_ajuste": 19.69257,
-            "pnl_net_eur": -19.65,
-            "risque_initial_eur": 17.55,
-            "taxe_hypothese": "HYPOTHESE_NON",
-            "raison_sortie": "GAP_STOP"
-          },
           {
             "ticker": "STMPA.PA",
             "strategie": "REBOND_POTENTIEL",
@@ -9799,15 +9809,30 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-29",
             "achat": "2026-10-30",
-            "vente": "2026-10-30",
+            "vente": "2026-11-05",
             "quantite": 3,
             "prix_achat_ajuste": 42.9429,
             "stop_ajuste": 38.23143,
-            "prix_vente_ajuste": 41.83812,
-            "pnl_net_eur": -4.2,
+            "prix_vente_ajuste": 38.1932,
+            "pnl_net_eur": -15.1,
             "risque_initial_eur": 15.1,
             "taxe_hypothese": "HYPOTHESE_NON",
-            "raison_sortie": "TEMPS"
+            "raison_sortie": "STOP"
+          },
+          {
+            "ticker": "STMPA.PA",
+            "strategie": "REBOND_POTENTIEL",
+            "signal": "2026-11-11",
+            "achat": "2026-11-12",
+            "vente": "2026-11-25",
+            "quantite": 3,
+            "prix_achat_ajuste": 41.11608,
+            "stop_ajuste": 35.35543,
+            "prix_vente_ajuste": 35.12484,
+            "pnl_net_eur": -18.77,
+            "risque_initial_eur": 18.19,
+            "taxe_hypothese": "HYPOTHESE_NON",
+            "raison_sortie": "GAP_STOP"
           }
         ]
       },
@@ -9991,11 +10016,11 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 19,
-          "taux_reussite_pct": 36.84,
-          "pnl_net_eur_somme_trades": -71.35,
-          "gain_moyen_eur": -3.76,
-          "profit_factor": 0.622,
+          "trades": 18,
+          "taux_reussite_pct": 38.89,
+          "pnl_net_eur_somme_trades": -51.53,
+          "gain_moyen_eur": -2.86,
+          "profit_factor": 0.695,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -10223,9 +10248,9 @@
         "resume": {
           "trades": 2,
           "taux_reussite_pct": 50.0,
-          "pnl_net_eur_somme_trades": 85.57,
-          "gain_moyen_eur": 42.78,
-          "profit_factor": 58.818,
+          "pnl_net_eur_somme_trades": 59.48,
+          "gain_moyen_eur": 29.74,
+          "profit_factor": 3.157,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -10250,15 +10275,15 @@
             "strategie": "TENDANCE",
             "signal": "2026-10-27",
             "achat": "2026-10-28",
-            "vente": "2026-10-30",
+            "vente": "2026-11-06",
             "quantite": 2,
             "prix_achat_ajuste": 80.08,
             "stop_ajuste": 71.56546,
-            "prix_vente_ajuste": 80.2197,
-            "pnl_net_eur": -1.48,
+            "prix_vente_ajuste": 67.1328,
+            "pnl_net_eur": -27.57,
             "risque_initial_eur": 18.87,
             "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
+            "raison_sortie": "GAP_STOP"
           }
         ]
       },
@@ -10670,11 +10695,11 @@
       },
       "CASSURE": {
         "resume": {
-          "trades": 11,
-          "taux_reussite_pct": 63.64,
-          "pnl_net_eur_somme_trades": 62.45,
-          "gain_moyen_eur": 5.68,
-          "profit_factor": 1.875,
+          "trades": 10,
+          "taux_reussite_pct": 60.0,
+          "pnl_net_eur_somme_trades": 64.23,
+          "gain_moyen_eur": 6.42,
+          "profit_factor": 1.954,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -10744,15 +10769,15 @@
             "strategie": "CASSURE",
             "signal": "2026-10-23",
             "achat": "2026-10-26",
-            "vente": "2026-10-30",
+            "vente": "2026-11-24",
             "quantite": 2,
             "prix_achat_ajuste": 83.2832,
             "stop_ajuste": 77.16391,
-            "prix_vente_ajuste": 85.34457,
-            "pnl_net_eur": 2.28,
+            "prix_vente_ajuste": 76.93299,
+            "pnl_net_eur": -14.49,
             "risque_initial_eur": 14.18,
             "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
+            "raison_sortie": "GAP_STOP"
           }
         ]
       }
@@ -10875,10 +10900,10 @@
       "REBOND_POTENTIEL": {
         "resume": {
           "trades": 10,
-          "taux_reussite_pct": 40.0,
-          "pnl_net_eur_somme_trades": -59.16,
-          "gain_moyen_eur": -5.92,
-          "profit_factor": 0.386,
+          "taux_reussite_pct": 50.0,
+          "pnl_net_eur_somme_trades": -53.78,
+          "gain_moyen_eur": -5.38,
+          "profit_factor": 0.421,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -10948,12 +10973,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-28",
             "achat": "2026-10-29",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 2,
             "prix_achat_ajuste": 91.73164,
             "stop_ajuste": 85.65496,
-            "prix_vente_ajuste": 90.94896,
-            "pnl_net_eur": -3.58,
+            "prix_vente_ajuste": 93.64626,
+            "pnl_net_eur": 1.8,
             "risque_initial_eur": 14.3,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -10962,30 +10987,15 @@
       },
       "CASSURE": {
         "resume": {
-          "trades": 9,
-          "taux_reussite_pct": 44.44,
-          "pnl_net_eur_somme_trades": -17.45,
-          "gain_moyen_eur": -1.94,
-          "profit_factor": 0.777,
+          "trades": 10,
+          "taux_reussite_pct": 40.0,
+          "pnl_net_eur_somme_trades": -34.14,
+          "gain_moyen_eur": -3.41,
+          "profit_factor": 0.64,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "URW.PA",
-            "strategie": "CASSURE",
-            "signal": "2025-05-15",
-            "achat": "2025-05-16",
-            "vente": "2025-08-07",
-            "quantite": 2,
-            "prix_achat_ajuste": 75.41998,
-            "stop_ajuste": 67.69335,
-            "prix_vente_ajuste": 84.64453,
-            "pnl_net_eur": 16.73,
-            "risque_initial_eur": 17.19,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "TEMPS"
-          },
           {
             "ticker": "URW.PA",
             "strategie": "CASSURE",
@@ -11045,6 +11055,21 @@
             "risque_initial_eur": 17.1,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
+          },
+          {
+            "ticker": "URW.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-04",
+            "achat": "2026-11-05",
+            "vente": "2026-11-19",
+            "quantite": 4,
+            "prix_achat_ajuste": 94.71462,
+            "stop_ajuste": 91.66532,
+            "prix_vente_ajuste": 91.57366,
+            "pnl_net_eur": -16.69,
+            "risque_initial_eur": 16.69,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "STOP"
           }
         ]
       }
@@ -11166,11 +11191,11 @@
       },
       "REBOND_POTENTIEL": {
         "resume": {
-          "trades": 16,
-          "taux_reussite_pct": 37.5,
-          "pnl_net_eur_somme_trades": -13.73,
-          "gain_moyen_eur": -0.86,
-          "profit_factor": 0.911,
+          "trades": 15,
+          "taux_reussite_pct": 40.0,
+          "pnl_net_eur_somme_trades": 30.18,
+          "gain_moyen_eur": 2.01,
+          "profit_factor": 1.221,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
@@ -11240,12 +11265,12 @@
             "strategie": "REBOND_POTENTIEL",
             "signal": "2026-10-19",
             "achat": "2026-10-20",
-            "vente": "2026-10-30",
+            "vente": "2026-12-02",
             "quantite": 8,
             "prix_achat_ajuste": 31.98195,
             "stop_ajuste": 29.94919,
-            "prix_vente_ajuste": 32.97699,
-            "pnl_net_eur": 5.12,
+            "prix_vente_ajuste": 36.17379,
+            "pnl_net_eur": 30.6,
             "risque_initial_eur": 19.26,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
@@ -11254,30 +11279,15 @@
       },
       "CASSURE": {
         "resume": {
-          "trades": 10,
-          "taux_reussite_pct": 40.0,
-          "pnl_net_eur_somme_trades": -6.3,
-          "gain_moyen_eur": -0.63,
-          "profit_factor": 0.945,
+          "trades": 11,
+          "taux_reussite_pct": 45.45,
+          "pnl_net_eur_somme_trades": 9.38,
+          "gain_moyen_eur": 0.85,
+          "profit_factor": 1.082,
           "statut": "ECHANTILLON_INSUFFISANT"
         },
         "limite": null,
         "derniers_trades": [
-          {
-            "ticker": "VIE.PA",
-            "strategie": "CASSURE",
-            "signal": "2024-08-30",
-            "achat": "2024-09-02",
-            "vente": "2024-11-07",
-            "quantite": 12,
-            "prix_achat_ajuste": 27.41723,
-            "stop_ajuste": 26.17918,
-            "prix_vente_ajuste": 26.153,
-            "pnl_net_eur": -18.74,
-            "risque_initial_eur": 18.74,
-            "taxe_hypothese": "HYPOTHESE_OUI",
-            "raison_sortie": "STOP"
-          },
           {
             "ticker": "VIE.PA",
             "strategie": "CASSURE",
@@ -11335,6 +11345,21 @@
             "prix_vente_ajuste": 34.59537,
             "pnl_net_eur": 14.94,
             "risque_initial_eur": 19.71,
+            "taxe_hypothese": "HYPOTHESE_OUI",
+            "raison_sortie": "TEMPS"
+          },
+          {
+            "ticker": "VIE.PA",
+            "strategie": "CASSURE",
+            "signal": "2026-11-04",
+            "achat": "2026-11-05",
+            "vente": "2026-12-02",
+            "quantite": 8,
+            "prix_achat_ajuste": 33.8338,
+            "stop_ajuste": 31.73743,
+            "prix_vente_ajuste": 36.17379,
+            "pnl_net_eur": 15.68,
+            "risque_initial_eur": 19.94,
             "taxe_hypothese": "HYPOTHESE_OUI",
             "raison_sortie": "TEMPS"
           }
