@@ -1,6 +1,6 @@
 {
   "schema_version": "9.2.1",
-  "genere_utc": "2026-12-02T07:55:42.611797+00:00",
+  "genere_utc": "2026-12-02T14:33:34.854185+00:00",
   "indicateurs": {
     "TTE.PA": {
       "date_seance": "2026-12-01",
@@ -49,6 +49,53 @@
       "prix_ajustes": false,
       "benchmark_source": "Yahoo Finance ^FCHI (non independant)"
     },
+    "GPEA.PA": {
+      "date_seance": "2026-12-01",
+      "close": 5.092,
+      "volume": 389411,
+      "volume_moyen_20j": 321817.4,
+      "ratio_volume_20j": 1.21,
+      "rsi14": 55.01,
+      "macd_12_26": -0.0303,
+      "macd_signal9": -0.0432,
+      "macd_histogramme": 0.0128,
+      "mm20": 4.9906,
+      "mm50": 5.0738,
+      "mm200": null,
+      "atr14": 0.0915,
+      "atr_pct": 1.8,
+      "seances": 107,
+      "adx14": 19.58,
+      "di_plus14": 27.97,
+      "di_moins14": 25.64,
+      "bollinger_superieure20": 5.1981,
+      "bollinger_inferieure20": 4.7832,
+      "bollinger_largeur_pct": 8.31,
+      "performance_5j_pct": 4.66,
+      "performance_20j_pct": 0.89,
+      "performance_60j_pct": 1.15,
+      "plus_haut_20j_precedent": 5.159,
+      "plus_haut_55j_precedent": 5.239,
+      "plus_bas_20j_precedent": 4.7475,
+      "plus_bas_55j_precedent": 4.7475,
+      "pente_mm20_5j_pct": -0.76,
+      "pente_mm50_5j_pct": -0.19,
+      "pente_mm200_5j_pct": null,
+      "valeur_echangee_moyenne20_eur_estimee": 1599112.55,
+      "seances_volume_nul_20j": 0,
+      "force_relative_cac40_20j_pct": null,
+      "force_relative_cac40_60j_pct": null,
+      "groupes": [
+        "etf"
+      ],
+      "nom": "Amundi PEA Global MSCI ACWI",
+      "qualite": "A_VERIFIER",
+      "anomalies": [
+        "HISTORIQUE_COURT_ETF"
+      ],
+      "validation_independante": false,
+      "autorise_signal_achat": false
+    },
     "WPEA.PA": {
       "date_seance": "2026-12-01",
       "close": 7.121,
@@ -95,8 +142,6 @@
       "autorise_signal_achat": false
     }
   },
-  "erreurs": {
-    "GPEA.PA": "VALEUR_MANQUANTE [('2026-12-01 00:00:00', [\"('Adj Close', 'GPEA.PA')\", \"('Close', 'GPEA.PA')\"])]"
-  },
+  "erreurs": {},
   "positions_non_reconfirmees": true
 }

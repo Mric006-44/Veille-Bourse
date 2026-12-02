@@ -1,6 +1,6 @@
 {
   "schema_version": "9.2.1",
-  "tentative_utc": "2026-12-02T07:56:36.361157+00:00",
+  "tentative_utc": "2026-12-02T14:34:30.561814+00:00",
   "job_status": "success",
   "composition": {
     "mode": "statique",
@@ -9,29 +9,27 @@
   "achats_autorises": 0,
   "cache_tentative": {
     "version": "8.4",
-    "updated_at": "2026-12-02T08:55:37.188445+01:00",
-    "full": 0,
+    "updated_at": "2026-12-02T15:33:29.620243+01:00",
+    "full": 2,
     "incremental": 0,
     "fallback": 0,
     "unchanged": 122,
     "errors": {
-      "GPEA.PA": "VALEUR_MANQUANTE [('2026-12-01 00:00:00', [\"('Adj Close', 'GPEA.PA')\", \"('Close', 'GPEA.PA')\"])]"
+      "GPEA.PA": "HISTORIQUE_TROP_COURT"
     }
   },
   "indicateurs": {
-    "date": "2026-12-02T07:55:39.837468+00:00",
+    "date": "2026-12-02T14:33:32.328719+00:00",
     "erreurs": {},
     "nombre_reussi": 120
   },
   "rapport_patrimonial": {
-    "date": "2026-12-02T07:55:42.611797+00:00",
-    "erreurs": {
-      "GPEA.PA": "VALEUR_MANQUANTE [('2026-12-01 00:00:00', [\"('Adj Close', 'GPEA.PA')\", \"('Close', 'GPEA.PA')\"])]"
-    },
+    "date": "2026-12-02T14:33:34.854185+00:00",
+    "erreurs": {},
     "nombre_reussi": null
   },
   "rapport_chatgpt_v91": {
-    "date": "2026-12-02T07:56:36.320457+00:00",
+    "date": "2026-12-02T14:34:30.521458+00:00",
     "erreurs": {},
     "nombre_reussi": null
   }
