@@ -1,6 +1,6 @@
 {
   "schema_version": "6.3",
-  "genere_utc": "2026-12-01T21:05:25.226348+00:00",
+  "genere_utc": "2026-12-02T07:55:42.587353+00:00",
   "source": "Yahoo Finance via yfinance (source unique)",
   "historique_demande": "5y",
   "titres_configures": 122,
@@ -3992,19 +3992,21 @@
       "date_derniere_seance": "2026-12-01",
       "seances": 678,
       "close": 7.121,
-      "ecart_v4_pct": -0.0,
+      "ecart_v4_pct": null,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
       "gaps_extremes": [],
-      "anomalies": [],
-      "statut": "CONTROLES_INTERNES_OK",
+      "anomalies": [
+        "DATE_V4_NON_ALIGNEE"
+      ],
+      "statut": "A_EXAMINER",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     }
   },
   "erreurs": {
-    "GPEA.PA": "HISTORIQUE_TROP_COURT"
+    "GPEA.PA": "VALEUR_MANQUANTE [('2026-12-01 00:00:00', [\"('Adj Close', 'GPEA.PA')\", \"('Close', 'GPEA.PA')\"])]"
   },
   "verification_independante": "NON_DISPONIBLE",
   "achats_autorises": 0,

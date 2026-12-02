@@ -1,8 +1,8 @@
 {
   "schema_version": "5.0",
-  "genere_utc": "2026-12-01T21:05:23.953939+00:00",
-  "source_v4": "2026-12-01T21:05:23.946213+00:00",
-  "titres_analyses": 121,
+  "genere_utc": "2026-12-02T07:55:39.844053+00:00",
+  "source_v4": "2026-12-02T07:55:39.837468+00:00",
+  "titres_analyses": 120,
   "hypotheses": {
     "version": "5.0",
     "courtier": "Fortuneo PEA - hypothese utilisateur",
@@ -2691,35 +2691,6 @@
         "quantite_theorique_max": 19,
         "risque_theorique_total_eur": 19.95,
         "capital_estime_frais_achat_inclus_eur": 190.63,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
-    },
-    {
-      "ticker": "WPEA.PA",
-      "date_seance": "2026-12-01",
-      "score_exploratoire_100": 60,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
-      "blocages": [
-        "ANOMALIES_DONNEES",
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 7.121,
-        "stop_hypothetique": 6.9427,
-        "risque_par_action_frais_inclus": 0.2276,
-        "quantite_theorique_max": 87,
-        "risque_theorique_total_eur": 19.8,
-        "capital_estime_frais_achat_inclus_eur": 621.7,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     }

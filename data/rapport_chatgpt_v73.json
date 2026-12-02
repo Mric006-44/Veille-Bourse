@@ -1,10 +1,10 @@
 {
   "schema_version": "7.3",
-  "genere_utc": "2026-12-01T21:05:25.364594+00:00",
+  "genere_utc": "2026-12-02T07:55:42.830656+00:00",
   "sources": {
-    "v4": "2026-12-01T21:05:23.946213+00:00",
-    "v5": "2026-12-01T21:05:23.953939+00:00",
-    "v63": "2026-12-01T21:05:25.226348+00:00"
+    "v4": "2026-12-02T07:55:39.837468+00:00",
+    "v5": "2026-12-02T07:55:39.844053+00:00",
+    "v63": "2026-12-02T07:55:42.587353+00:00"
   },
   "regles": {
     "max_dossiers": 5,
@@ -16,7 +16,7 @@
     "max_par_secteur": 2
   },
   "compteurs": {
-    "analyses": 121,
+    "analyses": 120,
     "selectionnes": 5,
     "exclus_recherche": 23
   },
@@ -7963,69 +7963,6 @@
         "statut_ttf"
       ],
       "retenable_pour_etude": false,
-      "autorise_signal_achat": false
-    },
-    {
-      "ticker": "WPEA.PA",
-      "date_seance": "2026-12-01",
-      "score_exploratoire_100": 60,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "groupes": [
-        "etf"
-      ],
-      "indicateurs": {
-        "close": 7.121,
-        "mm20": 7.001,
-        "mm50": 7.0882,
-        "mm200": 6.7485,
-        "rsi14": 54.82,
-        "adx14": 17.15,
-        "macd_12_26": -0.0361,
-        "macd_signal9": -0.05,
-        "macd_histogramme": 0.0139,
-        "atr14": 0.1189,
-        "atr_pct": 1.67,
-        "plus_bas_20j_precedent": 6.685,
-        "plus_bas_55j_precedent": 6.685,
-        "plus_haut_20j_precedent": 7.226,
-        "plus_haut_55j_precedent": 7.257,
-        "volume": 756013,
-        "ratio_volume_20j": 0.7946,
-        "performance_20j_pct": 0.74,
-        "force_relative_cac40_20j_pct": -1.73,
-        "valeur_echangee_moyenne20_eur_estimee": 6636362.54
-      },
-      "ttf": {
-        "statut": "A_VERIFIER",
-        "taux_pct": null,
-        "source": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20251217"
-      },
-      "plan_exploratoire": {
-        "support_candidat": 7.0882,
-        "resistance_cible": 7.226,
-        "stop_invalidation_candidat": 7.0644,
-        "quantite_theorique": null
-      },
-      "raisons_rejet_et_reserves": [
-        "ANOMALIES_DONNEES",
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_SOURCE_INDEPENDANTE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU",
-        "SPREAD_NON_VERIFIE",
-        "TTF_INDETERMINEE"
-      ],
-      "donnees_manquantes": [
-        "budget_deja_engage_eur",
-        "positions_ouvertes_nombre",
-        "risque_positions_ouvertes_eur",
-        "statut_ttf"
-      ],
-      "retenable_pour_etude": true,
       "autorise_signal_achat": false
     }
   ],

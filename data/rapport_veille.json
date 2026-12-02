@@ -1,19 +1,19 @@
 {
   "schema_version": "7.0",
-  "genere_utc": "2026-12-01T21:05:25.338345+00:00",
-  "source_v4": "2026-12-01T21:05:23.946213+00:00",
-  "source_v5": "2026-12-01T21:05:23.953939+00:00",
-  "source_audit_v63": "2026-12-01T21:05:25.226348+00:00",
+  "genere_utc": "2026-12-02T07:55:42.797925+00:00",
+  "source_v4": "2026-12-02T07:55:39.837468+00:00",
+  "source_v5": "2026-12-02T07:55:39.844053+00:00",
+  "source_audit_v63": "2026-12-02T07:55:42.587353+00:00",
   "compteurs": {
-    "titres_analyses": 121,
+    "titres_analyses": 120,
     "dossiers_a_etudier": 12,
-    "anomalies_ou_illiquides": 25,
+    "anomalies_ou_illiquides": 24,
     "configurations": {
-      "REBOND_POTENTIEL": 10,
+      "REBOND_POTENTIEL": 9,
       "CASSURE": 2,
       "TENDANCE": 5
     },
-    "changements_detectes": 1
+    "changements_detectes": 0
   },
   "top_dossiers_a_approfondir": [
     {
@@ -489,15 +489,7 @@
       }
     ]
   },
-  "changements_depuis_rapport_precedent": [
-    {
-      "ticker": "ETL.PA",
-      "score_precedent": 48,
-      "score_actuel": 38,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    }
-  ],
+  "changements_depuis_rapport_precedent": [],
   "exclusions_et_alertes": [
     {
       "ticker": "ABVX.PA",
@@ -1260,39 +1252,6 @@
         "GAP_EXTREME_A_EXAMINER"
       ],
       "blocages": [
-        "ANOMALIE_A_EXAMINER",
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_SOURCE_INDEPENDANTE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "validation_independante": false,
-      "autorise_signal_achat": false
-    },
-    {
-      "ticker": "WPEA.PA",
-      "date_seance": "2026-12-01",
-      "close": 7.121,
-      "score_exploratoire_100": 60,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "rsi14": 54.82,
-      "adx14": 17.15,
-      "macd_histogramme": 0.0139,
-      "force_relative_cac40_20j_pct": -1.73,
-      "performance_20j_pct": 0.74,
-      "volume_ratio": 0.7946,
-      "liquidite_moyenne_eur": 6636362.54,
-      "qualite_v4": "A_VERIFIER",
-      "audit_historique": "CONTROLES_INTERNES_OK",
-      "anomalies": [
-        "LIQUIDITE_ETF_A_CONTROLER_SUR_CARNET_ET_SPREAD"
-      ],
-      "blocages": [
-        "ANOMALIES_DONNEES",
         "ANOMALIE_A_EXAMINER",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -4683,39 +4642,6 @@
         "GAP_EXTREME_A_EXAMINER"
       ],
       "blocages": [
-        "ANOMALIE_A_EXAMINER",
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_SOURCE_INDEPENDANTE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "validation_independante": false,
-      "autorise_signal_achat": false
-    },
-    {
-      "ticker": "WPEA.PA",
-      "date_seance": "2026-12-01",
-      "close": 7.121,
-      "score_exploratoire_100": 60,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "rsi14": 54.82,
-      "adx14": 17.15,
-      "macd_histogramme": 0.0139,
-      "force_relative_cac40_20j_pct": -1.73,
-      "performance_20j_pct": 0.74,
-      "volume_ratio": 0.7946,
-      "liquidite_moyenne_eur": 6636362.54,
-      "qualite_v4": "A_VERIFIER",
-      "audit_historique": "CONTROLES_INTERNES_OK",
-      "anomalies": [
-        "LIQUIDITE_ETF_A_CONTROLER_SUR_CARNET_ET_SPREAD"
-      ],
-      "blocages": [
-        "ANOMALIES_DONNEES",
         "ANOMALIE_A_EXAMINER",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
