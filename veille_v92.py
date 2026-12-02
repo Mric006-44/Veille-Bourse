@@ -10,51 +10,17 @@ def write(p,x):
  p=ROOT/p; p.parent.mkdir(parents=True,exist_ok=True); t=p.with_suffix('.tmp'); t.write_text(json.dumps(x,ensure_ascii=False,indent=2,allow_nan=False)); t.replace(p)
 def now(): return datetime.now(timezone.utc).isoformat()
 def prepare():
- import pandas as pd
- import yfinance as yf
- import requests, io
- w=read('config/watchlist.json'); names=w.get('noms_entreprises',{}); errors=[]
- # Official composition, ISIN resolution rather than guessing ticker from name.
- url='https://live.euronext.com/en/product/indices/FR0003999499-XPAR'
- try:
-  response=requests.get(url,timeout=40,headers={'User-Agent':'Mozilla/5.0'});response.raise_for_status()
-  tables=pd.read_html(io.StringIO(response.text)); table=max((t for t in tables if 'ISIN' in t.columns),key=len)
-  if not 120<=len(table)<=500: raise ValueError('Composition incomplete')
-  resolved={}; unresolved=[]
-  for _,row in table.iterrows():
-   isin=str(row['ISIN']); name=str(row.iloc[0]);
-   try:
-    quotes=yf.Search(isin,max_results=8,news_count=0).quotes
-    matches=[q for q in quotes if q.get('quoteType')=='EQUITY' and str(q.get('symbol','')).endswith(('.PA','.AS','.BR','.MI','.DE'))]
-    if len(matches)!=1: raise ValueError('Correspondance ambigue')
-    resolved[matches[0]['symbol']]=name
-   except Exception as e: unresolved.append({'isin':isin,'nom':name,'erreur':str(e)})
-  if len(resolved)<120: raise ValueError('Moins de 120 correspondances')
-  w['cac40_indicatif']=[t for t in w['cac40_indicatif'] if t in resolved];w['actions_supplementaires']=[t for t in resolved if t not in w['cac40_indicatif']]; names.update(resolved)
-  w['composition_v92']={'source':url,'date':now(),'nombre_source':len(table),'non_resolus':unresolved,'complete':not unresolved}
- except Exception as e:
-  w['composition_v92']={'source':url,'date':now(),'complete':False,'erreur':str(e),'fallback':'univers precedent conserve'}
- w['etf']=list(ETF); names.update(ETF)
- for t in w['cac40_indicatif']+w['actions_supplementaires']:
-  if t not in names:
-   try: names[t]=yf.Ticker(t).info.get('longName') or yf.Ticker(t).info.get('shortName') or 'IDENTITE_NON_VERIFIEE'
-   except Exception: names[t]='IDENTITE_NON_VERIFIEE'
- w['noms_entreprises']=names;write('config/watchlist.json',w)
+ import re
+ w=read('config/watchlist.json')
+ symbols=w['cac40_indicatif']+w['actions_supplementaires']+w['etf']
+ if len(symbols)!=len(set(symbols)) or not 1<=len(symbols)<=500 or any(not re.fullmatch(r'[A-Z0-9^.=\-]{1,25}',t) for t in symbols): raise ValueError('Univers statique invalide')
+ if not set(ETF)<=set(w['etf']): raise ValueError('ETF manquants')
+ print(f'Univers statique: {len(symbols)} titres; aucune actualisation automatique')
 def collect():
  import cache_v84, collecte, screening, fiabilisation, yfinance as yf
  import pandas as pd
- original=cache_v84.normalize
- def normalize(df):
-  return original(df.dropna(how='all'))
- cache_v84.normalize=normalize
- remote=cache_v84.Cache.remote
- def retry(self,*a,**kw):
-  for i in range(3):
-   try:return remote(self,*a,**kw)
-   except Exception:
-    if i==2:raise
-    time.sleep(2**i)
- cache_v84.Cache.remote=retry
+ from session_v921 import install, expected_session
+ install(cache_v84)
  cache=cache_v84.Cache(yf.download);yf.download=cache.download
  old_universe=collecte.universe
  w=read('config/watchlist.json'); symbols=list(dict.fromkeys(w['cac40_indicatif']+w['actions_supplementaires']))
@@ -63,6 +29,9 @@ def collect():
  try:
   collecte.main(); screening.main(); fiabilisation.main()
   report=read('data/indicateurs.json'); patr={}; errors={}
+  expected=str(expected_session(cache.now).date())
+  if any(v['date_seance']!=expected for v in report['indicateurs'].values()): raise ValueError('Seance inattendue')
+  if report['nombre_reussi']<0.9*len(symbols): raise ValueError('Couverture inferieure a 90%')
   for ticker in ['TTE.PA',*ETF]:
    try:
     if ticker not in ETF: patr[ticker]=report['indicateurs'][ticker];continue
@@ -81,7 +50,7 @@ def collect():
     s.update({'groupes':['etf'],'nom':ETF[ticker],'qualite':'A_VERIFIER','anomalies':issues+(['HISTORIQUE_COURT_ETF'] if n<210 else []),'validation_independante':False,'autorise_signal_achat':False})
     patr[ticker]=s
    except Exception as e:errors[ticker]=str(e)
-  write('data/rapport_patrimonial.json',{'schema_version':'9.2','genere_utc':now(),'indicateurs':patr,'erreurs':errors,'positions_non_reconfirmees':True})
+  write('data/rapport_patrimonial.json',{'schema_version':'9.2.1','genere_utc':now(),'indicateurs':patr,'erreurs':errors,'positions_non_reconfirmees':True})
  finally:cache.save_stats()
 def filtered_fundamentals(module):
  # Preserve full configured universe on disk; temporarily filter inputs for fundamentals.
@@ -91,7 +60,9 @@ def filtered_fundamentals(module):
   w['etf']=[];write('config/watchlist.json',w);subprocess.run([sys.executable,module],check=True,cwd=ROOT)
  finally:p.write_bytes(original)
 def status():
- w=read('config/watchlist.json'); result={'schema_version':'9.2','tentative_utc':now(),'job_status':os.getenv('JOB_STATUS','unknown'),'composition':w.get('composition_v92'),'achats_autorises':0}
+ w=read('config/watchlist.json'); result={'schema_version':'9.2.1','tentative_utc':now(),'job_status':os.getenv('JOB_STATUS','unknown'),'composition':{'mode':'statique','nombre_actions':len(w['cac40_indicatif'])+len(w['actions_supplementaires'])},'achats_autorises':0}
+ try: result['cache_tentative']=read('data/cache_v84_stats.json')
+ except Exception: pass
  for f in ('indicateurs','rapport_patrimonial','rapport_chatgpt_v91'):
   try:
    j=read('data/'+f+'.json'); result[f]={'date':j.get('genere_utc',j.get('mise_a_jour_utc')),'erreurs':j.get('erreurs',{}),'nombre_reussi':j.get('nombre_reussi')}
