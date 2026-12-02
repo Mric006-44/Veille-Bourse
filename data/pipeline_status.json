@@ -1,8 +1,14 @@
 {
   "schema_version": "9.2",
-  "tentative_utc": "2026-12-01T21:42:12.201447+00:00",
+  "tentative_utc": "2026-12-02T06:53:59.918092+00:00",
   "job_status": "failure",
-  "composition": null,
+  "composition": {
+    "source": "https://live.euronext.com/en/product/indices/FR0003999499-XPAR",
+    "date": "2026-12-02T06:46:32.299230+00:00",
+    "complete": false,
+    "erreur": "Missing optional dependency 'html5lib'.  Use pip or conda to install html5lib.",
+    "fallback": "univers precedent conserve"
+  },
   "achats_autorises": 0,
   "indicateurs": {
     "date": "2026-12-01T21:05:23.946213+00:00",
