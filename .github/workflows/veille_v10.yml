@@ -1,0 +1,51 @@
+name: Veille Bourse V10 pilote
+on:
+  workflow_dispatch:
+    inputs:
+      refresh_financials:
+        type: boolean
+        default: false
+      annual_accounts:
+        type: boolean
+        default: false
+      backtests:
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: veille-bourse-v10-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: V10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - name: Collecte et analyse
+        run: |
+          args=()
+          if [ '${{ inputs.refresh_financials }}' = true ]; then args+=(--refresh); fi
+          if [ '${{ inputs.annual_accounts }}' = true ]; then args+=(--annual); fi
+          python pipeline.py "${args[@]}"
+      - name: Backtests facultatifs
+        if: inputs.backtests
+        run: |
+          python backtest.py
+          python portfolio_backtest.py
+          python robustness.py
+          python strategy_backtest.py
+          python tactical_backtest.py
+      - name: Publication V10 uniquement
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/
+          if ! git diff --cached --quiet; then git commit -m 'Veille V10 pilote'; git push; fi
