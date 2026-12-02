@@ -1,9 +1,9 @@
 {
   "schema_version": "7.0",
-  "genere_utc": "2026-12-02T19:49:41.365235+00:00",
-  "source_v4": "2026-12-02T19:49:40.360304+00:00",
-  "source_v5": "2026-12-02T19:49:40.370202+00:00",
-  "source_audit_v63": "2026-12-02T19:49:41.358396+00:00",
+  "genere_utc": "2026-12-02T19:54:02.821438+00:00",
+  "source_v4": "2026-12-02T19:54:02.477362+00:00",
+  "source_v5": "2026-12-02T19:54:02.490089+00:00",
+  "source_audit_v63": "2026-12-02T19:54:02.813819+00:00",
   "compteurs": {
     "titres_analyses": 120,
     "dossiers_a_etudier": 20,
@@ -13,7 +13,7 @@
       "TENDANCE": 6,
       "CASSURE": 5
     },
-    "changements_detectes": 68
+    "changements_detectes": 0
   },
   "top_dossiers_a_approfondir": [
     {
@@ -54,7 +54,7 @@
         "TENDANCE"
       ],
       "rsi14": 66.62,
-      "adx14": 25.91,
+      "adx14": 25.9,
       "macd_histogramme": 0.4309,
       "force_relative_cac40_20j_pct": 0.15,
       "performance_20j_pct": 2.36,
@@ -117,7 +117,7 @@
       "force_relative_cac40_20j_pct": 1.96,
       "performance_20j_pct": 4.18,
       "volume_ratio": 0.905,
-      "liquidite_moyenne_eur": 16687985.01,
+      "liquidite_moyenne_eur": 16687985.0,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -202,7 +202,7 @@
           "TENDANCE"
         ],
         "rsi14": 66.62,
-        "adx14": 25.91,
+        "adx14": 25.9,
         "macd_histogramme": 0.4309,
         "force_relative_cac40_20j_pct": 0.15,
         "performance_20j_pct": 2.36,
@@ -265,7 +265,7 @@
         "force_relative_cac40_20j_pct": 1.96,
         "performance_20j_pct": 4.18,
         "volume_ratio": 0.905,
-        "liquidite_moyenne_eur": 16687985.01,
+        "liquidite_moyenne_eur": 16687985.0,
         "qualite_v4": "A_VERIFIER",
         "audit_historique": "CONTROLES_INTERNES_OK",
         "anomalies": [],
@@ -349,7 +349,7 @@
           "REBOND_POTENTIEL"
         ],
         "rsi14": 54.4,
-        "adx14": 12.92,
+        "adx14": 13.07,
         "macd_histogramme": 1.105,
         "force_relative_cac40_20j_pct": 3.15,
         "performance_20j_pct": 5.37,
@@ -525,7 +525,7 @@
           "CASSURE"
         ],
         "rsi14": 67.71,
-        "adx14": 18.12,
+        "adx14": 18.08,
         "macd_histogramme": 0.061,
         "force_relative_cac40_20j_pct": 1.95,
         "performance_20j_pct": 4.16,
@@ -588,7 +588,7 @@
         "force_relative_cac40_20j_pct": 6.08,
         "performance_20j_pct": 8.3,
         "volume_ratio": 1.7556,
-        "liquidite_moyenne_eur": 106348718.02,
+        "liquidite_moyenne_eur": 106348718.01,
         "qualite_v4": "A_VERIFIER",
         "audit_historique": "CONTROLES_INTERNES_OK",
         "anomalies": [],
@@ -605,123 +605,7 @@
       }
     ]
   },
-  "changements_depuis_rapport_precedent": [
-    {
-      "ticker": "RNO.PA",
-      "score_precedent": 80,
-      "score_actuel": 30,
-      "nouvelles_configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "EXENS.PA",
-      "score_precedent": 38,
-      "score_actuel": 70,
-      "nouvelles_configurations": [
-        "CASSURE"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "BB.PA",
-      "score_precedent": 42,
-      "score_actuel": 72,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "BNP.PA",
-      "score_precedent": 40,
-      "score_actuel": 68,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "TTE.PA",
-      "score_precedent": 32,
-      "score_actuel": 60,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "MT.AS",
-      "score_precedent": 70,
-      "score_actuel": 48,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "AC.PA",
-      "score_precedent": 70,
-      "score_actuel": 50,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "AM.PA",
-      "score_precedent": 50,
-      "score_actuel": 70,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "AMUN.PA",
-      "score_precedent": 70,
-      "score_actuel": 90,
-      "nouvelles_configurations": [
-        "TENDANCE"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "COV.PA",
-      "score_precedent": 10,
-      "score_actuel": 30,
-      "nouvelles_configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "DBV.PA",
-      "score_precedent": 10,
-      "score_actuel": 30,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "LI.PA",
-      "score_precedent": 100,
-      "score_actuel": 80,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "TENDANCE"
-      ]
-    },
-    {
-      "ticker": "NANO.PA",
-      "score_precedent": 48,
-      "score_actuel": 68,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "RF.PA",
-      "score_precedent": 40,
-      "score_actuel": 60,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ACA.PA",
-      "score_precedent": 60,
-      "score_actuel": 78,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    }
-  ],
+  "changements_depuis_rapport_precedent": [],
   "exclusions_et_alertes": [
     {
       "ticker": "ABVX.PA",
@@ -762,12 +646,12 @@
       "score_exploratoire_100": 20,
       "configurations": [],
       "rsi14": 32.3,
-      "adx14": 58.57,
+      "adx14": 58.69,
       "macd_histogramme": 0.1909,
       "force_relative_cac40_20j_pct": -19.68,
       "performance_20j_pct": -17.47,
       "volume_ratio": 0.7545,
-      "liquidite_moyenne_eur": 29695305.62,
+      "liquidite_moyenne_eur": 29695305.63,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "A_EXAMINER",
       "anomalies": [
@@ -860,7 +744,7 @@
       "score_exploratoire_100": 72,
       "configurations": [],
       "rsi14": 49.21,
-      "adx14": 22.64,
+      "adx14": 23.29,
       "macd_histogramme": -0.0192,
       "force_relative_cac40_20j_pct": -1.75,
       "performance_20j_pct": 0.47,
@@ -894,7 +778,7 @@
       "score_exploratoire_100": 70,
       "configurations": [],
       "rsi14": 77.19,
-      "adx14": 36.24,
+      "adx14": 36.37,
       "macd_histogramme": 0.1275,
       "force_relative_cac40_20j_pct": 38.04,
       "performance_20j_pct": 40.25,
@@ -1616,7 +1500,7 @@
       "force_relative_cac40_20j_pct": 0.97,
       "performance_20j_pct": 3.18,
       "volume_ratio": 0.9843,
-      "liquidite_moyenne_eur": 195290558.14,
+      "liquidite_moyenne_eur": 195290558.13,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -1692,12 +1576,12 @@
       "score_exploratoire_100": 20,
       "configurations": [],
       "rsi14": 32.3,
-      "adx14": 58.57,
+      "adx14": 58.69,
       "macd_histogramme": 0.1909,
       "force_relative_cac40_20j_pct": -19.68,
       "performance_20j_pct": -17.47,
       "volume_ratio": 0.7545,
-      "liquidite_moyenne_eur": 29695305.62,
+      "liquidite_moyenne_eur": 29695305.63,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "A_EXAMINER",
       "anomalies": [
@@ -1758,7 +1642,7 @@
       "force_relative_cac40_20j_pct": 1.96,
       "performance_20j_pct": 4.18,
       "volume_ratio": 0.905,
-      "liquidite_moyenne_eur": 16687985.01,
+      "liquidite_moyenne_eur": 16687985.0,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -1927,7 +1811,7 @@
       "score_exploratoire_100": 72,
       "configurations": [],
       "rsi14": 49.21,
-      "adx14": 22.64,
+      "adx14": 23.29,
       "macd_histogramme": -0.0192,
       "force_relative_cac40_20j_pct": -1.75,
       "performance_20j_pct": 0.47,
@@ -2128,7 +2012,7 @@
       "force_relative_cac40_20j_pct": -8.47,
       "performance_20j_pct": -6.25,
       "volume_ratio": 0.8085,
-      "liquidite_moyenne_eur": 61802164.21,
+      "liquidite_moyenne_eur": 61802164.2,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -2152,7 +2036,7 @@
         "CASSURE"
       ],
       "rsi14": 67.71,
-      "adx14": 18.12,
+      "adx14": 18.08,
       "macd_histogramme": 0.061,
       "force_relative_cac40_20j_pct": 1.95,
       "performance_20j_pct": 4.16,
@@ -2179,7 +2063,7 @@
       "score_exploratoire_100": 70,
       "configurations": [],
       "rsi14": 77.19,
-      "adx14": 36.24,
+      "adx14": 36.37,
       "macd_histogramme": 0.1275,
       "force_relative_cac40_20j_pct": 38.04,
       "performance_20j_pct": 40.25,
@@ -2272,7 +2156,7 @@
       "force_relative_cac40_20j_pct": 1.81,
       "performance_20j_pct": 4.03,
       "volume_ratio": 1.2048,
-      "liquidite_moyenne_eur": 137351056.32,
+      "liquidite_moyenne_eur": 137351056.31,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -2388,7 +2272,7 @@
       "force_relative_cac40_20j_pct": 6.08,
       "performance_20j_pct": 8.3,
       "volume_ratio": 1.7556,
-      "liquidite_moyenne_eur": 106348718.02,
+      "liquidite_moyenne_eur": 106348718.01,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -2471,7 +2355,7 @@
       "force_relative_cac40_20j_pct": -0.1,
       "performance_20j_pct": 2.12,
       "volume_ratio": 0.9256,
-      "liquidite_moyenne_eur": 14286762.47,
+      "liquidite_moyenne_eur": 14286762.46,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -2498,7 +2382,7 @@
       "force_relative_cac40_20j_pct": -12.0,
       "performance_20j_pct": -9.78,
       "volume_ratio": 0.7449,
-      "liquidite_moyenne_eur": 134947554.3,
+      "liquidite_moyenne_eur": 134947554.31,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -3333,7 +3217,7 @@
         "TENDANCE"
       ],
       "rsi14": 66.62,
-      "adx14": 25.91,
+      "adx14": 25.9,
       "macd_histogramme": 0.4309,
       "force_relative_cac40_20j_pct": 0.15,
       "performance_20j_pct": 2.36,
@@ -3767,7 +3651,7 @@
       "force_relative_cac40_20j_pct": -5.96,
       "performance_20j_pct": -3.74,
       "volume_ratio": 1.6103,
-      "liquidite_moyenne_eur": 3472465.61,
+      "liquidite_moyenne_eur": 3472465.62,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -3847,12 +3731,12 @@
         "REBOND_POTENTIEL"
       ],
       "rsi14": 49.55,
-      "adx14": 15.08,
+      "adx14": 15.06,
       "macd_histogramme": 0.0437,
       "force_relative_cac40_20j_pct": -5.08,
       "performance_20j_pct": -2.86,
       "volume_ratio": 0.8919,
-      "liquidite_moyenne_eur": 42484057.48,
+      "liquidite_moyenne_eur": 42484057.49,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -3930,7 +3814,7 @@
         "REBOND_POTENTIEL"
       ],
       "rsi14": 54.4,
-      "adx14": 12.92,
+      "adx14": 13.07,
       "macd_histogramme": 1.105,
       "force_relative_cac40_20j_pct": 3.15,
       "performance_20j_pct": 5.37,
