@@ -1,8 +1,34 @@
 {
   "schema_version": "8.8",
-  "genere_utc": "2026-12-02T21:20:42.119680+00:00",
-  "source_v86": "2026-12-02T21:20:42.085509+00:00",
+  "genere_utc": "2026-12-02T21:23:47.166326+00:00",
+  "source_v86": "2026-12-02T21:23:47.141132+00:00",
   "dossiers": [
+    {
+      "ticker": "IPN.PA",
+      "statut": "SURVEILLANCE",
+      "achat_autorise": false,
+      "score_global_v86_100": 84.94,
+      "strategies": [],
+      "date_seance": "2026-12-02",
+      "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
+      "fiscalite": "INCONNUE",
+      "donnees_manquantes": [],
+      "blocages": [
+        "CATALYSEUR_NON_VALIDE",
+        "PEA_NON_VERIFIE",
+        "REGISTRE_POSITIONS_NON_CONFIRME",
+        "SIGNAL_GRAPHIQUE_NON_CONFIRME",
+        "SOURCE_INDEPENDANTE_ABSENTE",
+        "SPREAD_NON_VERIFIE",
+        "TTF_INDETERMINEE",
+        "TTF_ISIN_NON_VERIFIEE",
+        "OBJECTIF_RESISTANCE_ABSENT"
+      ],
+      "notes": [
+        "Controle manuel requis; les booleens de configuration ne remplacent pas les justificatifs"
+      ],
+      "plan_exploratoire": null
+    },
     {
       "ticker": "GTT.PA",
       "statut": "SURVEILLANCE",
@@ -50,7 +76,7 @@
       "ticker": "HO.PA",
       "statut": "SURVEILLANCE",
       "achat_autorise": false,
-      "score_global_v86_100": 82.08,
+      "score_global_v86_100": 82.41,
       "strategies": [],
       "date_seance": "2026-12-02",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
@@ -75,7 +101,7 @@
       "ticker": "SOP.PA",
       "statut": "SURVEILLANCE",
       "achat_autorise": false,
-      "score_global_v86_100": 81.21,
+      "score_global_v86_100": 81.04,
       "strategies": [],
       "date_seance": "2026-12-02",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
@@ -117,7 +143,7 @@
       "ticker": "SAN.PA",
       "statut": "SURVEILLANCE",
       "achat_autorise": false,
-      "score_global_v86_100": 78.67,
+      "score_global_v86_100": 78.05,
       "strategies": [],
       "date_seance": "2026-12-02",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
@@ -152,48 +178,6 @@
         "methode": "Support/ATR et première résistance, sans confirmation graphique",
         "avertissement": "Pas de garantie stop, gap/slippage potentiellement supérieurs; courtage réel à contrôler",
         "ratio_gain_risque_non_eliminatoire": 0.0
-      }
-    },
-    {
-      "ticker": "BVI.PA",
-      "statut": "SURVEILLANCE",
-      "achat_autorise": false,
-      "score_global_v86_100": 77.07,
-      "strategies": [],
-      "date_seance": "2026-12-02",
-      "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
-      "fiscalite": "INCONNUE",
-      "donnees_manquantes": [],
-      "blocages": [
-        "CATALYSEUR_NON_VALIDE",
-        "PEA_NON_VERIFIE",
-        "REGISTRE_POSITIONS_NON_CONFIRME",
-        "SIGNAL_GRAPHIQUE_NON_CONFIRME",
-        "SOURCE_INDEPENDANTE_ABSENTE",
-        "SPREAD_NON_VERIFIE",
-        "TTF_INDETERMINEE",
-        "TTF_ISIN_NON_VERIFIEE"
-      ],
-      "notes": [
-        "Controle manuel requis; les booleens de configuration ne remplacent pas les justificatifs",
-        "R/R BRUT INFORMATIF: INFERIEUR A 2; NON ELIMINATOIRE; QUALITE DE LA THESE A CONTROLER"
-      ],
-      "plan_exploratoire": {
-        "prix_signal_non_executable": 32.51,
-        "support_structurel": 30.67,
-        "stop_technique_candidat": 30.5342,
-        "objectif_premiere_resistance": 33.31,
-        "ratio_gain_risque_brut": 0.4,
-        "atr14": 0.6788,
-        "quantite_theorique": null,
-        "risque_estime_eur": null,
-        "gain_net_estime_eur": null,
-        "cout_achat_estime_eur": null,
-        "ttf_estimee_eur": null,
-        "courtages_aller_retour_estimes_eur": null,
-        "methode": "Support/ATR et première résistance, sans confirmation graphique",
-        "avertissement": "Pas de garantie stop, gap/slippage potentiellement supérieurs; courtage réel à contrôler",
-        "ratio_gain_risque_non_eliminatoire": 0.4
       }
     }
   ],
