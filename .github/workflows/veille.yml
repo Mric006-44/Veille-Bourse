@@ -11,11 +11,9 @@ on:
       backtests:
         type: boolean
         default: false
-  schedule:
-    - cron: '15 18 * * 1-5'
-      timezone: Europe/Paris
-    - cron: '0 8 * * 6'
-      timezone: Europe/Paris
+ schedule:
+    - cron: '15 17 * * 1-5'
+    - cron: '0 7 * * 6'
 permissions:
   contents: write
 concurrency:
