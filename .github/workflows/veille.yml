@@ -34,8 +34,8 @@ jobs:
       - name: Collecte et analyse
         run: |
           args=()
-          if [ '${{ inputs.refresh_financials }}' = true ] || [ '${{ github.event.schedule }}' = '0 8 * * 6' ]; then args+=(--refresh); fi
-          if [ '${{ inputs.annual_accounts }}' = true ] || [ '${{ github.event.schedule }}' = '0 8 * * 6' ]; then args+=(--annual); fi
+          if [ '${{ inputs.refresh_financials }}' = true ] || [ '${{ github.event.schedule }}' = '0 7 * * 6' ]; then args+=(--refresh); fi
+          if [ '${{ inputs.annual_accounts }}' = true ] || [ '${{ github.event.schedule }}' = '0 7 * * 6' ]; then args+=(--annual); fi
           python src/pipeline.py "${args[@]}"
       - name: Backtests facultatifs
         if: inputs.backtests
