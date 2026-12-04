@@ -11,7 +11,7 @@ on:
       backtests:
         type: boolean
         default: false
- schedule:
+  schedule:
     - cron: '15 17 * * 1-5'
     - cron: '0 7 * * 6'
 permissions:
