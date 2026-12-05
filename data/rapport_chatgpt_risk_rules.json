@@ -1,13 +1,13 @@
 {
   "schema_version": "8.8",
-  "genere_utc": "2026-12-04T18:09:41.039553+00:00",
-  "source_v86": "2026-12-04T18:09:41.012977+00:00",
+  "genere_utc": "2026-12-05T16:09:01.248383+00:00",
+  "source_v86": "2026-12-05T16:09:01.218321+00:00",
   "dossiers": [
     {
       "ticker": "SOP.PA",
       "statut": "SURVEILLANCE",
       "achat_autorise": false,
-      "score_global_v86_100": 91.38,
+      "score_global_v86_100": 91.55,
       "strategies": [
         "cassure"
       ],
@@ -35,7 +35,7 @@
       "ticker": "PUB.PA",
       "statut": "SURVEILLANCE",
       "achat_autorise": false,
-      "score_global_v86_100": 86.45,
+      "score_global_v86_100": 91.01,
       "strategies": [],
       "date_seance": "2026-12-04",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
@@ -76,7 +76,7 @@
       "ticker": "HO.PA",
       "statut": "SURVEILLANCE",
       "achat_autorise": false,
-      "score_global_v86_100": 85.73,
+      "score_global_v86_100": 85.3,
       "strategies": [],
       "date_seance": "2026-12-04",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
@@ -99,10 +99,10 @@
       "plan_exploratoire": {
         "prix_signal_non_executable": 260.3,
         "support_structurel": 234.005,
-        "stop_technique_candidat": 232.7355,
+        "stop_technique_candidat": 232.7298,
         "objectif_premiere_resistance": 263.3,
         "ratio_gain_risque_brut": 0.11,
-        "atr14": 6.3475,
+        "atr14": 6.3761,
         "quantite_theorique": 0,
         "risque_estime_eur": 0.0,
         "gain_net_estime_eur": -0.0,
@@ -118,7 +118,7 @@
       "ticker": "IPN.PA",
       "statut": "SURVEILLANCE",
       "achat_autorise": false,
-      "score_global_v86_100": 84.94,
+      "score_global_v86_100": 84.69,
       "strategies": [],
       "date_seance": "2026-12-04",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
@@ -141,14 +141,16 @@
       "plan_exploratoire": null
     },
     {
-      "ticker": "SAN.PA",
+      "ticker": "EXENS.PA",
       "statut": "SURVEILLANCE",
       "achat_autorise": false,
-      "score_global_v86_100": 78.05,
-      "strategies": [],
+      "score_global_v86_100": 82.31,
+      "strategies": [
+        "croissance_momentum"
+      ],
       "date_seance": "2026-12-04",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
-      "fiscalite": "OUI_A_VALIDER_ISIN",
+      "fiscalite": "INCONNUE",
       "donnees_manquantes": [],
       "blocages": [
         "CATALYSEUR_NON_VALIDE",
@@ -157,6 +159,7 @@
         "SIGNAL_GRAPHIQUE_NON_CONFIRME",
         "SOURCE_INDEPENDANTE_ABSENTE",
         "SPREAD_NON_VERIFIE",
+        "TTF_INDETERMINEE",
         "TTF_ISIN_NON_VERIFIEE"
       ],
       "notes": [
@@ -164,21 +167,21 @@
         "R/R BRUT INFORMATIF: INFERIEUR A 2; NON ELIMINATOIRE; QUALITE DE LA THESE A CONTROLER"
       ],
       "plan_exploratoire": {
-        "prix_signal_non_executable": 99.63,
-        "support_structurel": 91.824,
-        "stop_technique_candidat": 91.2775,
-        "objectif_premiere_resistance": 102.36,
-        "ratio_gain_risque_brut": 0.33,
-        "atr14": 2.7323,
-        "quantite_theorique": 2,
-        "risque_estime_eur": 19.22,
-        "gain_net_estime_eur": 2.84,
-        "cout_achat_estime_eur": 200.96,
-        "ttf_estimee_eur": 0.8,
-        "courtages_aller_retour_estimes_eur": 1.41,
+        "prix_signal_non_executable": 64.9,
+        "support_structurel": 56.131,
+        "stop_technique_candidat": 55.5974,
+        "objectif_premiere_resistance": 66.8,
+        "ratio_gain_risque_brut": 0.2,
+        "atr14": 2.6679,
+        "quantite_theorique": null,
+        "risque_estime_eur": null,
+        "gain_net_estime_eur": null,
+        "cout_achat_estime_eur": null,
+        "ttf_estimee_eur": null,
+        "courtages_aller_retour_estimes_eur": null,
         "methode": "Support/ATR et première résistance, sans confirmation graphique",
         "avertissement": "Pas de garantie stop, gap/slippage potentiellement supérieurs; courtage réel à contrôler",
-        "ratio_gain_risque_non_eliminatoire": 0.33
+        "ratio_gain_risque_non_eliminatoire": 0.2
       }
     }
   ],

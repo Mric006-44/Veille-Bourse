@@ -1,10 +1,10 @@
 {
   "schema_version": "7.3",
-  "genere_utc": "2026-12-04T18:09:40.611615+00:00",
+  "genere_utc": "2026-12-05T16:07:13.472178+00:00",
   "sources": {
-    "v4": "2026-12-04T18:09:39.820774+00:00",
-    "v5": "2026-12-04T18:09:39.828504+00:00",
-    "v63": "2026-12-04T18:09:40.598798+00:00"
+    "v4": "2026-12-05T16:07:12.462632+00:00",
+    "v5": "2026-12-05T16:07:12.471569+00:00",
+    "v63": "2026-12-05T16:07:13.458199+00:00"
   },
   "regles": {
     "max_dossiers": 5,
@@ -18,7 +18,7 @@
   "compteurs": {
     "analyses": 120,
     "selectionnes": 5,
-    "exclus_recherche": 22
+    "exclus_recherche": 18
   },
   "top_5_dossiers": [
     {
@@ -47,11 +47,11 @@
         "plus_bas_55j_precedent": 101.3,
         "plus_haut_20j_precedent": 123.0,
         "plus_haut_55j_precedent": 123.0,
-        "volume": 150674,
-        "ratio_volume_20j": 0.9476,
+        "volume": 152401,
+        "ratio_volume_20j": 0.9579,
         "performance_20j_pct": 3.16,
         "force_relative_cac40_20j_pct": 0.6,
-        "valeur_echangee_moyenne20_eur_estimee": 18771841.29
+        "valeur_echangee_moyenne20_eur_estimee": 18782272.37
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -62,6 +62,68 @@
         "support_candidat": 117.835,
         "resistance_cible": 123.0,
         "stop_invalidation_candidat": 117.3336,
+        "quantite_theorique": null
+      },
+      "raisons_rejet_et_reserves": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_SOURCE_INDEPENDANTE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU",
+        "SPREAD_NON_VERIFIE",
+        "TTF_INDETERMINEE"
+      ],
+      "donnees_manquantes": [
+        "budget_deja_engage_eur",
+        "positions_ouvertes_nombre",
+        "risque_positions_ouvertes_eur",
+        "statut_ttf"
+      ],
+      "retenable_pour_etude": true,
+      "autorise_signal_achat": false
+    },
+    {
+      "ticker": "AMUN.PA",
+      "date_seance": "2026-12-04",
+      "score_exploratoire_100": 90,
+      "configurations": [
+        "TENDANCE"
+      ],
+      "groupes": [
+        "actions_supplementaires"
+      ],
+      "indicateurs": {
+        "close": 98.5,
+        "mm20": 95.2425,
+        "mm50": 91.947,
+        "mm200": 86.808,
+        "rsi14": 63.75,
+        "adx14": 21.41,
+        "macd_12_26": 1.3527,
+        "macd_signal9": 0.8953,
+        "macd_histogramme": 0.4574,
+        "atr14": 1.8239,
+        "atr_pct": 1.85,
+        "plus_bas_20j_precedent": 90.0,
+        "plus_bas_55j_precedent": 86.05,
+        "plus_haut_20j_precedent": 99.2,
+        "plus_haut_55j_precedent": 99.2,
+        "volume": 121238,
+        "ratio_volume_20j": 0.68,
+        "performance_20j_pct": 4.84,
+        "force_relative_cac40_20j_pct": 2.28,
+        "valeur_echangee_moyenne20_eur_estimee": 17025512.84
+      },
+      "ttf": {
+        "statut": "A_VERIFIER",
+        "taux_pct": null,
+        "source": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20251217"
+      },
+      "plan_exploratoire": {
+        "support_candidat": 95.2425,
+        "resistance_cible": 99.2,
+        "stop_invalidation_candidat": 94.8777,
         "quantite_theorique": null
       },
       "raisons_rejet_et_reserves": [
@@ -165,11 +227,11 @@
         "plus_bas_55j_precedent": 40.8,
         "plus_haut_20j_precedent": 59.65,
         "plus_haut_55j_precedent": 59.65,
-        "volume": 130151,
-        "ratio_volume_20j": 1.2179,
+        "volume": 130452,
+        "ratio_volume_20j": 1.2206,
         "performance_20j_pct": 14.88,
         "force_relative_cac40_20j_pct": 12.31,
-        "valeur_echangee_moyenne20_eur_estimee": 5923647.69
+        "valeur_echangee_moyenne20_eur_estimee": 5924548.44
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -247,68 +309,6 @@
         "budget_deja_engage_eur",
         "positions_ouvertes_nombre",
         "risque_positions_ouvertes_eur"
-      ],
-      "retenable_pour_etude": true,
-      "autorise_signal_achat": false
-    },
-    {
-      "ticker": "ATE.PA",
-      "date_seance": "2026-12-04",
-      "score_exploratoire_100": 80,
-      "configurations": [
-        "CASSURE"
-      ],
-      "groupes": [
-        "actions_supplementaires"
-      ],
-      "indicateurs": {
-        "close": 90.7,
-        "mm20": 85.18,
-        "mm50": 84.588,
-        "mm200": 68.169,
-        "rsi14": 66.22,
-        "adx14": 19.11,
-        "macd_12_26": 0.744,
-        "macd_signal9": 0.2449,
-        "macd_histogramme": 0.499,
-        "atr14": 2.2788,
-        "atr_pct": 2.51,
-        "plus_bas_20j_precedent": 80.2,
-        "plus_bas_55j_precedent": 65.85,
-        "plus_haut_20j_precedent": 88.5,
-        "plus_haut_55j_precedent": 92.0,
-        "volume": 72335,
-        "ratio_volume_20j": 1.7962,
-        "performance_20j_pct": 3.95,
-        "force_relative_cac40_20j_pct": 1.39,
-        "valeur_echangee_moyenne20_eur_estimee": 3439230.61
-      },
-      "ttf": {
-        "statut": "A_VERIFIER",
-        "taux_pct": null,
-        "source": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20251217"
-      },
-      "plan_exploratoire": {
-        "support_candidat": 85.18,
-        "resistance_cible": 92.0,
-        "stop_invalidation_candidat": 84.7242,
-        "quantite_theorique": null
-      },
-      "raisons_rejet_et_reserves": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_SOURCE_INDEPENDANTE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU",
-        "SPREAD_NON_VERIFIE",
-        "TTF_INDETERMINEE"
-      ],
-      "donnees_manquantes": [
-        "budget_deja_engage_eur",
-        "positions_ouvertes_nombre",
-        "risque_positions_ouvertes_eur",
-        "statut_ttf"
       ],
       "retenable_pour_etude": true,
       "autorise_signal_achat": false
@@ -406,7 +406,7 @@
         "ratio_volume_20j": 0.6056,
         "performance_20j_pct": -2.1,
         "force_relative_cac40_20j_pct": -4.66,
-        "valeur_echangee_moyenne20_eur_estimee": 42730585.89
+        "valeur_echangee_moyenne20_eur_estimee": 42730585.88
       },
       "ttf": {
         "statut": "OUI",
@@ -548,11 +548,11 @@
         "plus_bas_55j_precedent": 101.3,
         "plus_haut_20j_precedent": 123.0,
         "plus_haut_55j_precedent": 123.0,
-        "volume": 150674,
-        "ratio_volume_20j": 0.9476,
+        "volume": 152401,
+        "ratio_volume_20j": 0.9579,
         "performance_20j_pct": 3.16,
         "force_relative_cac40_20j_pct": 0.6,
-        "valeur_echangee_moyenne20_eur_estimee": 18771841.29
+        "valeur_echangee_moyenne20_eur_estimee": 18782272.37
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -672,7 +672,7 @@
         "ratio_volume_20j": 1.1933,
         "performance_20j_pct": 3.45,
         "force_relative_cac40_20j_pct": 0.89,
-        "valeur_echangee_moyenne20_eur_estimee": 185351482.01
+        "valeur_echangee_moyenne20_eur_estimee": 185351482.02
       },
       "ttf": {
         "statut": "OUI",
@@ -735,8 +735,8 @@
         "macd_12_26": 0.3256,
         "macd_signal9": -0.0292,
         "macd_histogramme": 0.3548,
-        "atr14": 5.6886,
-        "atr_pct": 2.83,
+        "atr14": 5.6993,
+        "atr_pct": 2.84,
         "plus_bas_20j_precedent": 189.92,
         "plus_bas_55j_precedent": 183.84,
         "plus_haut_20j_precedent": 212.8,
@@ -756,13 +756,13 @@
         "prix_signal_non_executable": 200.85,
         "support_candidat": 199.508,
         "invalidation_justification": "Sous support/moyenne mobile candidate avec marge de volatilite; confirmation graphique requise",
-        "stop_invalidation_candidat": 198.3703,
+        "stop_invalidation_candidat": 198.3681,
         "resistance_cible": 212.8,
         "objectif_justification": "Premiere resistance historique (20/55 seances) au-dessus du cours",
-        "atr14": 5.6886,
+        "atr14": 5.6993,
         "ratio_gain_risque_net_estime": 2.36,
         "quantite_theorique_max": 4,
-        "risque_total_eur_estime": 17.1,
+        "risque_total_eur_estime": 17.11,
         "gain_potentiel_eur_estime": 40.35,
         "capital_avec_frais_et_ttf_eur_estime": 807.02,
         "courtages_aller_retour_eur_estimes": 5.79,
@@ -811,11 +811,11 @@
         "plus_bas_55j_precedent": 53.1,
         "plus_haut_20j_precedent": 59.05,
         "plus_haut_55j_precedent": 60.05,
-        "volume": 294782,
-        "ratio_volume_20j": 1.1038,
+        "volume": 294856,
+        "ratio_volume_20j": 1.104,
         "performance_20j_pct": -3.64,
         "force_relative_cac40_20j_pct": -6.2,
-        "valeur_echangee_moyenne20_eur_estimee": 14755400.19
+        "valeur_echangee_moyenne20_eur_estimee": 14755605.73
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -861,7 +861,7 @@
         "mm50": 12.7541,
         "mm200": 16.817,
         "rsi14": 35.65,
-        "adx14": 55.64,
+        "adx14": 55.67,
         "macd_12_26": -1.0351,
         "macd_signal9": -1.2996,
         "macd_histogramme": 0.2645,
@@ -1000,17 +1000,17 @@
         "macd_12_26": 1.3527,
         "macd_signal9": 0.8953,
         "macd_histogramme": 0.4574,
-        "atr14": 1.8096,
-        "atr_pct": 1.84,
+        "atr14": 1.8239,
+        "atr_pct": 1.85,
         "plus_bas_20j_precedent": 90.0,
         "plus_bas_55j_precedent": 86.05,
         "plus_haut_20j_precedent": 99.2,
         "plus_haut_55j_precedent": 99.2,
-        "volume": 120508,
-        "ratio_volume_20j": 0.6761,
+        "volume": 121238,
+        "ratio_volume_20j": 0.68,
         "performance_20j_pct": 4.84,
         "force_relative_cac40_20j_pct": 2.28,
-        "valeur_echangee_moyenne20_eur_estimee": 17021917.59
+        "valeur_echangee_moyenne20_eur_estimee": 17025512.84
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -1020,21 +1020,17 @@
       "plan_exploratoire": {
         "support_candidat": 95.2425,
         "resistance_cible": 99.2,
-        "stop_invalidation_candidat": 94.8806,
+        "stop_invalidation_candidat": 94.8777,
         "quantite_theorique": null
       },
       "raisons_rejet_et_reserves": [
-        "ANOMALIES_DONNEES",
-        "AUDIT_HISTORIQUE_NON_CONFORME",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_SOURCE_INDEPENDANTE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "QUALITE_REJETEE",
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE",
-        "STATUT_SOURCE_INATTENDU",
         "TTF_INDETERMINEE"
       ],
       "donnees_manquantes": [
@@ -1043,7 +1039,7 @@
         "risque_positions_ouvertes_eur",
         "statut_ttf"
       ],
-      "retenable_pour_etude": false,
+      "retenable_pour_etude": true,
       "autorise_signal_achat": false
     },
     {
@@ -1192,11 +1188,11 @@
         "plus_bas_55j_precedent": 65.85,
         "plus_haut_20j_precedent": 88.5,
         "plus_haut_55j_precedent": 92.0,
-        "volume": 72335,
-        "ratio_volume_20j": 1.7962,
+        "volume": 72805,
+        "ratio_volume_20j": 1.8068,
         "performance_20j_pct": 3.95,
         "force_relative_cac40_20j_pct": 1.39,
-        "valeur_echangee_moyenne20_eur_estimee": 3439230.61
+        "valeur_echangee_moyenne20_eur_estimee": 3441362.06
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -1365,7 +1361,7 @@
         "mm50": 65.054,
         "mm200": 61.0625,
         "rsi14": 54.36,
-        "adx14": 20.61,
+        "adx14": 20.05,
         "macd_12_26": -0.2234,
         "macd_signal9": -0.3346,
         "macd_histogramme": 0.1112,
@@ -1627,21 +1623,21 @@
         "mm50": 3.6996,
         "mm200": 4.3322,
         "rsi14": 63.11,
-        "adx14": 17.15,
+        "adx14": 17.18,
         "macd_12_26": 0.021,
         "macd_signal9": -0.0017,
         "macd_histogramme": 0.0227,
-        "atr14": 0.0563,
+        "atr14": 0.0564,
         "atr_pct": 1.48,
         "plus_bas_20j_precedent": 3.538,
         "plus_bas_55j_precedent": 3.538,
         "plus_haut_20j_precedent": 3.834,
         "plus_haut_55j_precedent": 3.882,
-        "volume": 629898,
-        "ratio_volume_20j": 0.5996,
+        "volume": 631982,
+        "ratio_volume_20j": 0.6015,
         "performance_20j_pct": 1.28,
         "force_relative_cac40_20j_pct": -1.29,
-        "valeur_echangee_moyenne20_eur_estimee": 3863543.29
+        "valeur_echangee_moyenne20_eur_estimee": 3863940.5
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -1715,17 +1711,13 @@
         "quantite_theorique": null
       },
       "raisons_rejet_et_reserves": [
-        "ANOMALIES_DONNEES",
-        "AUDIT_HISTORIQUE_NON_CONFORME",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_SOURCE_INDEPENDANTE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "QUALITE_REJETEE",
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE",
-        "STATUT_SOURCE_INATTENDU",
         "TTF_INDETERMINEE"
       ],
       "donnees_manquantes": [
@@ -1734,7 +1726,7 @@
         "risque_positions_ouvertes_eur",
         "statut_ttf"
       ],
-      "retenable_pour_etude": false,
+      "retenable_pour_etude": true,
       "autorise_signal_achat": false
     },
     {
@@ -1832,11 +1824,11 @@
         "plus_bas_55j_precedent": 100.95,
         "plus_haut_20j_precedent": 128.8,
         "plus_haut_55j_precedent": 131.65,
-        "volume": 561949,
-        "ratio_volume_20j": 1.1451,
+        "volume": 561998,
+        "ratio_volume_20j": 1.1452,
         "performance_20j_pct": 0.75,
         "force_relative_cac40_20j_pct": -1.81,
-        "valeur_echangee_moyenne20_eur_estimee": 59816180.97
+        "valeur_echangee_moyenne20_eur_estimee": 59816494.2
       },
       "ttf": {
         "statut": "OUI",
@@ -1893,7 +1885,7 @@
         "mm50": 14.932,
         "mm200": 16.1959,
         "rsi14": 71.88,
-        "adx14": 20.77,
+        "adx14": 20.8,
         "macd_12_26": 0.3029,
         "macd_signal9": 0.2122,
         "macd_histogramme": 0.0907,
@@ -1953,7 +1945,7 @@
         "mm50": 3.5765,
         "mm200": 3.8725,
         "rsi14": 75.46,
-        "adx14": 40.16,
+        "adx14": 40.15,
         "macd_12_26": 0.345,
         "macd_signal9": 0.2583,
         "macd_histogramme": 0.0867,
@@ -2089,11 +2081,11 @@
         "plus_bas_55j_precedent": 40.4,
         "plus_haut_20j_precedent": 46.1,
         "plus_haut_55j_precedent": 47.92,
-        "volume": 160305,
-        "ratio_volume_20j": 0.393,
+        "volume": 161943,
+        "ratio_volume_20j": 0.3969,
         "performance_20j_pct": -2.77,
         "force_relative_cac40_20j_pct": -5.33,
-        "valeur_echangee_moyenne20_eur_estimee": 17687950.7
+        "valeur_echangee_moyenne20_eur_estimee": 17691567.41
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -2153,7 +2145,7 @@
         "ratio_volume_20j": 1.0229,
         "performance_20j_pct": 3.83,
         "force_relative_cac40_20j_pct": 1.27,
-        "valeur_echangee_moyenne20_eur_estimee": 135954183.81
+        "valeur_echangee_moyenne20_eur_estimee": 135954183.82
       },
       "ttf": {
         "statut": "OUI",
@@ -2280,11 +2272,11 @@
         "plus_bas_55j_precedent": 1.358,
         "plus_haut_20j_precedent": 2.176,
         "plus_haut_55j_precedent": 2.288,
-        "volume": 1304429,
-        "ratio_volume_20j": 0.7702,
+        "volume": 1313890,
+        "ratio_volume_20j": 0.7755,
         "performance_20j_pct": -7.63,
         "force_relative_cac40_20j_pct": -10.19,
-        "valeur_echangee_moyenne20_eur_estimee": 2966324.88
+        "valeur_echangee_moyenne20_eur_estimee": 2967109.2
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -2532,11 +2524,11 @@
         "plus_bas_55j_precedent": 19.94,
         "plus_haut_20j_precedent": 26.39,
         "plus_haut_55j_precedent": 26.39,
-        "volume": 2577440,
-        "ratio_volume_20j": 0.8419,
+        "volume": 2581856,
+        "ratio_volume_20j": 0.8433,
         "performance_20j_pct": -9.71,
         "force_relative_cac40_20j_pct": -12.27,
-        "valeur_echangee_moyenne20_eur_estimee": 70664529.65
+        "valeur_echangee_moyenne20_eur_estimee": 70669702.99
       },
       "ttf": {
         "statut": "OUI",
@@ -2743,11 +2735,11 @@
         "plus_bas_55j_precedent": 20.88,
         "plus_haut_20j_precedent": 25.1,
         "plus_haut_55j_precedent": 25.1,
-        "volume": 272448,
-        "ratio_volume_20j": 0.8636,
+        "volume": 276288,
+        "ratio_volume_20j": 0.8753,
         "performance_20j_pct": 2.24,
         "force_relative_cac40_20j_pct": -0.32,
-        "valeur_echangee_moyenne20_eur_estimee": 7628602.61
+        "valeur_echangee_moyenne20_eur_estimee": 7633337.33
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -2793,12 +2785,12 @@
         "mm50": 10.4026,
         "mm200": 13.0384,
         "rsi14": 51.68,
-        "adx14": 25.04,
+        "adx14": 25.01,
         "macd_12_26": 0.225,
         "macd_signal9": 0.1644,
         "macd_histogramme": 0.0606,
-        "atr14": 0.3702,
-        "atr_pct": 3.4,
+        "atr14": 0.3709,
+        "atr_pct": 3.41,
         "plus_bas_20j_precedent": 9.795,
         "plus_bas_55j_precedent": 9.34,
         "plus_haut_20j_precedent": 11.68,
@@ -2817,7 +2809,7 @@
       "plan_exploratoire": {
         "support_candidat": 10.762,
         "resistance_cible": 11.68,
-        "stop_invalidation_candidat": 10.688,
+        "stop_invalidation_candidat": 10.6878,
         "quantite_theorique": null
       },
       "raisons_rejet_et_reserves": [
@@ -2854,7 +2846,7 @@
         "mm50": 42.0886,
         "mm200": 47.0367,
         "rsi14": 62.01,
-        "adx14": 21.1,
+        "adx14": 21.12,
         "macd_12_26": 0.6139,
         "macd_signal9": 0.4354,
         "macd_histogramme": 0.1785,
@@ -2864,11 +2856,11 @@
         "plus_bas_55j_precedent": 39.73,
         "plus_haut_20j_precedent": 45.72,
         "plus_haut_55j_precedent": 45.72,
-        "volume": 566333,
-        "ratio_volume_20j": 0.7905,
+        "volume": 567915,
+        "ratio_volume_20j": 0.7926,
         "performance_20j_pct": 5.72,
         "force_relative_cac40_20j_pct": 3.16,
-        "valeur_echangee_moyenne20_eur_estimee": 31266644.51
+        "valeur_echangee_moyenne20_eur_estimee": 31270181.07
       },
       "ttf": {
         "statut": "OUI",
@@ -3186,11 +3178,11 @@
         "plus_bas_55j_precedent": 1.3535,
         "plus_haut_20j_precedent": 1.9165,
         "plus_haut_55j_precedent": 2.09,
-        "volume": 1049705,
-        "ratio_volume_20j": 0.6661,
+        "volume": 1051565,
+        "ratio_volume_20j": 0.6672,
         "performance_20j_pct": -7.09,
         "force_relative_cac40_20j_pct": -9.65,
-        "valeur_echangee_moyenne20_eur_estimee": 2642264.51
+        "valeur_echangee_moyenne20_eur_estimee": 2642421.77
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -3301,8 +3293,8 @@
         "macd_12_26": 1.8348,
         "macd_signal9": -0.049,
         "macd_histogramme": 1.8838,
-        "atr14": 2.6608,
-        "atr_pct": 4.1,
+        "atr14": 2.6679,
+        "atr_pct": 4.11,
         "plus_bas_20j_precedent": 48.32,
         "plus_bas_55j_precedent": 48.32,
         "plus_haut_20j_precedent": 66.8,
@@ -3321,21 +3313,17 @@
       "plan_exploratoire": {
         "support_candidat": 60.1113,
         "resistance_cible": 66.8,
-        "stop_invalidation_candidat": 59.5791,
+        "stop_invalidation_candidat": 59.5777,
         "quantite_theorique": null
       },
       "raisons_rejet_et_reserves": [
-        "ANOMALIES_DONNEES",
-        "AUDIT_HISTORIQUE_NON_CONFORME",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_SOURCE_INDEPENDANTE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "QUALITE_REJETEE",
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE",
-        "STATUT_SOURCE_INATTENDU",
         "TTF_INDETERMINEE"
       ],
       "donnees_manquantes": [
@@ -3344,7 +3332,7 @@
         "risque_positions_ouvertes_eur",
         "statut_ttf"
       ],
-      "retenable_pour_etude": false,
+      "retenable_pour_etude": true,
       "autorise_signal_achat": false
     },
     {
@@ -3371,11 +3359,11 @@
         "plus_bas_55j_precedent": 57.7,
         "plus_haut_20j_precedent": 68.5,
         "plus_haut_55j_precedent": 68.5,
-        "volume": 35407,
-        "ratio_volume_20j": 1.0602,
+        "volume": 36259,
+        "ratio_volume_20j": 1.0844,
         "performance_20j_pct": 6.08,
         "force_relative_cac40_20j_pct": 3.52,
-        "valeur_echangee_moyenne20_eur_estimee": 2142920.45
+        "valeur_echangee_moyenne20_eur_estimee": 2145817.25
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -3726,7 +3714,7 @@
         "mm50": 196.824,
         "mm200": 200.2285,
         "rsi14": 61.28,
-        "adx14": 32.48,
+        "adx14": 33.79,
         "macd_12_26": 0.8707,
         "macd_signal9": -1.9176,
         "macd_histogramme": 2.7883,
@@ -3786,12 +3774,12 @@
         "mm50": 229.908,
         "mm200": 238.228,
         "rsi14": 75.43,
-        "adx14": 23.0,
+        "adx14": 23.02,
         "macd_12_26": 5.8724,
         "macd_signal9": 2.4119,
         "macd_histogramme": 3.4605,
-        "atr14": 6.3475,
-        "atr_pct": 2.44,
+        "atr14": 6.3761,
+        "atr_pct": 2.45,
         "plus_bas_20j_precedent": 219.8,
         "plus_bas_55j_precedent": 211.9,
         "plus_haut_20j_precedent": 263.3,
@@ -3811,10 +3799,10 @@
         "prix_signal_non_executable": 260.3,
         "support_candidat": 238.228,
         "invalidation_justification": "Sous support/moyenne mobile candidate avec marge de volatilite; confirmation graphique requise",
-        "stop_invalidation_candidat": 236.9585,
+        "stop_invalidation_candidat": 236.9528,
         "resistance_cible": 263.3,
         "objectif_justification": "Premiere resistance historique (20/55 seances) au-dessus du cours",
-        "atr14": 6.3475,
+        "atr14": 6.3761,
         "ratio_gain_risque_net_estime": -0.01,
         "quantite_theorique_max": 0,
         "risque_total_eur_estime": 0.0,
@@ -4038,11 +4026,11 @@
         "plus_bas_55j_precedent": 33.4,
         "plus_haut_20j_precedent": 36.5,
         "plus_haut_55j_precedent": 37.64,
-        "volume": 34991,
-        "ratio_volume_20j": 0.604,
+        "volume": 35141,
+        "ratio_volume_20j": 0.6065,
         "performance_20j_pct": -2.39,
         "force_relative_cac40_20j_pct": -4.95,
-        "valeur_echangee_moyenne20_eur_estimee": 2019980.6
+        "valeur_echangee_moyenne20_eur_estimee": 2020243.55
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -4295,7 +4283,7 @@
         "ratio_volume_20j": 0.9152,
         "performance_20j_pct": 2.24,
         "force_relative_cac40_20j_pct": -0.32,
-        "valeur_echangee_moyenne20_eur_estimee": 83133779.42
+        "valeur_echangee_moyenne20_eur_estimee": 83133779.43
       },
       "ttf": {
         "statut": "OUI",
@@ -4420,17 +4408,17 @@
         "macd_12_26": -0.0165,
         "macd_signal9": -0.3147,
         "macd_histogramme": 0.2983,
-        "atr14": 9.8414,
+        "atr14": 9.8539,
         "atr_pct": 2.48,
         "plus_bas_20j_precedent": 379.35,
         "plus_bas_55j_precedent": 375.65,
         "plus_haut_20j_precedent": 414.1,
         "plus_haut_55j_precedent": 431.15,
-        "volume": 502586,
-        "ratio_volume_20j": 0.8572,
+        "volume": 503786,
+        "ratio_volume_20j": 0.8592,
         "performance_20j_pct": -2.96,
         "force_relative_cac40_20j_pct": -5.52,
-        "valeur_echangee_moyenne20_eur_estimee": 231995173.51
+        "valeur_echangee_moyenne20_eur_estimee": 232018972.51
       },
       "ttf": {
         "statut": "OUI",
@@ -4441,10 +4429,10 @@
         "prix_signal_non_executable": 396.65,
         "support_candidat": 392.999,
         "invalidation_justification": "Sous support/moyenne mobile candidate avec marge de volatilite; confirmation graphique requise",
-        "stop_invalidation_candidat": 391.0307,
+        "stop_invalidation_candidat": 391.0282,
         "resistance_cible": 414.1,
         "objectif_justification": "Premiere resistance historique (20/55 seances) au-dessus du cours",
-        "atr14": 9.8414,
+        "atr14": 9.8539,
         "ratio_gain_risque_net_estime": 1.14,
         "quantite_theorique_max": 1,
         "risque_total_eur_estime": 10.75,
@@ -4487,21 +4475,21 @@
         "mm50": 9.726,
         "mm200": 11.1919,
         "rsi14": 65.34,
-        "adx14": 21.55,
+        "adx14": 21.62,
         "macd_12_26": 0.0751,
         "macd_signal9": 0.0329,
         "macd_histogramme": 0.0422,
-        "atr14": 0.1738,
-        "atr_pct": 1.69,
+        "atr14": 0.1753,
+        "atr_pct": 1.7,
         "plus_bas_20j_precedent": 9.5,
         "plus_bas_55j_precedent": 9.25,
         "plus_haut_20j_precedent": 10.18,
         "plus_haut_55j_precedent": 10.66,
-        "volume": 190092,
-        "ratio_volume_20j": 0.9198,
+        "volume": 194484,
+        "ratio_volume_20j": 0.94,
         "performance_20j_pct": 2.39,
         "force_relative_cac40_20j_pct": -0.17,
-        "valeur_echangee_moyenne20_eur_estimee": 2046901.66
+        "valeur_echangee_moyenne20_eur_estimee": 2049159.14
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -4511,7 +4499,7 @@
       "plan_exploratoire": {
         "support_candidat": 9.918,
         "resistance_cible": 10.66,
-        "stop_invalidation_candidat": 9.8832,
+        "stop_invalidation_candidat": 9.8829,
         "quantite_theorique": null
       },
       "raisons_rejet_et_reserves": [
@@ -4741,7 +4729,7 @@
         "mm50": 10.7336,
         "mm200": 11.5991,
         "rsi14": 67.32,
-        "adx14": 22.67,
+        "adx14": 22.66,
         "macd_12_26": 0.1711,
         "macd_signal9": 0.131,
         "macd_histogramme": 0.04,
@@ -4751,11 +4739,11 @@
         "plus_bas_55j_precedent": 9.76,
         "plus_haut_20j_precedent": 11.56,
         "plus_haut_55j_precedent": 11.72,
-        "volume": 97407,
-        "ratio_volume_20j": 1.1371,
+        "volume": 97755,
+        "ratio_volume_20j": 1.141,
         "performance_20j_pct": 3.89,
         "force_relative_cac40_20j_pct": 1.33,
-        "valeur_echangee_moyenne20_eur_estimee": 964503.71
+        "valeur_echangee_moyenne20_eur_estimee": 964707.98
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -5005,11 +4993,11 @@
         "plus_bas_55j_precedent": 111.7,
         "plus_haut_20j_precedent": 134.1,
         "plus_haut_55j_precedent": 144.3,
-        "volume": 138963,
-        "ratio_volume_20j": 0.76,
+        "volume": 139110,
+        "ratio_volume_20j": 0.7607,
         "performance_20j_pct": -0.4,
         "force_relative_cac40_20j_pct": -2.97,
-        "valeur_echangee_moyenne20_eur_estimee": 22726852.32
+        "valeur_echangee_moyenne20_eur_estimee": 22727756.37
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -5065,11 +5053,11 @@
         "plus_bas_55j_precedent": 21.12,
         "plus_haut_20j_precedent": 25.8,
         "plus_haut_55j_precedent": 26.4,
-        "volume": 32173,
-        "ratio_volume_20j": 0.6307,
+        "volume": 32425,
+        "ratio_volume_20j": 0.6355,
         "performance_20j_pct": 0.55,
         "force_relative_cac40_20j_pct": -2.01,
-        "valeur_echangee_moyenne20_eur_estimee": 1255299.85
+        "valeur_echangee_moyenne20_eur_estimee": 1255621.65
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -5445,11 +5433,11 @@
         "plus_bas_55j_precedent": 40.8,
         "plus_haut_20j_precedent": 59.65,
         "plus_haut_55j_precedent": 59.65,
-        "volume": 130151,
-        "ratio_volume_20j": 1.2179,
+        "volume": 130452,
+        "ratio_volume_20j": 1.2206,
         "performance_20j_pct": 14.88,
         "force_relative_cac40_20j_pct": 12.31,
-        "valeur_echangee_moyenne20_eur_estimee": 5923647.69
+        "valeur_echangee_moyenne20_eur_estimee": 5924548.44
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -5559,11 +5547,11 @@
         "plus_bas_55j_precedent": 57.86,
         "plus_haut_20j_precedent": 73.56,
         "plus_haut_55j_precedent": 73.56,
-        "volume": 712966,
-        "ratio_volume_20j": 0.8615,
+        "volume": 713025,
+        "ratio_volume_20j": 0.8616,
         "performance_20j_pct": 0.22,
         "force_relative_cac40_20j_pct": -2.34,
-        "valeur_echangee_moyenne20_eur_estimee": 58743282.03
+        "valeur_echangee_moyenne20_eur_estimee": 58743492.37
       },
       "ttf": {
         "statut": "OUI",
@@ -5632,11 +5620,11 @@
         "plus_bas_55j_precedent": 1213.0,
         "plus_haut_20j_precedent": 1386.0,
         "plus_haut_55j_precedent": 1421.0,
-        "volume": 57462,
-        "ratio_volume_20j": 0.6146,
+        "volume": 57642,
+        "ratio_volume_20j": 0.6165,
         "performance_20j_pct": -4.51,
         "force_relative_cac40_20j_pct": -7.07,
-        "valeur_echangee_moyenne20_eur_estimee": 120448580.38
+        "valeur_echangee_moyenne20_eur_estimee": 120460289.38
       },
       "ttf": {
         "statut": "OUI",
@@ -5703,11 +5691,11 @@
         "plus_bas_55j_precedent": 24.38,
         "plus_haut_20j_precedent": 30.01,
         "plus_haut_55j_precedent": 30.01,
-        "volume": 1660720,
-        "ratio_volume_20j": 1.0941,
+        "volume": 1660963,
+        "ratio_volume_20j": 1.0943,
         "performance_20j_pct": -7.92,
         "force_relative_cac40_20j_pct": -10.48,
-        "valeur_echangee_moyenne20_eur_estimee": 42475875.84
+        "valeur_echangee_moyenne20_eur_estimee": 42476199.15
       },
       "ttf": {
         "statut": "OUI",
@@ -5839,7 +5827,7 @@
         "ratio_volume_20j": 0.8139,
         "performance_20j_pct": -1.65,
         "force_relative_cac40_20j_pct": -4.22,
-        "valeur_echangee_moyenne20_eur_estimee": 26473107.26
+        "valeur_echangee_moyenne20_eur_estimee": 26473107.27
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -6029,7 +6017,7 @@
         "mm50": 56.08,
         "mm200": 61.882,
         "rsi14": 32.61,
-        "adx14": 27.34,
+        "adx14": 27.35,
         "macd_12_26": -1.1095,
         "macd_signal9": -0.6651,
         "macd_histogramme": -0.4444,
@@ -6106,8 +6094,8 @@
         "macd_12_26": 0.5523,
         "macd_signal9": 0.5809,
         "macd_histogramme": -0.0287,
-        "atr14": 0.5993,
-        "atr_pct": 1.67,
+        "atr14": 0.605,
+        "atr_pct": 1.68,
         "plus_bas_20j_precedent": 34.18,
         "plus_bas_55j_precedent": 30.98,
         "plus_haut_20j_precedent": 36.72,
@@ -6126,21 +6114,17 @@
       "plan_exploratoire": {
         "support_candidat": 35.594,
         "resistance_cible": 36.72,
-        "stop_invalidation_candidat": 35.4741,
+        "stop_invalidation_candidat": 35.473,
         "quantite_theorique": null
       },
       "raisons_rejet_et_reserves": [
-        "ANOMALIES_DONNEES",
-        "AUDIT_HISTORIQUE_NON_CONFORME",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_SOURCE_INDEPENDANTE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "QUALITE_REJETEE",
         "RISQUE_CUMULE_INCONNU",
         "SPREAD_NON_VERIFIE",
-        "STATUT_SOURCE_INATTENDU",
         "TTF_INDETERMINEE"
       ],
       "donnees_manquantes": [
@@ -6149,7 +6133,7 @@
         "risque_positions_ouvertes_eur",
         "statut_ttf"
       ],
-      "retenable_pour_etude": false,
+      "retenable_pour_etude": true,
       "autorise_signal_achat": false
     },
     {
@@ -6429,11 +6413,11 @@
         "plus_bas_55j_precedent": 22.58,
         "plus_haut_20j_precedent": 25.08,
         "plus_haut_55j_precedent": 26.17,
-        "volume": 321669,
-        "ratio_volume_20j": 0.8595,
+        "volume": 321762,
+        "ratio_volume_20j": 0.8598,
         "performance_20j_pct": -2.05,
         "force_relative_cac40_20j_pct": -4.61,
-        "valeur_echangee_moyenne20_eur_estimee": 8976808.67
+        "valeur_echangee_moyenne20_eur_estimee": 8976919.62
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -6545,11 +6529,11 @@
         "plus_bas_55j_precedent": 40.1,
         "plus_haut_20j_precedent": 48.1,
         "plus_haut_55j_precedent": 48.1,
-        "volume": 188655,
-        "ratio_volume_20j": 0.7096,
+        "volume": 189415,
+        "ratio_volume_20j": 0.7124,
         "performance_20j_pct": 6.6,
         "force_relative_cac40_20j_pct": 4.04,
-        "valeur_echangee_moyenne20_eur_estimee": 12105593.32
+        "valeur_echangee_moyenne20_eur_estimee": 12107397.56
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -6605,11 +6589,11 @@
         "plus_bas_55j_precedent": 3.085,
         "plus_haut_20j_precedent": 4.0445,
         "plus_haut_55j_precedent": 4.444,
-        "volume": 5774002,
-        "ratio_volume_20j": 1.1104,
+        "volume": 5774525,
+        "ratio_volume_20j": 1.1105,
         "performance_20j_pct": -20.93,
         "force_relative_cac40_20j_pct": -23.49,
-        "valeur_echangee_moyenne20_eur_estimee": 17657376.03
+        "valeur_echangee_moyenne20_eur_estimee": 17657459.13
       },
       "ttf": {
         "statut": "NON",
@@ -6745,11 +6729,11 @@
         "plus_bas_55j_precedent": 215.5,
         "plus_haut_20j_precedent": 246.3,
         "plus_haut_55j_precedent": 304.85,
-        "volume": 867200,
-        "ratio_volume_20j": 0.7938,
+        "volume": 867264,
+        "ratio_volume_20j": 0.7939,
         "performance_20j_pct": 1.16,
         "force_relative_cac40_20j_pct": -1.4,
-        "valeur_echangee_moyenne20_eur_estimee": 253103863.02
+        "valeur_echangee_moyenne20_eur_estimee": 253104603.17
       },
       "ttf": {
         "statut": "OUI",
@@ -6931,11 +6915,11 @@
         "plus_bas_55j_precedent": 63.16,
         "plus_haut_20j_precedent": 73.68,
         "plus_haut_55j_precedent": 82.7,
-        "volume": 185581,
-        "ratio_volume_20j": 0.7939,
+        "volume": 188053,
+        "ratio_volume_20j": 0.8041,
         "performance_20j_pct": -3.54,
         "force_relative_cac40_20j_pct": -6.1,
-        "valeur_echangee_moyenne20_eur_estimee": 15841912.57
+        "valeur_echangee_moyenne20_eur_estimee": 15850072.64
       },
       "ttf": {
         "statut": "OUI",
@@ -7124,11 +7108,11 @@
         "plus_bas_55j_precedent": 73.45,
         "plus_haut_20j_precedent": 82.72,
         "plus_haut_55j_precedent": 85.94,
-        "volume": 2686798,
-        "ratio_volume_20j": 0.8398,
+        "volume": 2687198,
+        "ratio_volume_20j": 0.8399,
         "performance_20j_pct": 1.03,
         "force_relative_cac40_20j_pct": -1.53,
-        "valeur_echangee_moyenne20_eur_estimee": 254445812.5
+        "valeur_echangee_moyenne20_eur_estimee": 254447423.5
       },
       "ttf": {
         "statut": "OUI",
@@ -7562,21 +7546,21 @@
         "mm50": 1.5621,
         "mm200": 1.8471,
         "rsi14": 51.7,
-        "adx14": 18.17,
+        "adx14": 18.11,
         "macd_12_26": 0.005,
         "macd_signal9": 0.0056,
         "macd_histogramme": -0.0006,
-        "atr14": 0.0483,
-        "atr_pct": 3.0,
+        "atr14": 0.0485,
+        "atr_pct": 3.01,
         "plus_bas_20j_precedent": 1.526,
         "plus_bas_55j_precedent": 1.397,
         "plus_haut_20j_precedent": 1.713,
         "plus_haut_55j_precedent": 1.744,
-        "volume": 1003741,
-        "ratio_volume_20j": 0.7399,
+        "volume": 1054309,
+        "ratio_volume_20j": 0.7757,
         "performance_20j_pct": -3.94,
         "force_relative_cac40_20j_pct": -6.5,
-        "valeur_echangee_moyenne20_eur_estimee": 2185322.39
+        "valeur_echangee_moyenne20_eur_estimee": 2189395.64
       },
       "ttf": {
         "statut": "A_VERIFIER",
@@ -7745,12 +7729,12 @@
         "mm50": 4.0133,
         "mm200": 6.1075,
         "rsi14": 38.43,
-        "adx14": 21.36,
+        "adx14": 21.39,
         "macd_12_26": -0.1125,
         "macd_signal9": -0.1391,
         "macd_histogramme": 0.0266,
-        "atr14": 0.1242,
-        "atr_pct": 3.43,
+        "atr14": 0.1246,
+        "atr_pct": 3.44,
         "plus_bas_20j_precedent": 3.515,
         "plus_bas_55j_precedent": 3.515,
         "plus_haut_20j_precedent": 4.21,
@@ -7769,7 +7753,7 @@
       "plan_exploratoire": {
         "support_candidat": 3.515,
         "resistance_cible": 4.21,
-        "stop_invalidation_candidat": 3.4902,
+        "stop_invalidation_candidat": 3.4901,
         "quantite_theorique": null
       },
       "raisons_rejet_et_reserves": [

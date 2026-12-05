@@ -187,25 +187,177 @@
     "croissance_momentum": {
       "conformes": [
         {
+          "ticker": "EXENS.PA",
+          "date_seance": "2026-12-04",
+          "secteur": "Industrials",
+          "score_v83": 78.0,
+          "score_global_v86_100": 82.31,
+          "score_fondamental_prudent_100": 68.46,
+          "score_technique_100": 90.0,
+          "couverture_score_pct": 100.0,
+          "composantes_fondamentales": {
+            "qualite_actuelle": 55.0,
+            "qualite_pluriannuelle": 80.0,
+            "valorisation_sectorielle": 39.8,
+            "solidite": 100
+          },
+          "comparaison_sectorielle": {
+            "nb_societes": 29,
+            "per_percentile": 12.1,
+            "roic_percentile": 79.5,
+            "fcf_yield_percentile": 27.8
+          },
+          "indicateurs_pluriannuels": {
+            "exercices_disponibles": 5,
+            "date_dernier_exercice": "2025-12-31",
+            "croissance_ca_cagr_3ans_pct": 24.07,
+            "roic_pct": 19.0,
+            "marge_fcf_pct": 28.01,
+            "fcf_positif_3ans": true,
+            "dette_nette": -85300000.0,
+            "dette_nette_sur_ebit": -1.0583126550868487,
+            "piotroski_f_score": 4,
+            "piotroski_criteres": {
+              "roa_positive": true,
+              "cfo_positive": true,
+              "roa_increase": false,
+              "cfo_over_net_income": true,
+              "leverage_decrease": false,
+              "current_ratio_increase": false,
+              "no_dilution": true,
+              "gross_margin_increase": false,
+              "asset_turnover_increase": false
+            },
+            "piotroski_couverture": 9,
+            "altman_z_score": null
+          },
+          "donnees_manquantes": [],
+          "fraicheur_comptes": "A_JOUR",
+          "strategies": {
+            "croissance_momentum": {
+              "adequation_pct": 100.0,
+              "criteres": [
+                {
+                  "critere": "RSI",
+                  "satisfait": true
+                },
+                {
+                  "critere": "PERFORMANCE_1_AN",
+                  "satisfait": true
+                },
+                {
+                  "critere": "ADX",
+                  "satisfait": true
+                },
+                {
+                  "critere": "COURS_MM200",
+                  "satisfait": true
+                },
+                {
+                  "critere": "MACD",
+                  "satisfait": true
+                },
+                {
+                  "critere": "CROISSANCE_CA",
+                  "satisfait": true
+                }
+              ],
+              "criteres_tous_satisfaits": true
+            },
+            "value_rebond": {
+              "adequation_pct": 20.0,
+              "criteres": [
+                {
+                  "critere": "RSI",
+                  "satisfait": false
+                },
+                {
+                  "critere": "PER_PREVISIONNEL",
+                  "satisfait": false
+                },
+                {
+                  "critere": "FCF_YIELD",
+                  "satisfait": false
+                },
+                {
+                  "critere": "PROXIMITE_MM50",
+                  "satisfait": false
+                },
+                {
+                  "critere": "MACD",
+                  "satisfait": true
+                }
+              ],
+              "criteres_tous_satisfaits": false
+            },
+            "cassure": {
+              "adequation_pct": 60.0,
+              "criteres": [
+                {
+                  "critere": "RSI",
+                  "satisfait": true
+                },
+                {
+                  "critere": "ADX",
+                  "satisfait": true
+                },
+                {
+                  "critere": "VOLUME_RELATIF",
+                  "satisfait": false
+                },
+                {
+                  "critere": "CASSURE_HAUT20",
+                  "satisfait": false
+                },
+                {
+                  "critere": "MACD",
+                  "satisfait": true
+                }
+              ],
+              "criteres_tous_satisfaits": false
+            }
+          },
+          "admissible_recherche": true,
+          "exclusions_recherche": [],
+          "plan_exploratoire_v73": {
+            "support_candidat": 60.1113,
+            "resistance_cible": 66.8,
+            "stop_invalidation_candidat": 59.5777,
+            "quantite_theorique": null
+          },
+          "blocages_achat": [
+            "CAPITAL_DISPONIBLE_INCONNU",
+            "ELIGIBILITE_PEA_NON_VERIFIEE",
+            "PAS_DE_SECONDE_SOURCE",
+            "PAS_DE_SOURCE_INDEPENDANTE",
+            "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+            "RISQUE_CUMULE_INCONNU",
+            "SPREAD_NON_VERIFIE",
+            "TTF_INDETERMINEE"
+          ],
+          "statut": "SURVEILLANCE",
+          "achat_autorise": false
+        },
+        {
           "ticker": "ERF.PA",
           "date_seance": "2026-12-04",
           "secteur": "Healthcare",
           "score_v83": 86.0,
-          "score_global_v86_100": 75.19,
-          "score_fondamental_prudent_100": 52.64,
+          "score_global_v86_100": 74.74,
+          "score_fondamental_prudent_100": 51.65,
           "score_technique_100": 90.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 75.0,
             "qualite_pluriannuelle": 60.0,
-            "valorisation_sectorielle": 50.7,
+            "valorisation_sectorielle": 45.77,
             "solidite": 10
           },
           "comparaison_sectorielle": {
-            "nb_societes": 11,
-            "per_percentile": 43.8,
-            "roic_percentile": 58.3,
-            "fcf_yield_percentile": 50.0
+            "nb_societes": 13,
+            "per_percentile": 45.0,
+            "roic_percentile": 50.0,
+            "fcf_yield_percentile": 42.3
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 5,
@@ -338,21 +490,21 @@
           "date_seance": "2026-12-04",
           "secteur": "Industrials",
           "score_v83": 84.0,
-          "score_global_v86_100": 73.07,
-          "score_fondamental_prudent_100": 55.71,
+          "score_global_v86_100": 73.16,
+          "score_fondamental_prudent_100": 55.91,
           "score_technique_100": 80.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 80.0,
             "qualite_pluriannuelle": 60.0,
-            "valorisation_sectorielle": 58.57,
+            "valorisation_sectorielle": 59.57,
             "solidite": 10
           },
           "comparaison_sectorielle": {
-            "nb_societes": 27,
-            "per_percentile": 57.4,
-            "roic_percentile": 54.8,
-            "fcf_yield_percentile": 63.5
+            "nb_societes": 29,
+            "per_percentile": 53.4,
+            "roic_percentile": 56.8,
+            "fcf_yield_percentile": 68.5
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 5,
@@ -654,21 +806,21 @@
           "date_seance": "2026-12-04",
           "secteur": "Healthcare",
           "score_v83": 66.0,
-          "score_global_v86_100": 63.89,
-          "score_fondamental_prudent_100": 35.31,
+          "score_global_v86_100": 63.85,
+          "score_fondamental_prudent_100": 35.23,
           "score_technique_100": 80.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 35.0,
             "qualite_pluriannuelle": 60.0,
-            "valorisation_sectorielle": 24.03,
+            "valorisation_sectorielle": 23.67,
             "solidite": 10
           },
           "comparaison_sectorielle": {
-            "nb_societes": 11,
-            "per_percentile": 6.2,
-            "roic_percentile": 25.0,
-            "fcf_yield_percentile": 40.9
+            "nb_societes": 13,
+            "per_percentile": 15.0,
+            "roic_percentile": 21.4,
+            "fcf_yield_percentile": 34.6
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 5,
@@ -802,156 +954,8 @@
           "achat_autorise": false
         }
       ],
-      "surveillance": [
-        {
-          "ticker": "SOP.PA",
-          "date_seance": "2026-12-04",
-          "secteur": "Technology",
-          "score_v83": 88.0,
-          "score_global_v86_100": 91.38,
-          "score_fondamental_prudent_100": 88.63,
-          "score_technique_100": 90.0,
-          "couverture_score_pct": 100.0,
-          "composantes_fondamentales": {
-            "qualite_actuelle": 80.0,
-            "qualite_pluriannuelle": 100.0,
-            "valorisation_sectorielle": 73.13,
-            "solidite": 100
-          },
-          "comparaison_sectorielle": {
-            "nb_societes": 9,
-            "per_percentile": 61.1,
-            "roic_percentile": 75.0,
-            "fcf_yield_percentile": 83.3
-          },
-          "indicateurs_pluriannuels": {
-            "exercices_disponibles": 4,
-            "date_dernier_exercice": "2025-12-31",
-            "croissance_ca_cagr_3ans_pct": 3.45,
-            "roic_pct": 12.41,
-            "marge_fcf_pct": 8.68,
-            "fcf_positif_3ans": true,
-            "dette_nette": 673200000.0,
-            "dette_nette_sur_ebit": 1.4996658498552016,
-            "piotroski_f_score": 8,
-            "piotroski_criteres": {
-              "roa_positive": true,
-              "cfo_positive": true,
-              "roa_increase": true,
-              "cfo_over_net_income": true,
-              "leverage_decrease": true,
-              "current_ratio_increase": true,
-              "no_dilution": true,
-              "gross_margin_increase": true,
-              "asset_turnover_increase": false
-            },
-            "piotroski_couverture": 9,
-            "altman_z_score": null
-          },
-          "donnees_manquantes": [],
-          "fraicheur_comptes": "A_JOUR",
-          "strategies": {
-            "croissance_momentum": {
-              "adequation_pct": 83.3,
-              "criteres": [
-                {
-                  "critere": "RSI",
-                  "satisfait": false
-                },
-                {
-                  "critere": "PERFORMANCE_1_AN",
-                  "satisfait": true
-                },
-                {
-                  "critere": "ADX",
-                  "satisfait": true
-                },
-                {
-                  "critere": "COURS_MM200",
-                  "satisfait": true
-                },
-                {
-                  "critere": "MACD",
-                  "satisfait": true
-                },
-                {
-                  "critere": "CROISSANCE_CA",
-                  "satisfait": true
-                }
-              ],
-              "criteres_tous_satisfaits": false
-            },
-            "value_rebond": {
-              "adequation_pct": 60.0,
-              "criteres": [
-                {
-                  "critere": "RSI",
-                  "satisfait": false
-                },
-                {
-                  "critere": "PER_PREVISIONNEL",
-                  "satisfait": true
-                },
-                {
-                  "critere": "FCF_YIELD",
-                  "satisfait": true
-                },
-                {
-                  "critere": "PROXIMITE_MM50",
-                  "satisfait": false
-                },
-                {
-                  "critere": "MACD",
-                  "satisfait": true
-                }
-              ],
-              "criteres_tous_satisfaits": false
-            },
-            "cassure": {
-              "adequation_pct": 100.0,
-              "criteres": [
-                {
-                  "critere": "RSI",
-                  "satisfait": true
-                },
-                {
-                  "critere": "ADX",
-                  "satisfait": true
-                },
-                {
-                  "critere": "VOLUME_RELATIF",
-                  "satisfait": true
-                },
-                {
-                  "critere": "CASSURE_HAUT20",
-                  "satisfait": true
-                },
-                {
-                  "critere": "MACD",
-                  "satisfait": true
-                }
-              ],
-              "criteres_tous_satisfaits": true
-            }
-          },
-          "admissible_recherche": true,
-          "exclusions_recherche": [],
-          "plan_exploratoire_v73": null,
-          "blocages_achat": [
-            "AUCUNE_RESISTANCE_AU_DESSUS_DU_COURS",
-            "CAPITAL_DISPONIBLE_INCONNU",
-            "ELIGIBILITE_PEA_NON_VERIFIEE",
-            "PAS_DE_SECONDE_SOURCE",
-            "PAS_DE_SOURCE_INDEPENDANTE",
-            "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-            "RISQUE_CUMULE_INCONNU",
-            "SPREAD_NON_VERIFIE"
-          ],
-          "statut": "SURVEILLANCE",
-          "achat_autorise": false
-        }
-      ],
-      "nb_conformes_total": 4
+      "surveillance": [],
+      "nb_conformes_total": 6
     },
     "value_rebond": {
       "conformes": [
@@ -960,21 +964,21 @@
           "date_seance": "2026-12-04",
           "secteur": "Energy",
           "score_v83": 84.0,
-          "score_global_v86_100": 77.1,
-          "score_fondamental_prudent_100": 80.22,
+          "score_global_v86_100": 77.67,
+          "score_fondamental_prudent_100": 81.5,
           "score_technique_100": 60.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 100.0,
             "qualite_pluriannuelle": 60.0,
-            "valorisation_sectorielle": 61.1,
+            "valorisation_sectorielle": 67.5,
             "solidite": 100
           },
           "comparaison_sectorielle": {
-            "nb_societes": 6,
-            "per_percentile": 75.0,
-            "roic_percentile": 50.0,
-            "fcf_yield_percentile": 58.3
+            "nb_societes": 5,
+            "per_percentile": 90.0,
+            "roic_percentile": 62.5,
+            "fcf_yield_percentile": 50.0
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 4,
@@ -1120,25 +1124,177 @@
           "achat_autorise": false
         },
         {
+          "ticker": "BB.PA",
+          "date_seance": "2026-12-04",
+          "secteur": "Consumer Defensive",
+          "score_v83": 74.0,
+          "score_global_v86_100": 72.6,
+          "score_fondamental_prudent_100": 62.45,
+          "score_technique_100": 70.0,
+          "couverture_score_pct": 100.0,
+          "composantes_fondamentales": {
+            "qualite_actuelle": 65.0,
+            "qualite_pluriannuelle": 40.0,
+            "valorisation_sectorielle": 54.77,
+            "solidite": 100
+          },
+          "comparaison_sectorielle": {
+            "nb_societes": 7,
+            "per_percentile": 64.3,
+            "roic_percentile": 21.4,
+            "fcf_yield_percentile": 78.6
+          },
+          "indicateurs_pluriannuels": {
+            "exercices_disponibles": 5,
+            "date_dernier_exercice": "2025-12-31",
+            "croissance_ca_cagr_3ans_pct": -2.19,
+            "roic_pct": 6.07,
+            "marge_fcf_pct": 10.62,
+            "fcf_positif_3ans": true,
+            "dette_nette": -151501000.0,
+            "dette_nette_sur_ebit": -0.9728565190588718,
+            "piotroski_f_score": 6,
+            "piotroski_criteres": {
+              "roa_positive": true,
+              "cfo_positive": true,
+              "roa_increase": false,
+              "cfo_over_net_income": true,
+              "leverage_decrease": false,
+              "current_ratio_increase": true,
+              "no_dilution": true,
+              "gross_margin_increase": false,
+              "asset_turnover_increase": true
+            },
+            "piotroski_couverture": 9,
+            "altman_z_score": null
+          },
+          "donnees_manquantes": [],
+          "fraicheur_comptes": "A_JOUR",
+          "strategies": {
+            "croissance_momentum": {
+              "adequation_pct": 83.3,
+              "criteres": [
+                {
+                  "critere": "RSI",
+                  "satisfait": true
+                },
+                {
+                  "critere": "PERFORMANCE_1_AN",
+                  "satisfait": true
+                },
+                {
+                  "critere": "ADX",
+                  "satisfait": true
+                },
+                {
+                  "critere": "COURS_MM200",
+                  "satisfait": true
+                },
+                {
+                  "critere": "MACD",
+                  "satisfait": true
+                },
+                {
+                  "critere": "CROISSANCE_CA",
+                  "satisfait": false
+                }
+              ],
+              "criteres_tous_satisfaits": false
+            },
+            "value_rebond": {
+              "adequation_pct": 100.0,
+              "criteres": [
+                {
+                  "critere": "RSI",
+                  "satisfait": true
+                },
+                {
+                  "critere": "PER_PREVISIONNEL",
+                  "satisfait": true
+                },
+                {
+                  "critere": "FCF_YIELD",
+                  "satisfait": true
+                },
+                {
+                  "critere": "PROXIMITE_MM50",
+                  "satisfait": true
+                },
+                {
+                  "critere": "MACD",
+                  "satisfait": true
+                }
+              ],
+              "criteres_tous_satisfaits": true
+            },
+            "cassure": {
+              "adequation_pct": 60.0,
+              "criteres": [
+                {
+                  "critere": "RSI",
+                  "satisfait": true
+                },
+                {
+                  "critere": "ADX",
+                  "satisfait": true
+                },
+                {
+                  "critere": "VOLUME_RELATIF",
+                  "satisfait": false
+                },
+                {
+                  "critere": "CASSURE_HAUT20",
+                  "satisfait": false
+                },
+                {
+                  "critere": "MACD",
+                  "satisfait": true
+                }
+              ],
+              "criteres_tous_satisfaits": false
+            }
+          },
+          "admissible_recherche": true,
+          "exclusions_recherche": [],
+          "plan_exploratoire_v73": {
+            "support_candidat": 65.054,
+            "resistance_cible": 65.6,
+            "stop_invalidation_candidat": 64.8564,
+            "quantite_theorique": null
+          },
+          "blocages_achat": [
+            "CAPITAL_DISPONIBLE_INCONNU",
+            "ELIGIBILITE_PEA_NON_VERIFIEE",
+            "PAS_DE_SECONDE_SOURCE",
+            "PAS_DE_SOURCE_INDEPENDANTE",
+            "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+            "RISQUE_CUMULE_INCONNU",
+            "SPREAD_NON_VERIFIE",
+            "TTF_INDETERMINEE"
+          ],
+          "statut": "SURVEILLANCE",
+          "achat_autorise": false
+        },
+        {
           "ticker": "LR.PA",
           "date_seance": "2026-12-04",
           "secteur": "Industrials",
           "score_v83": 69.2,
-          "score_global_v86_100": 67.55,
-          "score_fondamental_prudent_100": 68.33,
+          "score_global_v86_100": 67.36,
+          "score_fondamental_prudent_100": 67.92,
           "score_technique_100": 48.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 75.0,
             "qualite_pluriannuelle": 80.0,
-            "valorisation_sectorielle": 49.13,
+            "valorisation_sectorielle": 47.1,
             "solidite": 60
           },
           "comparaison_sectorielle": {
-            "nb_societes": 27,
-            "per_percentile": 38.9,
-            "roic_percentile": 64.3,
-            "fcf_yield_percentile": 44.2
+            "nb_societes": 29,
+            "per_percentile": 32.8,
+            "roic_percentile": 65.9,
+            "fcf_yield_percentile": 42.6
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 4,
@@ -1288,21 +1444,21 @@
           "date_seance": "2026-12-04",
           "secteur": "Industrials",
           "score_v83": 68.0,
-          "score_global_v86_100": 66.84,
-          "score_fondamental_prudent_100": 88.54,
+          "score_global_v86_100": 66.93,
+          "score_fondamental_prudent_100": 88.73,
           "score_technique_100": 20.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 100.0,
             "qualite_pluriannuelle": 75.0,
-            "valorisation_sectorielle": 80.2,
+            "valorisation_sectorielle": 81.17,
             "solidite": 100
           },
           "comparaison_sectorielle": {
-            "nb_societes": 27,
-            "per_percentile": 90.7,
-            "roic_percentile": 59.5,
-            "fcf_yield_percentile": 90.4
+            "nb_societes": 29,
+            "per_percentile": 91.4,
+            "roic_percentile": 61.4,
+            "fcf_yield_percentile": 90.7
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 4,
@@ -1574,10 +1730,10 @@
             "prix_signal_non_executable": 396.65,
             "support_candidat": 392.999,
             "invalidation_justification": "Sous support/moyenne mobile candidate avec marge de volatilite; confirmation graphique requise",
-            "stop_invalidation_candidat": 391.0307,
+            "stop_invalidation_candidat": 391.0282,
             "resistance_cible": 414.1,
             "objectif_justification": "Premiere resistance historique (20/55 seances) au-dessus du cours",
-            "atr14": 9.8414,
+            "atr14": 9.8539,
             "ratio_gain_risque_net_estime": 1.14,
             "quantite_theorique_max": 1,
             "risque_total_eur_estime": 10.75,
@@ -1600,162 +1756,10 @@
           ],
           "statut": "SURVEILLANCE",
           "achat_autorise": false
-        },
-        {
-          "ticker": "OPM.PA",
-          "date_seance": "2026-12-04",
-          "secteur": "Consumer Cyclical",
-          "score_v83": 61.2,
-          "score_global_v86_100": 60.03,
-          "score_fondamental_prudent_100": 43.85,
-          "score_technique_100": 58.0,
-          "couverture_score_pct": 100.0,
-          "composantes_fondamentales": {
-            "qualite_actuelle": 45.0,
-            "qualite_pluriannuelle": 60.0,
-            "valorisation_sectorielle": 51.73,
-            "solidite": 10
-          },
-          "comparaison_sectorielle": {
-            "nb_societes": 11,
-            "per_percentile": 68.2,
-            "roic_percentile": 18.8,
-            "fcf_yield_percentile": 68.2
-          },
-          "indicateurs_pluriannuels": {
-            "exercices_disponibles": 5,
-            "date_dernier_exercice": "2025-12-31",
-            "croissance_ca_cagr_3ans_pct": 6.16,
-            "roic_pct": 5.36,
-            "marge_fcf_pct": 2.37,
-            "fcf_positif_3ans": true,
-            "dette_nette": 1519000000.0,
-            "dette_nette_sur_ebit": 5.386524822695035,
-            "piotroski_f_score": 7,
-            "piotroski_criteres": {
-              "roa_positive": true,
-              "cfo_positive": true,
-              "roa_increase": true,
-              "cfo_over_net_income": true,
-              "leverage_decrease": true,
-              "current_ratio_increase": true,
-              "no_dilution": false,
-              "gross_margin_increase": true,
-              "asset_turnover_increase": false
-            },
-            "piotroski_couverture": 9,
-            "altman_z_score": null
-          },
-          "donnees_manquantes": [],
-          "fraicheur_comptes": "A_JOUR",
-          "strategies": {
-            "croissance_momentum": {
-              "adequation_pct": 33.3,
-              "criteres": [
-                {
-                  "critere": "RSI",
-                  "satisfait": true
-                },
-                {
-                  "critere": "PERFORMANCE_1_AN",
-                  "satisfait": false
-                },
-                {
-                  "critere": "ADX",
-                  "satisfait": false
-                },
-                {
-                  "critere": "COURS_MM200",
-                  "satisfait": false
-                },
-                {
-                  "critere": "MACD",
-                  "satisfait": true
-                },
-                {
-                  "critere": "CROISSANCE_CA",
-                  "satisfait": false
-                }
-              ],
-              "criteres_tous_satisfaits": false
-            },
-            "value_rebond": {
-              "adequation_pct": 100.0,
-              "criteres": [
-                {
-                  "critere": "RSI",
-                  "satisfait": true
-                },
-                {
-                  "critere": "PER_PREVISIONNEL",
-                  "satisfait": true
-                },
-                {
-                  "critere": "FCF_YIELD",
-                  "satisfait": true
-                },
-                {
-                  "critere": "PROXIMITE_MM50",
-                  "satisfait": true
-                },
-                {
-                  "critere": "MACD",
-                  "satisfait": true
-                }
-              ],
-              "criteres_tous_satisfaits": true
-            },
-            "cassure": {
-              "adequation_pct": 40.0,
-              "criteres": [
-                {
-                  "critere": "RSI",
-                  "satisfait": true
-                },
-                {
-                  "critere": "ADX",
-                  "satisfait": false
-                },
-                {
-                  "critere": "VOLUME_RELATIF",
-                  "satisfait": false
-                },
-                {
-                  "critere": "CASSURE_HAUT20",
-                  "satisfait": false
-                },
-                {
-                  "critere": "MACD",
-                  "satisfait": true
-                }
-              ],
-              "criteres_tous_satisfaits": false
-            }
-          },
-          "admissible_recherche": true,
-          "exclusions_recherche": [],
-          "plan_exploratoire_v73": {
-            "support_candidat": 9.3925,
-            "resistance_cible": 9.8,
-            "stop_invalidation_candidat": 9.3385,
-            "quantite_theorique": null
-          },
-          "blocages_achat": [
-            "CAPITAL_DISPONIBLE_INCONNU",
-            "ELIGIBILITE_PEA_NON_VERIFIEE",
-            "PAS_DE_SECONDE_SOURCE",
-            "PAS_DE_SOURCE_INDEPENDANTE",
-            "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-            "RISQUE_CUMULE_INCONNU",
-            "SPREAD_NON_VERIFIE",
-            "TTF_INDETERMINEE"
-          ],
-          "statut": "SURVEILLANCE",
-          "achat_autorise": false
         }
       ],
       "surveillance": [],
-      "nb_conformes_total": 9
+      "nb_conformes_total": 10
     },
     "cassure": {
       "conformes": [
@@ -1764,21 +1768,21 @@
           "date_seance": "2026-12-04",
           "secteur": "Technology",
           "score_v83": 88.0,
-          "score_global_v86_100": 91.38,
-          "score_fondamental_prudent_100": 88.63,
+          "score_global_v86_100": 91.55,
+          "score_fondamental_prudent_100": 89.0,
           "score_technique_100": 90.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 80.0,
             "qualite_pluriannuelle": 100.0,
-            "valorisation_sectorielle": 73.13,
+            "valorisation_sectorielle": 75.0,
             "solidite": 100
           },
           "comparaison_sectorielle": {
-            "nb_societes": 9,
-            "per_percentile": 61.1,
+            "nb_societes": 10,
+            "per_percentile": 65.0,
             "roic_percentile": 75.0,
-            "fcf_yield_percentile": 83.3
+            "fcf_yield_percentile": 85.0
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 4,
@@ -1911,21 +1915,21 @@
           "date_seance": "2026-12-04",
           "secteur": "Consumer Defensive",
           "score_v83": 70.0,
-          "score_global_v86_100": 64.28,
-          "score_fondamental_prudent_100": 28.39,
+          "score_global_v86_100": 64.02,
+          "score_fondamental_prudent_100": 27.83,
           "score_technique_100": 90.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 35.0,
             "qualite_pluriannuelle": 40.0,
-            "valorisation_sectorielle": 19.43,
+            "valorisation_sectorielle": 16.63,
             "solidite": 10
           },
           "comparaison_sectorielle": {
-            "nb_societes": 6,
-            "per_percentile": 25.0,
-            "roic_percentile": 8.3,
-            "fcf_yield_percentile": 25.0
+            "nb_societes": 7,
+            "per_percentile": 21.4,
+            "roic_percentile": 7.1,
+            "fcf_yield_percentile": 21.4
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 5,
@@ -2060,21 +2064,21 @@
           "date_seance": "2026-12-04",
           "secteur": "Industrials",
           "score_v83": 88.66,
-          "score_global_v86_100": 85.73,
-          "score_fondamental_prudent_100": 91.26,
+          "score_global_v86_100": 85.3,
+          "score_fondamental_prudent_100": 90.32,
           "score_technique_100": 80.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 100.0,
             "qualite_pluriannuelle": 100.0,
-            "valorisation_sectorielle": 56.3,
+            "valorisation_sectorielle": 51.6,
             "solidite": 100
           },
           "comparaison_sectorielle": {
-            "nb_societes": 27,
-            "per_percentile": 27.8,
-            "roic_percentile": 73.8,
-            "fcf_yield_percentile": 67.3
+            "nb_societes": 29,
+            "per_percentile": 22.4,
+            "roic_percentile": 75.0,
+            "fcf_yield_percentile": 57.4
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 4,
@@ -2192,10 +2196,10 @@
             "prix_signal_non_executable": 260.3,
             "support_candidat": 238.228,
             "invalidation_justification": "Sous support/moyenne mobile candidate avec marge de volatilite; confirmation graphique requise",
-            "stop_invalidation_candidat": 236.9585,
+            "stop_invalidation_candidat": 236.9528,
             "resistance_cible": 263.3,
             "objectif_justification": "Premiere resistance historique (20/55 seances) au-dessus du cours",
-            "atr14": 6.3475,
+            "atr14": 6.3761,
             "ratio_gain_risque_net_estime": -0.01,
             "quantite_theorique_max": 0,
             "risque_total_eur_estime": 0.0,
@@ -2225,21 +2229,21 @@
           "date_seance": "2026-12-04",
           "secteur": "Healthcare",
           "score_v83": 86.0,
-          "score_global_v86_100": 75.19,
-          "score_fondamental_prudent_100": 52.64,
+          "score_global_v86_100": 74.74,
+          "score_fondamental_prudent_100": 51.65,
           "score_technique_100": 90.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 75.0,
             "qualite_pluriannuelle": 60.0,
-            "valorisation_sectorielle": 50.7,
+            "valorisation_sectorielle": 45.77,
             "solidite": 10
           },
           "comparaison_sectorielle": {
-            "nb_societes": 11,
-            "per_percentile": 43.8,
-            "roic_percentile": 58.3,
-            "fcf_yield_percentile": 50.0
+            "nb_societes": 13,
+            "per_percentile": 45.0,
+            "roic_percentile": 50.0,
+            "fcf_yield_percentile": 42.3
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 5,
@@ -2372,21 +2376,21 @@
           "date_seance": "2026-12-04",
           "secteur": "Consumer Defensive",
           "score_v83": 70.66,
-          "score_global_v86_100": 74.63,
-          "score_fondamental_prudent_100": 66.61,
+          "score_global_v86_100": 74.67,
+          "score_fondamental_prudent_100": 66.69,
           "score_technique_100": 80.0,
           "couverture_score_pct": 100.0,
           "composantes_fondamentales": {
             "qualite_actuelle": 55.0,
             "qualite_pluriannuelle": 80.0,
-            "valorisation_sectorielle": 30.53,
+            "valorisation_sectorielle": 30.93,
             "solidite": 100
           },
           "comparaison_sectorielle": {
-            "nb_societes": 6,
-            "per_percentile": 8.3,
-            "roic_percentile": 75.0,
-            "fcf_yield_percentile": 8.3
+            "nb_societes": 7,
+            "per_percentile": 7.1,
+            "roic_percentile": 78.6,
+            "fcf_yield_percentile": 7.1
           },
           "indicateurs_pluriannuels": {
             "exercices_disponibles": 5,

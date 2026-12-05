@@ -1,7 +1,7 @@
 {
   "schema_version": "5.0",
-  "genere_utc": "2026-12-04T18:09:39.828504+00:00",
-  "source_v4": "2026-12-04T18:09:39.820774+00:00",
+  "genere_utc": "2026-12-05T16:07:12.471569+00:00",
+  "source_v4": "2026-12-05T16:07:12.462632+00:00",
   "titres_analyses": 120,
   "hypotheses": {
     "version": "5.0",
@@ -47,6 +47,34 @@
           "quantite_theorique_max": 4,
           "risque_theorique_total_eur": 18.37,
           "capital_estime_frais_achat_inclus_eur": 484.89,
+          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+        }
+      },
+      {
+        "ticker": "AMUN.PA",
+        "date_seance": "2026-12-04",
+        "score_exploratoire_100": 90,
+        "configurations": [
+          "TENDANCE"
+        ],
+        "qualite_v4": "A_VERIFIER",
+        "validation_independante": false,
+        "eligible_pour_achat": false,
+        "verdict": "A_ETUDIER",
+        "blocages": [
+          "CAPITAL_DISPONIBLE_INCONNU",
+          "ELIGIBILITE_PEA_NON_VERIFIEE",
+          "PAS_DE_SECONDE_SOURCE",
+          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+          "RISQUE_CUMULE_INCONNU"
+        ],
+        "exemple_risque": {
+          "prix_entree_hypothetique": 98.5,
+          "stop_hypothetique": 95.7642,
+          "risque_par_action_frais_inclus": 3.4158,
+          "quantite_theorique_max": 5,
+          "risque_theorique_total_eur": 17.08,
+          "capital_estime_frais_achat_inclus_eur": 494.22,
           "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
         }
       },
@@ -128,10 +156,10 @@
         ],
         "exemple_risque": {
           "prix_entree_hypothetique": 200.85,
-          "stop_hypothetique": 192.3171,
-          "risque_par_action_frais_inclus": 9.909,
+          "stop_hypothetique": 192.3011,
+          "risque_par_action_frais_inclus": 9.925,
           "quantite_theorique_max": 2,
-          "risque_theorique_total_eur": 19.82,
+          "risque_theorique_total_eur": 19.85,
           "capital_estime_frais_achat_inclus_eur": 403.11,
           "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
         }
@@ -467,10 +495,10 @@
       ],
       "exemple_risque": {
         "prix_entree_hypothetique": 200.85,
-        "stop_hypothetique": 192.3171,
-        "risque_par_action_frais_inclus": 9.909,
+        "stop_hypothetique": 192.3011,
+        "risque_par_action_frais_inclus": 9.925,
         "quantite_theorique_max": 2,
-        "risque_theorique_total_eur": 19.82,
+        "risque_theorique_total_eur": 19.85,
         "capital_estime_frais_achat_inclus_eur": 403.11,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
@@ -537,26 +565,23 @@
       "configurations": [
         "TENDANCE"
       ],
-      "qualite_v4": "REJETE",
+      "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
       "verdict": "A_ETUDIER",
       "blocages": [
-        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "QUALITE_REJETEE",
-        "RISQUE_CUMULE_INCONNU",
-        "STATUT_SOURCE_INATTENDU"
+        "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
         "prix_entree_hypothetique": 98.5,
-        "stop_hypothetique": 95.7856,
-        "risque_par_action_frais_inclus": 3.3944,
+        "stop_hypothetique": 95.7642,
+        "risque_par_action_frais_inclus": 3.4158,
         "quantite_theorique_max": 5,
-        "risque_theorique_total_eur": 16.97,
+        "risque_theorique_total_eur": 17.08,
         "capital_estime_frais_achat_inclus_eur": 494.22,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
@@ -766,19 +791,16 @@
       "date_seance": "2026-12-04",
       "score_exploratoire_100": 80,
       "configurations": [],
-      "qualite_v4": "REJETE",
+      "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
       "verdict": "SURVEILLANCE",
       "blocages": [
-        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "QUALITE_REJETEE",
-        "RISQUE_CUMULE_INCONNU",
-        "STATUT_SOURCE_INATTENDU"
+        "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": null
     },
@@ -1261,19 +1283,16 @@
       "date_seance": "2026-12-04",
       "score_exploratoire_100": 90,
       "configurations": [],
-      "qualite_v4": "REJETE",
+      "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
       "verdict": "SURVEILLANCE",
       "blocages": [
-        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "QUALITE_REJETEE",
-        "RISQUE_CUMULE_INCONNU",
-        "STATUT_SOURCE_INATTENDU"
+        "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": null
     },
@@ -1624,10 +1643,10 @@
       ],
       "exemple_risque": {
         "prix_entree_hypothetique": 396.65,
-        "stop_hypothetique": 381.8879,
-        "risque_par_action_frais_inclus": 17.487,
+        "stop_hypothetique": 381.8691,
+        "risque_par_action_frais_inclus": 17.5057,
         "quantite_theorique_max": 1,
-        "risque_theorique_total_eur": 17.49,
+        "risque_theorique_total_eur": 17.51,
         "capital_estime_frais_achat_inclus_eur": 398.04,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
@@ -2181,19 +2200,16 @@
       "date_seance": "2026-12-04",
       "score_exploratoire_100": 90,
       "configurations": [],
-      "qualite_v4": "REJETE",
+      "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
       "verdict": "SURVEILLANCE",
       "blocages": [
-        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "QUALITE_REJETEE",
-        "RISQUE_CUMULE_INCONNU",
-        "STATUT_SOURCE_INATTENDU"
+        "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": null
     },
