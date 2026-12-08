@@ -39,3 +39,6 @@ Source: Veille-Bourse-9.2(1).zip, commit 85ef30e8f6ba3d11dc722b604701a79127ca456
 - Backtest historique de base exécuté: 109 titres, 13 erreurs; autres moteurs conservés mais non validés en exécution complète. Pas de validation de non-régression des backtests.
 - Pas de test réseau Yahoo, collecte financière réelle, ni exécution GitHub. Pas de certification de performance temporelle.
 - Limites: tests V83 historiques hors suite non migrés; univers CAC All-Tradable complet non vérifié; consolidation des configurations et moteurs de backtest inachevée. Version pilote, non stable.
+
+## V12.0 pilote
+Voir [V12_INSTALLATION.md](V12_INSTALLATION.md).

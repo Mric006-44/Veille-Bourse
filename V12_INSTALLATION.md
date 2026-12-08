@@ -1,0 +1,20 @@
+# V12.0 pilote — installation
+
+Créer une branche V12.0 depuis V10.4 sur GitHub, sans changer la branche par défaut. Décompresser l'archive. Copier les dossiers src, tests, config, .github et les fichiers racine en conservant leurs chemins. Ne pas écraser data si la branche contient des données plus récentes. Sur GitHub web, ouvrir chaque dossier correspondant avant Upload files; les fichiers cachés .github et .gitignore doivent être conservés. Aucun terminal nécessaire pour les runs. Le ZIP complet contient les données de l'archive source du 8 décembre, sans transactions fictives.
+
+Actions > Veille Bourse - production > Run workflow > V12.0. Premier run sans options, puis relance identique, puis refresh, annual et backtests séparément. Vérifier les rapports, les 49 tests, les 4 portefeuilles et l'absence de doublons. Ne pas basculer avant recette. Les rapports existants restent compatibles. Ajouter aux veilles la lecture de data/reports/forward_test.json, fundamental_analysis.json, financial_calendar.json. Ne pas interpréter les simulations comme des achats.
+
+## Simulation
+Premier run réel initialise quatre portefeuilles à 2000 EUR. Aucun rejeu des anciens signaux. Les trois stratégies prennent les conformes de leur propre classement, avec stop et résistance V10.4, R/R >=2, France/EUR comme proxy non certifié PEA, liquidité et absence d'anomalies. TTF inconnue simulée au taux plein; liste indicative pour les exemptions. Entrée à l'ouverture de la première séance suivant l'enregistrement, uniquement si prix avec slippage <= prix signal et ratio toujours >=2. Ordre annulé sinon. Stops fixes, objectifs fixes, échéance 60 séances ou six mois, et échéance de réexamen pour décision ChatGPT. Aucun stop suiveur automatisé. Frais et slippage, risque cumulé, capital engagé, limites sectorielles. Les dividendes ne sont pas crédités; le benchmark CAC40 est hors dividendes. Données manquantes sur position ouverte ou changement important du facteur d'ajustement bloquent la publication et nécessitent examen manuel. La TTF doit être actualisée pour 2027; nouvelles entrées bloquées si année non concordante.
+
+## Décisions ChatGPT
+Le portefeuille ChatGPT reste vide tant qu'une décision documentée n'est pas ajoutée dans data/decisions/<id>.json. Exemple de structure (valeurs fictives, ne pas importer): voir examples/decision.json.example. L'enregistrement doit être contemporain, session courante, preuve, PEA et TTF vérifiées, ISIN FR, niveaux, liquidité, échéance. Le fichier est une déclaration humaine, non une vérification automatique. Ne jamais publier de données privées. Les décisions de surveillance/rejet sont conservées dans leurs fichiers mais ne déclenchent pas de simulation. Aucun connecteur d'écriture automatique depuis ChatGPT n'est installé.
+
+## Registre réel
+Local uniquement, hors dépôt. `PYTHONPATH=src python src/transaction_registry.py /chemin/prive/journal.json /chemin/prive/evenement.json` ajoute une transaction confirmée, avec id unique, side BUY/SELL, ticker, isin, qty, price, fee, tax, executed_utc (ISO avec fuseau), confirmed=true et evidence. Ne jamais ajouter ce journal à GitHub. Pas de connexion Fortuneo, pas de rapprochement automatique ni de calcul PRU complet dans cette version.
+
+## Fondamentaux
+Historique prospectif des ratios et BPA, médianes sectorielles (au moins 3 autres sociétés), croissance EBITDA annuelle si disponible, dette nette/EBITDA, ROIC, dates de collecte. Les estimations de calendrier Yahoo apparaissent après refresh si disponibles. Pas de certification officielle, pas de véritable historique cinq ans des multiples, pas de comparaison à horizon de consensus constant, pas de collecte automatique dirigeants/positions vendeuses. Les scores existants ne sont pas modifiés volontairement.
+
+## Recette locale
+49 tests réussis, dont 41 hérités. Intégration sur copie avec cache de la séance du 8 décembre, sans téléchargement ni publication GitHub. Pas de données de test dans l'archive. Les nouveaux modules ne sont pas encore validés en production. Le workflow automatique et les nouvelles collectes Yahoo restent à tester.
