@@ -2,7 +2,7 @@
 import json, math, hashlib, subprocess
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-VERSION='10.4.0'
+VERSION='12.0.0'
 def load(name): return json.loads((ROOT/'config'/name).read_text(encoding='utf-8'))
 MAP={'initial_capital_eur':'capital_eur','max_risk_per_position_eur':'risque_par_position_eur','max_open_risk_eur':'risque_cumule_eur','fee_pct_per_side':'frais_pct_par_ordre','slippage_pct_per_side':'slippage_pct_par_cote','stop_atr_multiple':'stop_atr_min_multiple','min_turnover_eur':'liquidite_min_eur','max_positions':'positions_max'}
 def portfolio_config():

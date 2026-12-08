@@ -49,7 +49,14 @@ def run(offline=False,refresh=False,annual=False,as_of=None, *, now=None):
   payload=build_payload(read('rapport_chatgpt_tactical_rules'),read('valuation_report'),read('rapport_chatgpt_risk_rules'),session)
   write('rapport_tactique',{'schema_version':VERSION,'offline_replay':offline,**payload})
   write('rapport_patrimonial',{'schema_version':VERSION,'session':session,'offline_replay':offline,'indicateurs':patr,'erreurs':errors,'positions_non_reconfirmees':True})
-  if not offline:signals.archive(D/'signals',session,{**payload,'provenance':provenance()})
+  if not offline:
+   import forward_test,fundamental_analysis
+   recorded=datetime.now(timezone.utc).isoformat()
+   sid=signals.archive(D/'signals',session,{**payload,'provenance':provenance()},now=recorded)
+   fund=read('fundamentals')['fiches']; annuals=read('annual_accounts')['fiches']
+   state,forward=forward_test.run(D,session,payload,tech['indicateurs'],read('strategy_report')['univers'],fund,sid,recorded)
+   fa=fundamental_analysis.build(D,session,tech['indicateurs'],fund,annuals,read('fundamental_analysis') if (D/'fundamental_analysis.json').exists() else {})
+   write('forward_state',state);write('forward_test',forward);write('fundamental_analysis',fa);write('financial_calendar',fundamental_analysis.calendar(D,session))
   write('status',{'version':VERSION,'status':'DEGRADED' if errors or coverage<1 else 'SUCCESS','offline_replay':offline,'session':session,'coverage':coverage,'errors':errors,'missing_tickers':tech.get('erreurs',{}),'cache':cache.stats})
  except Exception as e:
   for p in D.glob('*.json'):

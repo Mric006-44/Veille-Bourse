@@ -14,6 +14,7 @@ INCOME={
   'revenue':['Total Revenue','Operating Revenue'],
   'gross_profit':['Gross Profit'],
   'ebit':['EBIT','Operating Income'],
+  'ebitda':['EBITDA','Normalized EBITDA'],
   'net_income':['Net Income','Net Income Common Stockholders'],
   'tax_provision':['Tax Provision'],
   'pretax_income':['Pretax Income']}

@@ -35,5 +35,10 @@ def main():
         write(target,value)
     write('market.json',{'session':status.get('session'),'indicators':read('indicateurs.json'),'quality':read('fiabilisation.json'),'screening':read('screening.json')})
     write('backtest.json',{'note':'Historical exploratory results; not a new backtest unless explicitly run.','base':read('backtest.json'),'portfolio':read('portefeuille_backtest.json'),'robustness':read('robustesse.json'),'strategies':read('strategy_backtest.json'),'tactical':read('tactical_backtest.json')})
+    for name in ('forward_test','fundamental_analysis','financial_calendar'):
+        value=read(name+'.json')
+        if value is not None:
+            if value.get('session')!=status.get('session'):raise ValueError('Stale '+name)
+            write(name+'.json',value)
     write('status.json',status)
 if __name__=='__main__': main()

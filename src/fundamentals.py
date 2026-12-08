@@ -11,7 +11,7 @@ FIELDS={
  'rentabilite':['profitMargins','operatingMargins','grossMargins','returnOnEquity','returnOnAssets'],
  'solidite':['ebitda','totalDebt','totalCash','debtToEquity','currentRatio','quickRatio','freeCashflow','operatingCashflow'],
  'actionnaire':['dividendYield','dividendRate','payoutRatio'],
- 'estimations':['targetMeanPrice','targetLowPrice','targetHighPrice','numberOfAnalystOpinions','recommendationMean']}
+ 'estimations':['targetMeanPrice','targetLowPrice','targetHighPrice','numberOfAnalystOpinions','recommendationMean','earningsTimestamp','earningsTimestampStart','earningsTimestampEnd']}
 INDUSTRY_FINANCIAL=('Financial Services','Financials')
 def clean(v):
  if isinstance(v,bool): return v
