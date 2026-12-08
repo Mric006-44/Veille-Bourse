@@ -1,0 +1,128 @@
+{
+  "session": "2026-12-08",
+  "start_session": "2026-12-08",
+  "simulation_only": true,
+  "benchmark_cac40_price_only": [
+    {
+      "session": "2026-12-08",
+      "value": 2000.0
+    }
+  ],
+  "benchmark_cash": 2000,
+  "portfolios": {
+    "croissance_momentum": {
+      "cash": 2000.0,
+      "equity": 2000.0,
+      "return_pct": 0.0,
+      "drawdown_pct": 0,
+      "closed_trades": 0,
+      "win_rate_pct": null,
+      "profit_factor": null,
+      "fees": 0,
+      "taxes": 0,
+      "positions": {},
+      "transactions": [],
+      "pending": [],
+      "rejections": [],
+      "equity_history": [
+        {
+          "session": "2026-12-08",
+          "value": 2000.0
+        }
+      ]
+    },
+    "value_rebond": {
+      "cash": 2000.0,
+      "equity": 2000.0,
+      "return_pct": 0.0,
+      "drawdown_pct": 0,
+      "closed_trades": 0,
+      "win_rate_pct": null,
+      "profit_factor": null,
+      "fees": 0,
+      "taxes": 0,
+      "positions": {},
+      "transactions": [],
+      "pending": [
+        {
+          "ticker": "DSY.PA",
+          "sector": "Technology",
+          "price": 23.61,
+          "stop": 22.6226,
+          "target": 26.12,
+          "tax": 0.004,
+          "session": "2026-12-08",
+          "recorded_utc": "2026-12-08T20:49:33.168274+00:00",
+          "signal_id": "689e707cff912e0a4883c440120dd4d45531ee1ca92d886012a09dfd3b169df6",
+          "eligibility": "FRANCE_EUR_PROXY_NON_VERIFIE_PEA"
+        },
+        {
+          "ticker": "TRI.PA",
+          "sector": "Consumer Cyclical",
+          "price": 128.6,
+          "stop": 124.1923,
+          "target": 137.8,
+          "tax": 0.004,
+          "session": "2026-12-08",
+          "recorded_utc": "2026-12-08T20:49:33.168274+00:00",
+          "signal_id": "689e707cff912e0a4883c440120dd4d45531ee1ca92d886012a09dfd3b169df6",
+          "eligibility": "FRANCE_EUR_PROXY_NON_VERIFIE_PEA"
+        }
+      ],
+      "rejections": [],
+      "equity_history": [
+        {
+          "session": "2026-12-08",
+          "value": 2000.0
+        }
+      ]
+    },
+    "cassure": {
+      "cash": 2000.0,
+      "equity": 2000.0,
+      "return_pct": 0.0,
+      "drawdown_pct": 0,
+      "closed_trades": 0,
+      "win_rate_pct": null,
+      "profit_factor": null,
+      "fees": 0,
+      "taxes": 0,
+      "positions": {},
+      "transactions": [],
+      "pending": [],
+      "rejections": [],
+      "equity_history": [
+        {
+          "session": "2026-12-08",
+          "value": 2000.0
+        }
+      ]
+    },
+    "chatgpt": {
+      "cash": 2000.0,
+      "equity": 2000.0,
+      "return_pct": 0.0,
+      "drawdown_pct": 0,
+      "closed_trades": 0,
+      "win_rate_pct": null,
+      "profit_factor": null,
+      "fees": 0,
+      "taxes": 0,
+      "positions": {},
+      "transactions": [],
+      "pending": [],
+      "rejections": [],
+      "equity_history": [
+        {
+          "session": "2026-12-08",
+          "value": 2000.0
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "OHLC journalier, dividendes non credites; operations sur titres suspendent la simulation",
+    "PEA non certifie pour portefeuilles algorithmiques",
+    "ChatGPT uniquement decisions explicites documentees"
+  ]
+}
