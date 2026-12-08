@@ -90,7 +90,8 @@ def plan(ticker,tech,old,score,annual,cfg,tax,today=None):
     return result
 
 def generate():
-    cfg=json.loads((CONF/'risk_rules.json').read_text());tax=json.loads((CONF/'transaction_tax.json').read_text())
+    from v103_support import risk_config
+    cfg=risk_config();tax=json.loads((CONF/'transaction_tax.json').read_text())
     if any(cfg[k]!=v for k,v in {'capital_eur':2000,'risque_par_position_eur':20,'risque_cumule_eur':60,
        'positions_max':3,'positions_par_secteur_max':2,'liquidite_min_eur':1000000,
        'frais_pct_par_ordre':0.35,'ratio_gain_risque_brut_min':2}.items()):raise ValueError('REGLE_RISQUE_MODIFIEE')

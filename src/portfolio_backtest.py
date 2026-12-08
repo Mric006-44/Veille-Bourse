@@ -180,7 +180,8 @@ def evaluate(data, cfg, benchmark=None):
 
 
 def main():
-    cfg=json.loads(CONFIG.read_text(encoding='utf-8'))
+    from v103_support import portfolio_config
+    cfg=portfolio_config()
     watch=json.loads(WATCH.read_text(encoding='utf-8'))
     tickers=sorted(set(sum((watch.get(k,[]) for k in ('cac40_indicatif','actions_supplementaires','etf')),[])))
     loaded, failures = {}, {}

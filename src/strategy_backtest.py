@@ -89,7 +89,8 @@ def summarize(trades, min_count):
         'statut':'EXPLORATOIRE' if len(x)>=min_count else 'ECHANTILLON_INSUFFISANT'}
 
 def run():
-    cfg=json.loads((CONF/'risk_rules.json').read_text()); tax=json.loads((CONF/'transaction_tax.json').read_text())
+    from v103_support import risk_config
+    cfg=risk_config(); tax=json.loads((CONF/'transaction_tax.json').read_text())
     watch=json.loads((CONF/'watchlist.json').read_text()); names=sorted(set(sum((watch.get(k,[]) for k in ('cac40_indicatif','actions_supplementaires')),[])))
     findings={};errors={};all_trades={s:[] for s in cfg['backtest']['strategies']}
     for ticker in names:

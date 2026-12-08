@@ -9,7 +9,7 @@ FIELDS={
  'valorisation':['trailingPE','forwardPE','priceToBook','enterpriseToEbitda','enterpriseToRevenue','trailingEps','forwardEps','priceToSalesTrailing12Months'],
  'croissance':['revenueGrowth','earningsGrowth','earningsQuarterlyGrowth'],
  'rentabilite':['profitMargins','operatingMargins','grossMargins','returnOnEquity','returnOnAssets'],
- 'solidite':['totalDebt','totalCash','debtToEquity','currentRatio','quickRatio','freeCashflow','operatingCashflow'],
+ 'solidite':['ebitda','totalDebt','totalCash','debtToEquity','currentRatio','quickRatio','freeCashflow','operatingCashflow'],
  'actionnaire':['dividendYield','dividendRate','payoutRatio'],
  'estimations':['targetMeanPrice','targetLowPrice','targetHighPrice','numberOfAnalystOpinions','recommendationMean']}
 INDUSTRY_FINANCIAL=('Financial Services','Financials')

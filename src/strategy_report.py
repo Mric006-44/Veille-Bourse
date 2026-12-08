@@ -167,6 +167,11 @@ def make_report(v4,v73,v8,cfg,history_dir=DATA/'historique'):
         tech=enriched_technical(ticker,raw,history_dir)
         original=fiches.get(ticker)
         fund=enrich_fundamental(original)
+        from v103_support import daily_metrics
+        daily=daily_metrics(original,raw.get('close'),raw.get('date_seance'))
+        fund['valorisation_quotidienne']=daily
+        for key in ('per_previsionnel','fcf_yield_pct','ev_ebitda'):
+            fund[key]=daily[key]
         fin=((original or {}).get('donnees') or {}).get('identite',{}).get('sector') in ('Financial Services','Financials')
         fscore,coverage=fundamental_score(fund,fin)
         strategies={}

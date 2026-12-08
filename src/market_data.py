@@ -65,13 +65,14 @@ def closed_rows(frame, expected):
 
 
 class Cache:
-    def __init__(self, original_download, config=None, directory=None, now=None):
+    def __init__(self, original_download, config=None, directory=None, now=None, offline=False):
         self.original_download = original_download
         self.cfg = config if config is not None else json.loads(CONFIG.read_text(encoding='utf-8'))
         self.directory = Path(directory) if directory else CACHE
         self.now = now or datetime.now(ZoneInfo('Europe/Paris'))
         self.stats = {'full': 0, 'incremental': 0, 'fallback': 0, 'unchanged': 0, 'errors': {}}
         self._memory = {}
+        self.offline = offline
 
     def path(self, ticker):
         if not ticker or any(x in ticker for x in ('/', '\\', '..')):
@@ -98,15 +99,18 @@ class Cache:
                 df = normalize(closed_rows(self.original_download(ticker,start=start.date().isoformat(),end=(expected+pd.Timedelta(days=1)).date().isoformat(),interval='1d',auto_adjust=False,progress=False,threads=False),expected))
                 if df.index[-1]!=expected: raise ValueError('SEANCE_MANQUANTE')
                 return df
-            except (ValueError,TypeError): raise
+            except TypeError: raise
+            except ValueError as exc:
+                if attempt==2 or str(exc) not in ('SEANCE_MANQUANTE','HISTORIQUE_VIDE','VALEUR_MANQUANTE'):raise
+                time.sleep(2**attempt)
             except Exception:
                 if attempt==2: raise
                 time.sleep(2**attempt)
 
     def monthly_full(self):
-        # First Saturday of each month (workflow Saturday 08:00 Europe/Paris).
+        # First Saturday of each month; never force a remote fetch in offline replay.
         d = self.now.date()
-        return d.weekday() == 5 and d.day <= 7 and self.cfg['verification_complete_mensuelle']
+        return not self.offline and d.weekday() == 5 and d.day <= 7 and self.cfg['verification_complete_mensuelle']
 
     def _save(self, ticker, df, old):
         self.directory.mkdir(parents=True, exist_ok=True)
@@ -128,6 +132,8 @@ class Cache:
                 self.stats['unchanged']+=1
                 self._memory[ticker]=old
                 return old.copy()
+            if self.offline:
+                raise ValueError('CACHE_HORS_LIGNE_INSUFFISANT')
             if old is None or self.monthly_full():
                 df = self.remote(ticker)
                 self.stats['full'] += 1

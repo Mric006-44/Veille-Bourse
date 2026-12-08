@@ -95,7 +95,8 @@ def aggregate(trades):
 
 
 def main():
-    cfg=json.loads(CONF.read_text(encoding='utf-8'))
+    from v103_support import base_backtest_config
+    cfg=base_backtest_config()
     watch=json.loads(WATCH.read_text(encoding='utf-8'))
     names=sorted(set(sum((watch.get(k,[]) for k in ('cac40_indicatif','actions_supplementaires','etf')),[])))
     out={'schema_version':'6.0','generated_utc':datetime.now(timezone.utc).isoformat(),
