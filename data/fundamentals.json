@@ -1,8 +1,8 @@
 {
   "schema_version": "8.0",
-  "genere_utc": "2026-12-05T16:07:41.257386+00:00",
-  "univers_configure": 114,
-  "fiches_disponibles": 114,
+  "genere_utc": "2026-12-08T19:53:02.404747+00:00",
+  "univers_configure": 111,
+  "fiches_disponibles": 111,
   "erreurs": {},
   "fiches": {
     "AC.PA": {
@@ -17,18 +17,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 11108330496,
+          "marketCap": 11323916288,
           "sharesOutstanding": 226932177
         },
         "valorisation": {
-          "trailingPE": 42.9386,
-          "forwardPE": 18.458117,
-          "priceToBook": 3.7414966,
-          "enterpriseToEbitda": 14.879,
-          "enterpriseToRevenue": 2.718,
+          "trailingPE": 43.77193,
+          "forwardPE": 18.816343,
+          "priceToBook": 3.81411,
+          "enterpriseToEbitda": 14.976,
+          "enterpriseToRevenue": 2.736,
           "trailingEps": 1.14,
           "forwardEps": 2.65195,
-          "priceToSalesTrailing12Months": 1.9646852
+          "priceToSalesTrailing12Months": 2.002815
         },
         "croissance": {
           "revenueGrowth": 0.005,
@@ -43,6 +43,7 @@
           "returnOnAssets": 0.04609
         },
         "solidite": {
+          "ebitda": 1033000000,
           "totalDebt": 4776999936,
           "totalCash": 1236000000,
           "debtToEquity": 106.677,
@@ -78,88 +79,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:13.960715+00:00",
-      "periode_comptable": "NON_CERTIFIEE",
-      "date_publication_financiere": "NON_DISPONIBLE",
-      "valide_par_document_primaire": false,
-      "achat_autorise": false
-    },
-    "AI.PA": {
-      "ticker": "AI.PA",
-      "donnees": {
-        "identite": {
-          "longName": "L'Air Liquide S.A.",
-          "shortName": "AIR LIQUIDE",
-          "sector": "Basic Materials",
-          "industry": "Specialty Chemicals",
-          "country": "France",
-          "currency": "EUR",
-          "financialCurrency": "EUR",
-          "quoteType": "EQUITY",
-          "marketCap": 123562164224,
-          "sharesOutstanding": 636065923
-        },
-        "valorisation": {
-          "trailingPE": 35.0018,
-          "forwardPE": 26.985239,
-          "priceToBook": 4.6626506,
-          "enterpriseToEbitda": 18.307,
-          "enterpriseToRevenue": 5.161,
-          "trailingEps": 5.55,
-          "forwardEps": 7.19875,
-          "priceToSalesTrailing12Months": 4.5686097
-        },
-        "croissance": {
-          "revenueGrowth": 0.008,
-          "earningsGrowth": 0.007,
-          "earningsQuarterlyGrowth": 0.012
-        },
-        "rentabilite": {
-          "profitMargins": 0.13087,
-          "operatingMargins": 0.19676,
-          "grossMargins": 0.64595,
-          "returnOnEquity": 0.13967,
-          "returnOnAssets": 0.06298
-        },
-        "solidite": {
-          "totalDebt": 17258899456,
-          "totalCash": 2061200000,
-          "debtToEquity": 63.307,
-          "currentRatio": 0.875,
-          "quickRatio": 0.585,
-          "freeCashflow": 243312496,
-          "operatingCashflow": 5495900160
-        },
-        "actionnaire": {
-          "dividendYield": 1.73,
-          "dividendRate": 3.36,
-          "payoutRatio": 0.6053
-        },
-        "estimations": {
-          "targetMeanPrice": 204.325,
-          "targetLowPrice": 172.0,
-          "targetHighPrice": 227.0,
-          "numberOfAnalystOpinions": 20,
-          "recommendationMean": 1.45
-        }
-      },
-      "evaluation": {
-        "score_observe_sur_indicateurs_disponibles_100": 80.0,
-        "couverture_score_pct": 100.0,
-        "criteres_positifs": [
-          "CROISSANCE_CA_POSITIVE",
-          "CROISSANCE_BPA_POSITIVE",
-          "ROE_SUP_10",
-          "MARGE_OPERATIONNELLE_SUP_10",
-          "MARGE_NETTE_POSITIVE",
-          "FCF_POSITIF"
-        ],
-        "criteres_non_evaluables": [],
-        "comparable_avec_secteur_financier": true,
-        "decision": "EXPLORATOIRE_NON_VALIDE"
-      },
-      "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:14.183038+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:42.282591+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -177,18 +97,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 158499012608,
+          "marketCap": 155287207936,
           "sharesOutstanding": 789141199
         },
         "valorisation": {
-          "trailingPE": 25.75,
-          "forwardPE": 23.339834,
-          "priceToBook": 5.9270515,
-          "enterpriseToEbitda": 17.892,
-          "enterpriseToRevenue": 2.095,
+          "trailingPE": 25.228205,
+          "forwardPE": 22.968702,
+          "priceToBook": 5.8069463,
+          "enterpriseToEbitda": 17.682,
+          "enterpriseToRevenue": 2.07,
           "trailingEps": 7.8,
-          "forwardEps": 8.60546,
-          "priceToSalesTrailing12Months": 2.0683947
+          "forwardEps": 8.56731,
+          "priceToSalesTrailing12Months": 2.026481
         },
         "croissance": {
           "revenueGrowth": -0.02,
@@ -203,6 +123,7 @@
           "returnOnAssets": 0.03112
         },
         "solidite": {
+          "ebitda": 8970999808,
           "totalDebt": 13825999872,
           "totalCash": 11900999680,
           "debtToEquity": 51.538,
@@ -217,7 +138,7 @@
           "payoutRatio": 0.4103
         },
         "estimations": {
-          "targetMeanPrice": 232.04167,
+          "targetMeanPrice": 232.625,
           "targetLowPrice": 186.0,
           "targetHighPrice": 290.0,
           "numberOfAnalystOpinions": 24,
@@ -238,7 +159,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:14.414510+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:42.446546+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -256,18 +177,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 4308837888,
+          "marketCap": 4161724928,
           "sharesOutstanding": 462619478
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 6.683458,
-          "priceToBook": 0.47769004,
-          "enterpriseToEbitda": 40.094,
-          "enterpriseToRevenue": 0.326,
+          "forwardPE": 6.455271,
+          "priceToBook": 0.4613807,
+          "enterpriseToEbitda": 39.783,
+          "enterpriseToRevenue": 0.323,
           "trailingEps": -1.94,
           "forwardEps": 1.39359,
-          "priceToSalesTrailing12Months": 0.22162524
+          "priceToSalesTrailing12Months": 0.21405847
         },
         "croissance": {
           "revenueGrowth": 0.03,
@@ -282,6 +203,7 @@
           "returnOnAssets": -0.00508
         },
         "solidite": {
+          "ebitda": 158000000,
           "totalDebt": 3505999872,
           "totalCash": 1624999936,
           "debtToEquity": 33.029,
@@ -319,7 +241,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:14.644567+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:42.605843+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -337,18 +259,18 @@
           "currency": "EUR",
           "financialCurrency": "USD",
           "quoteType": "EQUITY",
-          "marketCap": 42619674624,
+          "marketCap": 42890371072,
           "sharesOutstanding": 751935008
         },
         "valorisation": {
-          "trailingPE": 48.0339,
-          "forwardPE": 8.853909,
-          "priceToBook": 0.88590693,
-          "enterpriseToEbitda": 11.023,
-          "enterpriseToRevenue": 0.864,
+          "trailingPE": 48.338985,
+          "forwardPE": 8.910143,
+          "priceToBook": 0.89153373,
+          "enterpriseToEbitda": 11.074,
+          "enterpriseToRevenue": 0.868,
           "trailingEps": 1.18,
           "forwardEps": 6.401693,
-          "priceToSalesTrailing12Months": 0.66954166
+          "priceToSalesTrailing12Months": 0.67379427
         },
         "croissance": {
           "revenueGrowth": 0.052,
@@ -363,6 +285,7 @@
           "returnOnAssets": 0.01306
         },
         "solidite": {
+          "ebitda": 4988000256,
           "totalDebt": 13564999680,
           "totalCash": 3191000064,
           "debtToEquity": 24.201,
@@ -377,9 +300,9 @@
           "payoutRatio": 0.52889997
         },
         "estimations": {
-          "targetMeanPrice": 70.94694,
-          "targetLowPrice": 55.957115,
-          "targetHighPrice": 82.46423,
+          "targetMeanPrice": 70.70107,
+          "targetLowPrice": 55.7632,
+          "targetHighPrice": 82.17846,
           "numberOfAnalystOpinions": 14,
           "recommendationMean": 1.57143
         }
@@ -399,7 +322,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:14.872896+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:42.819867+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -417,18 +340,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 93860749312,
-          "sharesOutstanding": 2023296997
+          "marketCap": 99475603456,
+          "sharesOutstanding": 2091141537
         },
         "valorisation": {
-          "trailingPE": 12.403743,
-          "forwardPE": 10.340922,
-          "priceToBook": 2.0999503,
+          "trailingPE": 12.719252,
+          "forwardPE": 10.603959,
+          "priceToBook": 2.1533656,
           "enterpriseToEbitda": null,
-          "enterpriseToRevenue": 0.636,
+          "enterpriseToRevenue": 0.652,
           "trailingEps": 3.74,
           "forwardEps": 4.48606,
-          "priceToSalesTrailing12Months": 0.9696959
+          "priceToSalesTrailing12Months": 1.0277042
         },
         "croissance": {
           "revenueGrowth": 0.045,
@@ -443,6 +366,7 @@
           "returnOnAssets": 0.01051
         },
         "solidite": {
+          "ebitda": null,
           "totalDebt": 61108998144,
           "totalCash": 99860996096,
           "debtToEquity": 119.437,
@@ -457,7 +381,7 @@
           "payoutRatio": 0.6253
         },
         "estimations": {
-          "targetMeanPrice": 52.55375,
+          "targetMeanPrice": 52.3975,
           "targetLowPrice": 42.0,
           "targetHighPrice": 77.0,
           "numberOfAnalystOpinions": 16,
@@ -480,7 +404,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:15.158959+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:42.993087+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -498,18 +422,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 102410240000,
+          "marketCap": 102892478464,
           "sharesOutstanding": 1096000000
         },
         "valorisation": {
-          "trailingPE": 8.174978,
-          "forwardPE": 7.2138734,
-          "priceToBook": 0.8438468,
+          "trailingPE": 8.213473,
+          "forwardPE": 7.2478423,
+          "priceToBook": 0.84782034,
           "enterpriseToEbitda": null,
           "enterpriseToRevenue": null,
           "trailingEps": 11.43,
           "forwardEps": 12.95282,
-          "priceToSalesTrailing12Months": 1.9439692
+          "priceToSalesTrailing12Months": 1.9531231
         },
         "croissance": {
           "revenueGrowth": 0.097,
@@ -524,6 +448,7 @@
           "returnOnAssets": 0.00489
         },
         "solidite": {
+          "ebitda": null,
           "totalDebt": 730617020416,
           "totalCash": 1264931962880,
           "debtToEquity": null,
@@ -561,7 +486,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:15.391609+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:43.165330+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -579,18 +504,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 17229948928,
+          "marketCap": 17534392320,
           "sharesOutstanding": 385371276
         },
         "valorisation": {
-          "trailingPE": 22.355,
-          "forwardPE": 11.5253935,
-          "priceToBook": 1.37223,
-          "enterpriseToEbitda": 6.015,
-          "enterpriseToRevenue": 0.494,
+          "trailingPE": 22.75,
+          "forwardPE": 11.729041,
+          "priceToBook": 1.3964765,
+          "enterpriseToEbitda": 6.079,
+          "enterpriseToRevenue": 0.5,
           "trailingEps": 2.0,
           "forwardEps": 3.87926,
-          "priceToSalesTrailing12Months": 0.30397567
+          "priceToSalesTrailing12Months": 0.30934674
         },
         "croissance": {
           "revenueGrowth": 0.024,
@@ -605,6 +530,7 @@
           "returnOnAssets": 0.02253
         },
         "solidite": {
+          "ebitda": 4657999872,
           "totalDebt": 14896000000,
           "totalCash": 5885000192,
           "debtToEquity": 103.943,
@@ -641,7 +567,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:15.613265+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:43.375000+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -659,18 +585,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 20878186496,
+          "marketCap": 21123141632,
           "sharesOutstanding": 163302200
         },
         "valorisation": {
-          "trailingPE": 16.245235,
-          "forwardPE": 9.1337805,
-          "priceToBook": 1.8529522,
-          "enterpriseToEbitda": 9.554,
-          "enterpriseToRevenue": 1.257,
+          "trailingPE": 16.435833,
+          "forwardPE": 9.240943,
+          "priceToBook": 1.8746921,
+          "enterpriseToEbitda": 9.455,
+          "enterpriseToRevenue": 1.244,
           "trailingEps": 7.87,
           "forwardEps": 13.99749,
-          "priceToSalesTrailing12Months": 0.8907077
+          "priceToSalesTrailing12Months": 0.901158
         },
         "croissance": {
           "revenueGrowth": 0.088,
@@ -685,6 +611,7 @@
           "returnOnAssets": 0.05995
         },
         "solidite": {
+          "ebitda": 3083000064,
           "totalDebt": 10186000384,
           "totalCash": 2279000064,
           "debtToEquity": 87.509,
@@ -723,7 +650,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:15.838090+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:43.530059+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -748,8 +675,8 @@
           "trailingPE": 6.4325576,
           "forwardPE": 7.6938906,
           "priceToBook": 0.8842711,
-          "enterpriseToEbitda": 7.567,
-          "enterpriseToRevenue": 0.321,
+          "enterpriseToEbitda": 7.587,
+          "enterpriseToRevenue": 0.322,
           "trailingEps": 2.15,
           "forwardEps": 1.79753,
           "priceToSalesTrailing12Months": 0.11561997
@@ -767,6 +694,7 @@
           "returnOnAssets": 0.02478
         },
         "solidite": {
+          "ebitda": 3590000128,
           "totalDebt": 21874999296,
           "totalCash": 5239000064,
           "debtToEquity": 185.209,
@@ -805,7 +733,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:16.067684+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:43.694368+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -823,18 +751,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 47693934592,
+          "marketCap": 47724175360,
           "sharesOutstanding": 3024345732
         },
         "valorisation": {
-          "trailingPE": 7.618358,
-          "forwardPE": 6.4519825,
-          "priceToBook": 0.5978467,
+          "trailingPE": 7.6231885,
+          "forwardPE": 6.4518237,
+          "priceToBook": 0.5982258,
           "enterpriseToEbitda": null,
-          "enterpriseToRevenue": -11.679,
+          "enterpriseToRevenue": -11.66,
           "trailingEps": 2.07,
-          "forwardEps": 2.44421,
-          "priceToSalesTrailing12Months": 1.7417989
+          "forwardEps": 2.44582,
+          "priceToSalesTrailing12Months": 1.7429032
         },
         "croissance": {
           "revenueGrowth": 0.065,
@@ -849,6 +777,7 @@
           "returnOnAssets": 0.00338
         },
         "solidite": {
+          "ebitda": null,
           "totalDebt": 518300008448,
           "totalCash": 894700027904,
           "debtToEquity": null,
@@ -885,7 +814,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:16.359600+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:43.898363+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -903,18 +832,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 44635820032,
+          "marketCap": 43605262336,
           "sharesOutstanding": 644095494
         },
         "valorisation": {
-          "trailingPE": 22.947021,
-          "forwardPE": 16.502516,
-          "priceToBook": 2.531692,
-          "enterpriseToEbitda": 11.915,
-          "enterpriseToRevenue": 1.956,
+          "trailingPE": 22.417217,
+          "forwardPE": 16.121504,
+          "priceToBook": 2.47324,
+          "enterpriseToEbitda": 11.847,
+          "enterpriseToRevenue": 1.945,
           "trailingEps": 3.02,
           "forwardEps": 4.19936,
-          "priceToSalesTrailing12Months": 1.6241839
+          "priceToSalesTrailing12Months": 1.5866845
         },
         "croissance": {
           "revenueGrowth": 0.014,
@@ -929,6 +858,7 @@
           "returnOnAssets": 0.05021
         },
         "solidite": {
+          "ebitda": 4511000064,
           "totalDebt": 17426999296,
           "totalCash": 8338999808,
           "debtToEquity": 98.519,
@@ -968,7 +898,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:16.589071+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:44.062914+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -986,18 +916,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 30792816640,
+          "marketCap": 31029383168,
           "sharesOutstanding": 1314247393
         },
         "valorisation": {
-          "trailingPE": 23.43,
-          "forwardPE": 16.145594,
-          "priceToBook": 3.2082705,
-          "enterpriseToEbitda": 16.26,
-          "enterpriseToRevenue": 4.76,
+          "trailingPE": 23.61,
+          "forwardPE": 16.269632,
+          "priceToBook": 3.232918,
+          "enterpriseToEbitda": 16.331,
+          "enterpriseToRevenue": 4.781,
           "trailingEps": 1.0,
           "forwardEps": 1.45117,
-          "priceToSalesTrailing12Months": 4.889223
+          "priceToSalesTrailing12Months": 4.9267845
         },
         "croissance": {
           "revenueGrowth": 0.063,
@@ -1012,6 +942,7 @@
           "returnOnAssets": 0.06608
         },
         "solidite": {
+          "ebitda": 1843699968,
           "totalDebt": 2765100032,
           "totalCash": 3814000128,
           "debtToEquity": 28.579,
@@ -1026,7 +957,7 @@
           "payoutRatio": 0.2727
         },
         "estimations": {
-          "targetMeanPrice": 25.50526,
+          "targetMeanPrice": 25.61053,
           "targetLowPrice": 17.0,
           "targetHighPrice": 33.35,
           "numberOfAnalystOpinions": 19,
@@ -1051,7 +982,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:16.814564+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:44.221995+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1069,18 +1000,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 5739163648,
+          "marketCap": 5768817664,
           "sharesOutstanding": 228106655
         },
         "valorisation": {
-          "trailingPE": 12.213593,
-          "forwardPE": 10.453107,
-          "priceToBook": -5.9074903,
-          "enterpriseToEbitda": 7.177,
-          "enterpriseToRevenue": 2.794,
+          "trailingPE": 12.2767,
+          "forwardPE": 10.614188,
+          "priceToBook": -5.938014,
+          "enterpriseToEbitda": 7.181,
+          "enterpriseToRevenue": 2.795,
           "trailingEps": 2.06,
-          "forwardEps": 2.40694,
-          "priceToSalesTrailing12Months": 2.0839374
+          "forwardEps": 2.38266,
+          "priceToSalesTrailing12Months": 2.094705
         },
         "croissance": {
           "revenueGrowth": 0.015,
@@ -1095,6 +1026,7 @@
           "returnOnAssets": 0.03725
         },
         "solidite": {
+          "ebitda": 1072000000,
           "totalDebt": 5082999808,
           "totalCash": 3319000064,
           "debtToEquity": null,
@@ -1132,7 +1064,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:17.047870+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:44.432419+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1150,18 +1082,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 66868801536,
+          "marketCap": 66538524672,
           "sharesOutstanding": 2540607984
         },
         "valorisation": {
-          "trailingPE": 16.14724,
-          "forwardPE": 12.195234,
-          "priceToBook": 1.9619828,
-          "enterpriseToEbitda": 9.683,
-          "enterpriseToRevenue": 1.847,
+          "trailingPE": 16.067486,
+          "forwardPE": 12.135,
+          "priceToBook": 1.9522922,
+          "enterpriseToEbitda": 9.718,
+          "enterpriseToRevenue": 1.854,
           "trailingEps": 1.63,
           "forwardEps": 2.15822,
-          "priceToSalesTrailing12Months": 0.94735146
+          "priceToSalesTrailing12Months": 0.9426723
         },
         "croissance": {
           "revenueGrowth": -0.036,
@@ -1176,6 +1108,7 @@
           "returnOnAssets": 0.03102
         },
         "solidite": {
+          "ebitda": 13463000064,
           "totalDebt": 70157000704,
           "totalCash": 14168000512,
           "debtToEquity": 143.77,
@@ -1213,7 +1146,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:17.275930+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:44.594390+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1231,18 +1164,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 78703181824,
+          "marketCap": 78107287552,
           "sharesOutstanding": 458376127
         },
         "valorisation": {
-          "trailingPE": 32.093456,
-          "forwardPE": 21.778616,
-          "priceToBook": 2.012188,
-          "enterpriseToEbitda": 15.891,
-          "enterpriseToRevenue": 3.176,
+          "trailingPE": 31.850466,
+          "forwardPE": 21.613722,
+          "priceToBook": 1.9969529,
+          "enterpriseToEbitda": 15.867,
+          "enterpriseToRevenue": 3.171,
           "trailingEps": 5.35,
           "forwardEps": 7.88388,
-          "priceToSalesTrailing12Months": 2.6874914
+          "priceToSalesTrailing12Months": 2.6671433
         },
         "croissance": {
           "revenueGrowth": 0.057,
@@ -1257,6 +1190,7 @@
           "returnOnAssets": 0.03694
         },
         "solidite": {
+          "ebitda": 5853000192,
           "totalDebt": 15315999744,
           "totalCash": 1931000064,
           "debtToEquity": 38.359,
@@ -1271,7 +1205,7 @@
           "payoutRatio": 0.7477
         },
         "estimations": {
-          "targetMeanPrice": 215.43478,
+          "targetMeanPrice": 215.21739,
           "targetLowPrice": 139.0,
           "targetHighPrice": 285.0,
           "numberOfAnalystOpinions": 23,
@@ -1294,7 +1228,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:17.501067+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:44.755644+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1312,18 +1246,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 15550942208,
+          "marketCap": 15910046720,
           "sharesOutstanding": 171002223
         },
         "valorisation": {
-          "trailingPE": 31.57639,
-          "forwardPE": 19.080591,
-          "priceToBook": 4.360794,
-          "enterpriseToEbitda": 12.799,
-          "enterpriseToRevenue": 2.664,
+          "trailingPE": 32.305553,
+          "forwardPE": 19.521202,
+          "priceToBook": 4.4614944,
+          "enterpriseToEbitda": 12.961,
+          "enterpriseToRevenue": 2.698,
           "trailingEps": 2.88,
           "forwardEps": 4.7661,
-          "priceToSalesTrailing12Months": 2.1056044
+          "priceToSalesTrailing12Months": 2.1542275
         },
         "croissance": {
           "revenueGrowth": 0.025,
@@ -1338,6 +1272,7 @@
           "returnOnAssets": 0.05993
         },
         "solidite": {
+          "ebitda": 1537100032,
           "totalDebt": 4471600128,
           "totalCash": 617800000,
           "debtToEquity": 96.122,
@@ -1376,7 +1311,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:17.723438+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:44.931649+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1394,18 +1329,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 136088485888,
+          "marketCap": 131485949952,
           "sharesOutstanding": 104602982
         },
         "valorisation": {
-          "trailingPE": 30.255814,
-          "forwardPE": 27.200098,
-          "priceToBook": 7.163387,
-          "enterpriseToEbitda": 17.891,
-          "enterpriseToRevenue": 7.826,
+          "trailingPE": 29.232557,
+          "forwardPE": 26.280186,
+          "priceToBook": 6.92112,
+          "enterpriseToEbitda": 17.409,
+          "enterpriseToRevenue": 7.615,
           "trailingEps": 43.0,
           "forwardEps": 47.83071,
-          "priceToSalesTrailing12Months": 8.436457
+          "priceToSalesTrailing12Months": 8.1511345
         },
         "croissance": {
           "revenueGrowth": 0.016,
@@ -1420,6 +1355,7 @@
           "returnOnAssets": 0.18089001
         },
         "solidite": {
+          "ebitda": 7056000000,
           "totalDebt": 2280000000,
           "totalCash": 12309999616,
           "debtToEquity": 11.984,
@@ -1434,11 +1370,11 @@
           "payoutRatio": 0.4186
         },
         "estimations": {
-          "targetMeanPrice": 1522.5125,
+          "targetMeanPrice": 1493.3458,
           "targetLowPrice": 1165.0,
-          "targetHighPrice": 1920.0,
+          "targetHighPrice": 1900.0,
           "numberOfAnalystOpinions": 24,
-          "recommendationMean": 2.5
+          "recommendationMean": 2.58333
         }
       },
       "evaluation": {
@@ -1456,7 +1392,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:17.946357+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:45.100215+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1474,18 +1410,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 21583652864,
+          "marketCap": 21115136000,
           "sharesOutstanding": 122648328
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 19.977976,
-          "priceToBook": 1.4900174,
-          "enterpriseToEbitda": 12.668,
-          "enterpriseToRevenue": 2.206,
+          "forwardPE": 19.846243,
+          "priceToBook": 1.4576737,
+          "enterpriseToEbitda": 12.455,
+          "enterpriseToRevenue": 2.169,
           "trailingEps": -2.98,
-          "forwardEps": 8.8087,
-          "priceToSalesTrailing12Months": 1.4930584
+          "forwardEps": 8.67469,
+          "priceToSalesTrailing12Months": 1.4606485
         },
         "croissance": {
           "revenueGrowth": -0.029,
@@ -1500,6 +1436,7 @@
           "returnOnAssets": 0.0248
         },
         "solidite": {
+          "ebitda": 2516999936,
           "totalDebt": 17906999296,
           "totalCash": 8480000000,
           "debtToEquity": 116.567,
@@ -1514,7 +1451,7 @@
           "payoutRatio": 1.2766
         },
         "estimations": {
-          "targetMeanPrice": 233.1077,
+          "targetMeanPrice": 228.49231,
           "targetLowPrice": 160.0,
           "targetHighPrice": 327.0,
           "numberOfAnalystOpinions": 26,
@@ -1536,7 +1473,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:18.230818+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:45.255958+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1554,18 +1491,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 34740920320,
+          "marketCap": 34413297664,
           "sharesOutstanding": 262096701
         },
         "valorisation": {
-          "trailingPE": 25.990196,
-          "forwardPE": 18.601004,
-          "priceToBook": 4.41907,
-          "enterpriseToEbitda": 16.781,
-          "enterpriseToRevenue": 3.705,
+          "trailingPE": 25.7451,
+          "forwardPE": 18.425589,
+          "priceToBook": 4.377396,
+          "enterpriseToEbitda": 16.611,
+          "enterpriseToRevenue": 3.667,
           "trailingEps": 5.1,
           "forwardEps": 7.12596,
-          "priceToSalesTrailing12Months": 3.205296
+          "priceToSalesTrailing12Months": 3.1750686
         },
         "croissance": {
           "revenueGrowth": 0.333,
@@ -1580,6 +1517,7 @@
           "returnOnAssets": 0.06994
         },
         "solidite": {
+          "ebitda": 2392999936,
           "totalDebt": 7668199936,
           "totalCash": 2297499904,
           "debtToEquity": 96.988,
@@ -1618,7 +1556,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:18.486430+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:45.413108+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1636,18 +1574,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 247404806144,
+          "marketCap": 247911464960,
           "sharesOutstanding": 533314966
         },
         "valorisation": {
-          "trailingPE": 39.48085,
-          "forwardPE": 30.381939,
-          "priceToBook": 7.298271,
-          "enterpriseToEbitda": 25.092,
-          "enterpriseToRevenue": 5.726,
+          "trailingPE": 39.561703,
+          "forwardPE": 30.444157,
+          "priceToBook": 7.313217,
+          "enterpriseToEbitda": 25.123,
+          "enterpriseToRevenue": 5.733,
           "trailingEps": 11.75,
           "forwardEps": 15.26894,
-          "priceToSalesTrailing12Months": 5.454876
+          "priceToSalesTrailing12Months": 5.466047
         },
         "croissance": {
           "revenueGrowth": 0.058,
@@ -1662,6 +1600,7 @@
           "returnOnAssets": 0.09514
         },
         "solidite": {
+          "ebitda": 10349500416,
           "totalDebt": 16712599552,
           "totalCash": 4048800000,
           "debtToEquity": 49.316,
@@ -1676,7 +1615,7 @@
           "payoutRatio": 0.6112
         },
         "estimations": {
-          "targetMeanPrice": 453.66666,
+          "targetMeanPrice": 456.58334,
           "targetLowPrice": 360.0,
           "targetHighPrice": 520.0,
           "numberOfAnalystOpinions": 24,
@@ -1699,7 +1638,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:18.786938+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:45.577979+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1717,18 +1656,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 194608463872,
+          "marketCap": 193823440896,
           "sharesOutstanding": 490630174
         },
         "valorisation": {
-          "trailingPE": 17.851036,
-          "forwardPE": 16.59295,
-          "priceToBook": 2.8722773,
-          "enterpriseToEbitda": 11.076,
-          "enterpriseToRevenue": 2.789,
-          "trailingEps": 22.22,
-          "forwardEps": 23.90473,
-          "priceToSalesTrailing12Months": 2.4435713
+          "trailingPE": 18.005924,
+          "forwardPE": 16.709824,
+          "priceToBook": 2.860691,
+          "enterpriseToEbitda": 11.134,
+          "enterpriseToRevenue": 2.804,
+          "trailingEps": 21.94,
+          "forwardEps": 23.64178,
+          "priceToSalesTrailing12Months": 2.4337142
         },
         "croissance": {
           "revenueGrowth": -0.029,
@@ -1743,6 +1682,7 @@
           "returnOnAssets": 0.07667
         },
         "solidite": {
+          "ebitda": 20053999616,
           "totalDebt": 37150998528,
           "totalCash": 12213999616,
           "debtToEquity": 53.306,
@@ -1757,11 +1697,11 @@
           "payoutRatio": 0.5925
         },
         "estimations": {
-          "targetMeanPrice": 483.46667,
+          "targetMeanPrice": 477.54074,
           "targetLowPrice": 350.0,
           "targetHighPrice": 590.0,
           "numberOfAnalystOpinions": 27,
-          "recommendationMean": 2.0
+          "recommendationMean": 2.07407
         }
       },
       "evaluation": {
@@ -1781,7 +1721,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:19.012380+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:45.773607+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1803,9 +1743,9 @@
           "sharesOutstanding": 713302016
         },
         "valorisation": {
-          "trailingPE": 3.163086,
-          "forwardPE": 9.307471,
-          "priceToBook": 0.3861745,
+          "trailingPE": 3.1669922,
+          "forwardPE": 9.318966,
+          "priceToBook": 0.3866514,
           "enterpriseToEbitda": null,
           "enterpriseToRevenue": null,
           "trailingEps": null,
@@ -1825,6 +1765,7 @@
           "returnOnAssets": null
         },
         "solidite": {
+          "ebitda": null,
           "totalDebt": null,
           "totalCash": null,
           "debtToEquity": null,
@@ -1865,7 +1806,7 @@
         "decision": "ANALYSE_INCOMPLETE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:19.235408+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:45.936774+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1883,18 +1824,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 40169033728,
+          "marketCap": 41004232704,
           "sharesOutstanding": 2651421454
         },
         "valorisation": {
-          "trailingPE": 3.731527,
-          "forwardPE": 13.620303,
-          "priceToBook": 1.2652414,
-          "enterpriseToEbitda": 7.343,
-          "enterpriseToRevenue": 2.142,
+          "trailingPE": 3.8091135,
+          "forwardPE": 13.967413,
+          "priceToBook": 1.2915484,
+          "enterpriseToEbitda": 7.393,
+          "enterpriseToRevenue": 2.156,
           "trailingEps": 4.06,
-          "forwardEps": 1.11231,
-          "priceToSalesTrailing12Months": 0.96813846
+          "forwardEps": 1.10722,
+          "priceToSalesTrailing12Months": 0.9882681
         },
         "croissance": {
           "revenueGrowth": 0.055,
@@ -1909,6 +1850,7 @@
           "returnOnAssets": 0.03251
         },
         "solidite": {
+          "ebitda": 12103000064,
           "totalDebt": 56751001600,
           "totalCash": 11459999744,
           "debtToEquity": 161.477,
@@ -1949,7 +1891,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:19.520043+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:46.094756+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -1967,18 +1909,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 17954693120,
+          "marketCap": 18156146688,
           "sharesOutstanding": 251818962
         },
         "valorisation": {
-          "trailingPE": 14.94759,
-          "forwardPE": 12.077376,
-          "priceToBook": 1.1577307,
-          "enterpriseToEbitda": 11.307,
-          "enterpriseToRevenue": 3.155,
+          "trailingPE": 15.115304,
+          "forwardPE": 12.212887,
+          "priceToBook": 1.1707206,
+          "enterpriseToEbitda": 11.383,
+          "enterpriseToRevenue": 3.176,
           "trailingEps": 4.77,
           "forwardEps": 5.9036,
-          "priceToSalesTrailing12Months": 1.9092612
+          "priceToSalesTrailing12Months": 1.9306834
         },
         "croissance": {
           "revenueGrowth": -0.132,
@@ -1993,6 +1935,7 @@
           "returnOnAssets": 0.04062
         },
         "solidite": {
+          "ebitda": 2624000000,
           "totalDebt": 12677000192,
           "totalCash": 1992999936,
           "debtToEquity": 76.644,
@@ -2029,7 +1972,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:19.743716+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:46.260396+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2047,18 +1990,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 26383032320,
+          "marketCap": 26757613568,
           "sharesOutstanding": 249721079
         },
         "valorisation": {
-          "trailingPE": 16.430794,
-          "forwardPE": 12.241058,
-          "priceToBook": 2.508131,
-          "enterpriseToEbitda": 10.144,
-          "enterpriseToRevenue": 1.682,
+          "trailingPE": 16.664076,
+          "forwardPE": 12.414855,
+          "priceToBook": 2.543741,
+          "enterpriseToEbitda": 10.178,
+          "enterpriseToRevenue": 1.687,
           "trailingEps": 6.43,
           "forwardEps": 8.63079,
-          "priceToSalesTrailing12Months": 1.4947894
+          "priceToSalesTrailing12Months": 1.5160121
         },
         "croissance": {
           "revenueGrowth": 0.03,
@@ -2073,6 +2016,7 @@
           "returnOnAssets": 0.04302
         },
         "solidite": {
+          "ebitda": 2926000128,
           "totalDebt": 5449999872,
           "totalCash": 2128000000,
           "debtToEquity": 51.925,
@@ -2087,7 +2031,7 @@
           "payoutRatio": 0.5841
         },
         "estimations": {
-          "targetMeanPrice": 116.3125,
+          "targetMeanPrice": 116.9375,
           "targetLowPrice": 100.0,
           "targetHighPrice": 145.0,
           "numberOfAnalystOpinions": 16,
@@ -2111,7 +2055,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:19.966615+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:46.515700+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2129,18 +2073,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 7700226560,
+          "marketCap": 7570008064,
           "sharesOutstanding": 289373409
         },
         "valorisation": {
-          "trailingPE": 8.137615,
-          "forwardPE": 4.2727633,
-          "priceToBook": 0.37533852,
-          "enterpriseToEbitda": 9.714,
-          "enterpriseToRevenue": 0.996,
+          "trailingPE": 8.0,
+          "forwardPE": 4.2005067,
+          "priceToBook": 0.36899117,
+          "enterpriseToEbitda": 9.72,
+          "enterpriseToRevenue": 0.997,
           "trailingEps": 3.27,
           "forwardEps": 6.22782,
-          "priceToSalesTrailing12Months": 0.12720498
+          "priceToSalesTrailing12Months": 0.12505382
         },
         "croissance": {
           "revenueGrowth": 0.094,
@@ -2155,6 +2099,7 @@
           "returnOnAssets": 0.01808
         },
         "solidite": {
+          "ebitda": 6209999872,
           "totalDebt": 72361000960,
           "totalCash": 21280000000,
           "debtToEquity": 327.722,
@@ -2169,8 +2114,8 @@
           "payoutRatio": 0.6728
         },
         "estimations": {
-          "targetMeanPrice": 37.5,
-          "targetLowPrice": 26.0,
+          "targetMeanPrice": 37.18421,
+          "targetLowPrice": 24.0,
           "targetHighPrice": 68.3,
           "numberOfAnalystOpinions": 19,
           "recommendationMean": 2.05263
@@ -2193,7 +2138,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:20.203042+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:46.676506+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2211,18 +2156,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 128078143488,
+          "marketCap": 126384201728,
           "sharesOutstanding": 413155288
         },
         "valorisation": {
-          "trailingPE": 33.297527,
-          "forwardPE": 24.742855,
-          "priceToBook": 8.855878,
-          "enterpriseToEbitda": 20.831,
-          "enterpriseToRevenue": 3.8,
+          "trailingPE": 32.85714,
+          "forwardPE": 24.41561,
+          "priceToBook": 8.738751,
+          "enterpriseToEbitda": 20.709,
+          "enterpriseToRevenue": 3.778,
           "trailingEps": 9.31,
           "forwardEps": 12.52887,
-          "priceToSalesTrailing12Months": 3.8153696
+          "priceToSalesTrailing12Months": 3.7649083
         },
         "croissance": {
           "revenueGrowth": 0.16,
@@ -2237,6 +2182,7 @@
           "returnOnAssets": 0.04774
         },
         "solidite": {
+          "ebitda": 6124000256,
           "totalDebt": 5106999808,
           "totalCash": 6669000192,
           "debtToEquity": 33.745,
@@ -2251,7 +2197,7 @@
           "payoutRatio": 0.35979998
         },
         "estimations": {
-          "targetMeanPrice": 356.13635,
+          "targetMeanPrice": 357.5,
           "targetLowPrice": 300.0,
           "targetHighPrice": 417.0,
           "numberOfAnalystOpinions": 22,
@@ -2273,7 +2219,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:20.435437+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:46.828821+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2291,18 +2237,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 36785147904,
+          "marketCap": 36395368448,
           "sharesOutstanding": 487220483
         },
         "valorisation": {
-          "trailingPE": 14.353612,
-          "forwardPE": 11.487712,
-          "priceToBook": 1.4546086,
-          "enterpriseToEbitda": 7.463,
-          "enterpriseToRevenue": 1.062,
+          "trailingPE": 14.20152,
+          "forwardPE": 11.365988,
+          "priceToBook": 1.4391954,
+          "enterpriseToEbitda": 7.43,
+          "enterpriseToRevenue": 1.058,
           "trailingEps": 5.26,
           "forwardEps": 6.57224,
-          "priceToSalesTrailing12Months": 0.7957674
+          "priceToSalesTrailing12Months": 0.7873354
         },
         "croissance": {
           "revenueGrowth": -0.011,
@@ -2317,6 +2263,7 @@
           "returnOnAssets": 0.05105
         },
         "solidite": {
+          "ebitda": 6579999744,
           "totalDebt": 17269999616,
           "totalCash": 5751000064,
           "debtToEquity": 66.318,
@@ -2354,7 +2301,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:20.655126+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:46.986312+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2372,18 +2319,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 119616405504,
+          "marketCap": 118655926272,
           "sharesOutstanding": 1200606331
         },
         "valorisation": {
-          "trailingPE": 28.384615,
-          "forwardPE": 10.456407,
-          "priceToBook": 1.640459,
-          "enterpriseToEbitda": 9.057,
-          "enterpriseToRevenue": 2.624,
+          "trailingPE": 28.156696,
+          "forwardPE": 10.372445,
+          "priceToBook": 1.6272867,
+          "enterpriseToEbitda": 9.007,
+          "enterpriseToRevenue": 2.61,
           "trailingEps": 3.51,
           "forwardEps": 9.52813,
-          "priceToSalesTrailing12Months": 2.346248
+          "priceToSalesTrailing12Months": 2.3274083
         },
         "croissance": {
           "revenueGrowth": 0.157,
@@ -2398,6 +2345,7 @@
           "returnOnAssets": 0.05458
         },
         "solidite": {
+          "ebitda": 14773000192,
           "totalDebt": 19844999168,
           "totalCash": 5966000128,
           "debtToEquity": 27.095,
@@ -2435,7 +2383,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:20.877417+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:47.159916+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2453,18 +2401,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 135919550464,
+          "marketCap": 133304582144,
           "sharesOutstanding": 587633141
         },
         "valorisation": {
-          "trailingPE": 27.800482,
-          "forwardPE": 18.367056,
-          "priceToBook": 5.316875,
-          "enterpriseToEbitda": 17.208,
-          "enterpriseToRevenue": 3.488,
+          "trailingPE": 27.265627,
+          "forwardPE": 18.01369,
+          "priceToBook": 5.2145834,
+          "enterpriseToEbitda": 16.994,
+          "enterpriseToRevenue": 3.444,
           "trailingEps": 8.32,
           "forwardEps": 12.5932,
-          "priceToSalesTrailing12Months": 3.2329469
+          "priceToSalesTrailing12Months": 3.170748
         },
         "croissance": {
           "revenueGrowth": 0.098,
@@ -2479,6 +2427,7 @@
           "returnOnAssets": 0.074
         },
         "solidite": {
+          "ebitda": 8520999936,
           "totalDebt": 20809000960,
           "totalCash": 4518000128,
           "debtToEquity": 84.124,
@@ -2517,7 +2466,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:21.138021+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:47.360671+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2535,18 +2484,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 48626061312,
+          "marketCap": 48654725120,
           "sharesOutstanding": 716670000
         },
         "valorisation": {
-          "trailingPE": 8.325153,
-          "forwardPE": 7.2811756,
-          "priceToBook": 0.66283065,
+          "trailingPE": 8.330062,
+          "forwardPE": 7.299537,
+          "priceToBook": 0.6632215,
           "enterpriseToEbitda": null,
-          "enterpriseToRevenue": -16.779,
+          "enterpriseToRevenue": -16.727,
           "trailingEps": 8.15,
-          "forwardEps": 9.31855,
-          "priceToSalesTrailing12Months": 1.8323182
+          "forwardEps": 9.30059,
+          "priceToSalesTrailing12Months": 1.8333983
         },
         "croissance": {
           "revenueGrowth": 0.076,
@@ -2561,6 +2510,7 @@
           "returnOnAssets": 0.00473
         },
         "solidite": {
+          "ebitda": null,
           "totalDebt": 304160014336,
           "totalCash": 806908002304,
           "debtToEquity": null,
@@ -2579,7 +2529,7 @@
           "targetLowPrice": 76.0,
           "targetHighPrice": 103.0,
           "numberOfAnalystOpinions": 20,
-          "recommendationMean": 1.85
+          "recommendationMean": 1.75
         }
       },
       "evaluation": {
@@ -2597,7 +2547,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:21.425467+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:47.530562+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2615,18 +2565,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 9230807040,
+          "marketCap": 8609223680,
           "sharesOutstanding": 2904596446
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 8.148718,
-          "priceToBook": 0.16430566,
-          "enterpriseToEbitda": 14.713,
+          "forwardPE": 7.6000004,
+          "priceToBook": 0.15324166,
+          "enterpriseToEbitda": 14.685,
           "enterpriseToRevenue": 0.236,
           "trailingEps": -5.38,
           "forwardEps": 0.39,
-          "priceToSalesTrailing12Months": 0.05723963
+          "priceToSalesTrailing12Months": 0.05338524
         },
         "croissance": {
           "revenueGrowth": 0.011,
@@ -2641,6 +2591,7 @@
           "returnOnAssets": 0.00642
         },
         "solidite": {
+          "ebitda": 2588999936,
           "totalDebt": 56058998784,
           "totalCash": 27669000192,
           "debtToEquity": 90.765,
@@ -2677,7 +2628,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:21.652224+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:47.701924+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2695,18 +2646,18 @@
           "currency": "EUR",
           "financialCurrency": "USD",
           "quoteType": "EQUITY",
-          "marketCap": 35506593792,
+          "marketCap": 33253980160,
           "sharesOutstanding": 892125494
         },
         "valorisation": {
-          "trailingPE": 81.22449,
-          "forwardPE": 16.227146,
-          "priceToBook": 2.240872,
-          "enterpriseToEbitda": 11.345,
-          "enterpriseToRevenue": 2.501,
+          "trailingPE": 76.07143,
+          "forwardPE": 15.197661,
+          "priceToBook": 2.098706,
+          "enterpriseToEbitda": 10.765,
+          "enterpriseToRevenue": 2.373,
           "trailingEps": 0.49,
           "forwardEps": 2.45268,
-          "priceToSalesTrailing12Months": 2.5976
+          "priceToSalesTrailing12Months": 2.4328027
         },
         "croissance": {
           "revenueGrowth": 0.179,
@@ -2721,6 +2672,7 @@
           "returnOnAssets": 0.02634
         },
         "solidite": {
+          "ebitda": 3012999936,
           "totalDebt": 3427000064,
           "totalCash": 5312000000,
           "debtToEquity": 18.743,
@@ -2735,9 +2687,9 @@
           "payoutRatio": 0.6316
         },
         "estimations": {
-          "targetMeanPrice": 63.772404,
-          "targetLowPrice": 46.55321,
-          "targetHighPrice": 82.474396,
+          "targetMeanPrice": 63.551403,
+          "targetLowPrice": 46.391884,
+          "targetHighPrice": 82.18858,
           "numberOfAnalystOpinions": 20,
           "recommendationMean": 1.85714
         }
@@ -2757,7 +2709,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:21.888653+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:47.857470+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2775,18 +2727,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3865963008,
+          "marketCap": 4000645376,
           "sharesOutstanding": 58557457
         },
         "valorisation": {
-          "trailingPE": 8.346396,
-          "forwardPE": 4.872227,
-          "priceToBook": 0.9153299,
-          "enterpriseToEbitda": 4.962,
-          "enterpriseToRevenue": 0.784,
+          "trailingPE": 8.637168,
+          "forwardPE": 5.041966,
+          "priceToBook": 0.9472181,
+          "enterpriseToEbitda": 5.013,
+          "enterpriseToRevenue": 0.792,
           "trailingEps": 7.91,
           "forwardEps": 13.55027,
-          "priceToSalesTrailing12Months": 0.38752633
+          "priceToSalesTrailing12Months": 0.401027
         },
         "croissance": {
           "revenueGrowth": -0.046,
@@ -2801,6 +2753,7 @@
           "returnOnAssets": 0.06047
         },
         "solidite": {
+          "ebitda": 1575299968,
           "totalDebt": 5047000064,
           "totalCash": 1068300032,
           "debtToEquity": 120.367,
@@ -2838,7 +2791,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:22.112575+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:48.018101+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2856,18 +2809,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 53503684608,
+          "marketCap": 53894225920,
           "sharesOutstanding": 205546233
         },
         "valorisation": {
-          "trailingPE": 35.853992,
-          "forwardPE": 21.002384,
-          "priceToBook": 6.6794963,
-          "enterpriseToEbitda": 17.606,
-          "enterpriseToRevenue": 2.367,
+          "trailingPE": 36.115704,
+          "forwardPE": 21.218948,
+          "priceToBook": 6.7282524,
+          "enterpriseToEbitda": 17.599,
+          "enterpriseToRevenue": 2.366,
           "trailingEps": 7.26,
-          "forwardEps": 12.39383,
-          "priceToSalesTrailing12Months": 2.344545
+          "forwardEps": 12.35688,
+          "priceToSalesTrailing12Months": 2.3616586
         },
         "croissance": {
           "revenueGrowth": 0.067,
@@ -2882,6 +2835,7 @@
           "returnOnAssets": 0.03759
         },
         "solidite": {
+          "ebitda": 3067800064,
           "totalDebt": 5575300096,
           "totalCash": 5056099840,
           "debtToEquity": 69.537,
@@ -2896,7 +2850,7 @@
           "payoutRatio": 0.53720003
         },
         "estimations": {
-          "targetMeanPrice": 283.3684,
+          "targetMeanPrice": 285.1579,
           "targetLowPrice": 250.0,
           "targetHighPrice": 330.0,
           "numberOfAnalystOpinions": 19,
@@ -2919,7 +2873,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:22.335095+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:48.183148+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -2937,18 +2891,18 @@
           "currency": "EUR",
           "financialCurrency": "USD",
           "quoteType": "EQUITY",
-          "marketCap": 176251142144,
-          "sharesOutstanding": 2188096128
+          "marketCap": 175861841920,
+          "sharesOutstanding": 2185705303
         },
         "valorisation": {
-          "trailingPE": 9.344548,
-          "forwardPE": 7.671481,
-          "priceToBook": 1.5048056,
-          "enterpriseToEbitda": 4.266,
-          "enterpriseToRevenue": 0.967,
+          "trailingPE": 9.334106,
+          "forwardPE": 7.662909,
+          "priceToBook": 1.5031241,
+          "enterpriseToEbitda": 4.289,
+          "enterpriseToRevenue": 0.972,
           "trailingEps": 8.62,
           "forwardEps": 10.499928,
-          "priceToSalesTrailing12Months": 0.8220784
+          "priceToSalesTrailing12Months": 0.8202626
         },
         "croissance": {
           "revenueGrowth": 0.411,
@@ -2963,6 +2917,7 @@
           "returnOnAssets": 0.07186
         },
         "solidite": {
+          "ebitda": 48614998016,
           "totalDebt": 63170998272,
           "totalCash": 37802999808,
           "debtToEquity": 46.122,
@@ -2977,11 +2932,11 @@
           "payoutRatio": 0.4
         },
         "estimations": {
-          "targetMeanPrice": 92.95121,
-          "targetLowPrice": 84.97219,
-          "targetHighPrice": 100.32464,
+          "targetMeanPrice": 92.21714,
+          "targetLowPrice": 80.788956,
+          "targetHighPrice": 99.976974,
           "numberOfAnalystOpinions": 22,
-          "recommendationMean": 1.81818
+          "recommendationMean": 1.86364
         }
       },
       "evaluation": {
@@ -3002,7 +2957,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:22.568558+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:48.389769+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3020,18 +2975,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 13726439424,
+          "marketCap": 13636817920,
           "sharesOutstanding": 144549701
         },
         "valorisation": {
-          "trailingPE": 8.792592,
-          "forwardPE": 10.096167,
-          "priceToBook": 0.8356433,
-          "enterpriseToEbitda": 16.773,
-          "enterpriseToRevenue": 10.95,
+          "trailingPE": 8.735185,
+          "forwardPE": 10.030248,
+          "priceToBook": 0.8301873,
+          "enterpriseToEbitda": 16.807,
+          "enterpriseToRevenue": 10.972,
           "trailingEps": 10.8,
           "forwardEps": 9.40555,
-          "priceToSalesTrailing12Months": 3.8774157
+          "priceToSalesTrailing12Months": 3.8520994
         },
         "croissance": {
           "revenueGrowth": -0.004,
@@ -3046,6 +3001,7 @@
           "returnOnAssets": 0.02826
         },
         "solidite": {
+          "ebitda": 2311099904,
           "totalDebt": 23777300480,
           "totalCash": 2835699968,
           "debtToEquity": 108.102,
@@ -3083,7 +3039,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:22.854653+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:48.558431+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3101,18 +3057,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 26139652096,
+          "marketCap": 26534932480,
           "sharesOutstanding": 731998150
         },
         "valorisation": {
-          "trailingPE": 20.761627,
-          "forwardPE": 13.561033,
-          "priceToBook": 3.664819,
-          "enterpriseToEbitda": 9.191,
-          "enterpriseToRevenue": 1.19,
+          "trailingPE": 21.07558,
+          "forwardPE": 13.766102,
+          "priceToBook": 3.720238,
+          "enterpriseToEbitda": 9.271,
+          "enterpriseToRevenue": 1.201,
           "trailingEps": 1.72,
           "forwardEps": 2.63328,
-          "priceToSalesTrailing12Months": 0.58686715
+          "priceToSalesTrailing12Months": 0.5957417
         },
         "croissance": {
           "revenueGrowth": 0.007,
@@ -3127,6 +3083,7 @@
           "returnOnAssets": 0.03053
         },
         "solidite": {
+          "ebitda": 5768999936,
           "totalDebt": 33780000768,
           "totalCash": 9509000192,
           "debtToEquity": 250.259,
@@ -3165,7 +3122,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:23.094495+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:48.718962+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3183,18 +3140,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 64773976064,
+          "marketCap": 65131540480,
           "sharesOutstanding": 550097470
         },
         "valorisation": {
-          "trailingPE": 13.068812,
-          "forwardPE": 12.11345,
-          "priceToBook": 2.133075,
-          "enterpriseToEbitda": 7.409,
-          "enterpriseToRevenue": 1.25,
+          "trailingPE": 13.140954,
+          "forwardPE": 12.202487,
+          "priceToBook": 2.1448498,
+          "enterpriseToEbitda": 7.429,
+          "enterpriseToRevenue": 1.253,
           "trailingEps": 9.01,
-          "forwardEps": 9.7206,
-          "priceToSalesTrailing12Months": 0.85511327
+          "forwardEps": 9.70294,
+          "priceToSalesTrailing12Months": 0.85983366
         },
         "croissance": {
           "revenueGrowth": 0.023,
@@ -3209,6 +3166,7 @@
           "returnOnAssets": 0.04404
         },
         "solidite": {
+          "ebitda": 12780000256,
           "totalDebt": 41346998272,
           "totalCash": 15564000256,
           "debtToEquity": 120.742,
@@ -3223,10 +3181,10 @@
           "payoutRatio": 0.5549
         },
         "estimations": {
-          "targetMeanPrice": 139.7,
+          "targetMeanPrice": 138.85715,
           "targetLowPrice": 116.0,
           "targetHighPrice": 163.5,
-          "numberOfAnalystOpinions": 20,
+          "numberOfAnalystOpinions": 21,
           "recommendationMean": 1.9
         }
       },
@@ -3248,7 +3206,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:23.318879+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:48.901632+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3266,18 +3224,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 6527539712,
+          "marketCap": 6028451840,
           "sharesOutstanding": 87559213
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": -25.73174,
-          "priceToBook": 16.245369,
-          "enterpriseToEbitda": -19.033,
-          "enterpriseToRevenue": 1188.773,
+          "forwardPE": -23.764322,
+          "priceToBook": 15.003267,
+          "enterpriseToEbitda": -17.815,
+          "enterpriseToRevenue": 1112.683,
           "trailingEps": -5.21,
           "forwardEps": -2.8972,
-          "priceToSalesTrailing12Months": 1398.359
+          "priceToSalesTrailing12Months": 1291.4421
         },
         "croissance": {
           "revenueGrowth": -0.068,
@@ -3292,6 +3250,7 @@
           "returnOnAssets": -0.62882
         },
         "solidite": {
+          "ebitda": -291548992,
           "totalDebt": 1212000,
           "totalCash": 402383008,
           "debtToEquity": 0.331,
@@ -3325,7 +3284,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:23.545876+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:49.110424+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3343,18 +3302,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 11951125504,
+          "marketCap": 11931337728,
           "sharesOutstanding": 98933152
         },
         "valorisation": {
-          "trailingPE": 20.033167,
-          "forwardPE": 18.05475,
-          "priceToBook": 2.77255,
-          "enterpriseToEbitda": 10.341,
-          "enterpriseToRevenue": 3.253,
+          "trailingPE": 20.0,
+          "forwardPE": 18.024858,
+          "priceToBook": 2.7679596,
+          "enterpriseToEbitda": 10.35,
+          "enterpriseToRevenue": 3.256,
           "trailingEps": 6.03,
           "forwardEps": 6.69076,
-          "priceToSalesTrailing12Months": 1.7689648
+          "priceToSalesTrailing12Months": 1.7660358
         },
         "croissance": {
           "revenueGrowth": 0.016,
@@ -3369,6 +3328,7 @@
           "returnOnAssets": 0.03807
         },
         "solidite": {
+          "ebitda": 2124999936,
           "totalDebt": 11655000064,
           "totalCash": 2647000064,
           "debtToEquity": 218.873,
@@ -3407,7 +3367,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:23.776918+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:49.275027+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3425,18 +3385,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3864429312,
+          "marketCap": 3809316864,
           "sharesOutstanding": 262440023
         },
         "valorisation": {
-          "trailingPE": 3.113108,
-          "forwardPE": 3.115367,
-          "priceToBook": 3.4404204,
-          "enterpriseToEbitda": 3.968,
-          "enterpriseToRevenue": 0.436,
+          "trailingPE": 3.0687103,
+          "forwardPE": 3.0328228,
+          "priceToBook": 3.391355,
+          "enterpriseToEbitda": 3.964,
+          "enterpriseToRevenue": 0.435,
           "trailingEps": 4.73,
-          "forwardEps": 4.72657,
-          "priceToSalesTrailing12Months": 0.11086205
+          "forwardEps": 4.78597,
+          "priceToSalesTrailing12Months": 0.10928099
         },
         "croissance": {
           "revenueGrowth": 0.076,
@@ -3451,6 +3411,7 @@
           "returnOnAssets": 0.03429
         },
         "solidite": {
+          "ebitda": 3828000000,
           "totalDebt": 15934999552,
           "totalCash": 6240999936,
           "debtToEquity": 397.183,
@@ -3488,7 +3449,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:24.067544+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:49.435686+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3506,18 +3467,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 4249912320,
+          "marketCap": 4349369856,
           "sharesOutstanding": 76506071
         },
         "valorisation": {
-          "trailingPE": 101.0,
-          "forwardPE": 11.278523,
-          "priceToBook": 0.6831038,
-          "enterpriseToEbitda": 6.184,
-          "enterpriseToRevenue": 0.786,
+          "trailingPE": 103.36363,
+          "forwardPE": 11.542467,
+          "priceToBook": 0.69909,
+          "enterpriseToEbitda": 6.226,
+          "enterpriseToRevenue": 0.792,
           "trailingEps": 0.55,
           "forwardEps": 4.92529,
-          "priceToSalesTrailing12Months": 0.46811903
+          "priceToSalesTrailing12Months": 0.4790741
         },
         "croissance": {
           "revenueGrowth": 0.081,
@@ -3532,6 +3493,7 @@
           "returnOnAssets": 0.01819
         },
         "solidite": {
+          "ebitda": 1154300032,
           "totalDebt": 4245700096,
           "totalCash": 1532300032,
           "debtToEquity": 59.217,
@@ -3546,10 +3508,10 @@
           "payoutRatio": 6.5455
         },
         "estimations": {
-          "targetMeanPrice": 63.03571,
+          "targetMeanPrice": 63.03333,
           "targetLowPrice": 55.0,
           "targetHighPrice": 80.0,
-          "numberOfAnalystOpinions": 14,
+          "numberOfAnalystOpinions": 15,
           "recommendationMean": 2.5
         }
       },
@@ -3568,7 +3530,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:24.303878+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:49.592142+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3586,18 +3548,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 24952455168,
+          "marketCap": 25638801408,
           "sharesOutstanding": 76260563
         },
         "valorisation": {
-          "trailingPE": 25.344696,
-          "forwardPE": 17.69526,
-          "priceToBook": 3.8458374,
-          "enterpriseToEbitda": 16.224,
-          "enterpriseToRevenue": 1.724,
+          "trailingPE": 26.04183,
+          "forwardPE": 18.181986,
+          "priceToBook": 3.9516215,
+          "enterpriseToEbitda": 16.241,
+          "enterpriseToRevenue": 1.726,
           "trailingEps": 12.91,
           "forwardEps": 18.49083,
-          "priceToSalesTrailing12Months": 2.811311
+          "priceToSalesTrailing12Months": 2.8886395
         },
         "croissance": {
           "revenueGrowth": 0.451,
@@ -3612,6 +3574,7 @@
           "returnOnAssets": 0.01453
         },
         "solidite": {
+          "ebitda": 943145024,
           "totalDebt": 200654000,
           "totalCash": 10114720768,
           "debtToEquity": 3.058,
@@ -3626,9 +3589,9 @@
           "payoutRatio": 0.3703
         },
         "estimations": {
-          "targetMeanPrice": 357.41177,
+          "targetMeanPrice": 366.82352,
           "targetLowPrice": 300.0,
-          "targetHighPrice": 420.0,
+          "targetHighPrice": 430.0,
           "numberOfAnalystOpinions": 17,
           "recommendationMean": 2.17647
         }
@@ -3649,7 +3612,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:24.536904+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:49.751237+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3667,18 +3630,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 19916951552,
+          "marketCap": 20038273024,
           "sharesOutstanding": 202202553
         },
         "valorisation": {
-          "trailingPE": 14.969605,
-          "forwardPE": 11.943289,
-          "priceToBook": 1.591379,
-          "enterpriseToEbitda": 8.175,
-          "enterpriseToRevenue": 2.163,
+          "trailingPE": 15.06079,
+          "forwardPE": 12.01604,
+          "priceToBook": 1.6010728,
+          "enterpriseToEbitda": 8.255,
+          "enterpriseToRevenue": 2.184,
           "trailingEps": 6.58,
           "forwardEps": 8.24731,
-          "priceToSalesTrailing12Months": 2.8000422
+          "priceToSalesTrailing12Months": 2.8170981
         },
         "croissance": {
           "revenueGrowth": 0.114,
@@ -3693,6 +3656,7 @@
           "returnOnAssets": null
         },
         "solidite": {
+          "ebitda": 1881815040,
           "totalDebt": 19559677952,
           "totalCash": 23853785088,
           "debtToEquity": 156.093,
@@ -3731,7 +3695,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:24.805719+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:49.937547+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3749,18 +3713,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2369565696,
+          "marketCap": 2343478784,
           "sharesOutstanding": 72463783
         },
         "valorisation": {
-          "trailingPE": 15.280374,
-          "forwardPE": 9.421106,
-          "priceToBook": 0.72177464,
-          "enterpriseToEbitda": 15.16,
-          "enterpriseToRevenue": 0.549,
+          "trailingPE": 15.112149,
+          "forwardPE": 9.317388,
+          "priceToBook": 0.7138285,
+          "enterpriseToEbitda": 15.193,
+          "enterpriseToRevenue": 0.55,
           "trailingEps": 2.14,
           "forwardEps": 3.47093,
-          "priceToSalesTrailing12Months": 0.38642624
+          "priceToSalesTrailing12Months": 0.38217202
         },
         "croissance": {
           "revenueGrowth": 0.071,
@@ -3775,6 +3739,7 @@
           "returnOnAssets": 0.00715
         },
         "solidite": {
+          "ebitda": 222000000,
           "totalDebt": 1284999936,
           "totalCash": 305000000,
           "debtToEquity": 38.951,
@@ -3784,7 +3749,7 @@
           "operatingCashflow": 395000000
         },
         "actionnaire": {
-          "dividendYield": 6.12,
+          "dividendYield": 6.1,
           "dividendRate": 2.0,
           "payoutRatio": 0.9346
         },
@@ -3813,7 +3778,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:25.235106+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:50.203092+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3831,18 +3796,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1818407424,
+          "marketCap": 1805529216,
           "sharesOutstanding": 25756480
         },
         "valorisation": {
-          "trailingPE": 6.8543687,
-          "forwardPE": 11.525308,
-          "priceToBook": 0.7343152,
-          "enterpriseToEbitda": 18.581,
-          "enterpriseToRevenue": 14.6,
+          "trailingPE": 6.8058248,
+          "forwardPE": 11.443684,
+          "priceToBook": 0.72911465,
+          "enterpriseToEbitda": 18.543,
+          "enterpriseToRevenue": 14.57,
           "trailingEps": 10.3,
           "forwardEps": 6.12565,
-          "priceToSalesTrailing12Months": 7.0425224
+          "priceToSalesTrailing12Months": 6.992646
         },
         "croissance": {
           "revenueGrowth": 0.048,
@@ -3857,6 +3822,7 @@
           "returnOnAssets": 0.02755
         },
         "solidite": {
+          "ebitda": 202878000,
           "totalDebt": 2231195904,
           "totalCash": 320468992,
           "debtToEquity": 88.651,
@@ -3896,7 +3862,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:25.462003+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:50.425375+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3914,18 +3880,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3102564608,
+          "marketCap": 3124799232,
           "sharesOutstanding": 34206886
         },
         "valorisation": {
-          "trailingPE": 22.5062,
-          "forwardPE": 10.364103,
-          "priceToBook": 1.3695527,
-          "enterpriseToEbitda": 8.585,
-          "enterpriseToRevenue": 0.737,
+          "trailingPE": 22.667492,
+          "forwardPE": 10.438377,
+          "priceToBook": 1.3793676,
+          "enterpriseToEbitda": 8.518,
+          "enterpriseToRevenue": 0.732,
           "trailingEps": 4.03,
           "forwardEps": 8.75136,
-          "priceToSalesTrailing12Months": 0.7523083
+          "priceToSalesTrailing12Months": 0.7576998
         },
         "croissance": {
           "revenueGrowth": 0.012,
@@ -3940,6 +3906,7 @@
           "returnOnAssets": 0.05561
         },
         "solidite": {
+          "ebitda": 354278016,
           "totalDebt": 273107008,
           "totalCash": 300233984,
           "debtToEquity": 12.19,
@@ -3958,7 +3925,7 @@
           "targetLowPrice": 75.0,
           "targetHighPrice": 143.0,
           "numberOfAnalystOpinions": 6,
-          "recommendationMean": null
+          "recommendationMean": 1.83333
         }
       },
       "evaluation": {
@@ -3977,7 +3944,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:25.683046+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:50.589790+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -3995,18 +3962,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 465899840,
+          "marketCap": 469005856,
           "sharesOutstanding": 19412494
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 4.6829267,
-          "priceToBook": -0.37089697,
+          "forwardPE": 4.714146,
+          "priceToBook": -0.3733696,
           "enterpriseToEbitda": 5.026,
           "enterpriseToRevenue": 0.318,
           "trailingEps": -62.06,
           "forwardEps": 5.125,
-          "priceToSalesTrailing12Months": 0.06303611
+          "priceToSalesTrailing12Months": 0.06345635
         },
         "croissance": {
           "revenueGrowth": -0.152,
@@ -4021,6 +3988,7 @@
           "returnOnAssets": 0.0232
         },
         "solidite": {
+          "ebitda": 468000000,
           "totalDebt": 3614000128,
           "totalCash": 1735000064,
           "debtToEquity": null,
@@ -4035,7 +4003,7 @@
           "payoutRatio": 0.0
         },
         "estimations": {
-          "targetMeanPrice": 32.18,
+          "targetMeanPrice": 31.46,
           "targetLowPrice": 27.0,
           "targetHighPrice": 36.0,
           "numberOfAnalystOpinions": 5,
@@ -4058,7 +4026,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:25.905878+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:50.752050+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4076,18 +4044,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 7669517312,
+          "marketCap": 7843652096,
           "sharesOutstanding": 757109332
         },
         "valorisation": {
-          "trailingPE": 8.441667,
-          "forwardPE": 7.5269537,
-          "priceToBook": 0.7611391,
-          "enterpriseToEbitda": 13.359,
-          "enterpriseToRevenue": 1.666,
+          "trailingPE": 8.633332,
+          "forwardPE": 7.6978517,
+          "priceToBook": 0.77842057,
+          "enterpriseToEbitda": 13.418,
+          "enterpriseToRevenue": 1.673,
           "trailingEps": 1.2,
           "forwardEps": 1.34583,
-          "priceToSalesTrailing12Months": 0.30649504
+          "priceToSalesTrailing12Months": 0.31345394
         },
         "croissance": {
           "revenueGrowth": -0.024,
@@ -4102,6 +4070,7 @@
           "returnOnAssets": 0.0266
         },
         "solidite": {
+          "ebitda": 3120049920,
           "totalDebt": 35711000576,
           "totalCash": 1863000064,
           "debtToEquity": 323.674,
@@ -4120,7 +4089,7 @@
           "targetLowPrice": 9.7,
           "targetHighPrice": 16.0,
           "numberOfAnalystOpinions": 9,
-          "recommendationMean": null
+          "recommendationMean": 2.0
         }
       },
       "evaluation": {
@@ -4139,7 +4108,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:26.129054+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:50.974193+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4164,8 +4133,8 @@
           "trailingPE": 22.52595,
           "forwardPE": 12.895839,
           "priceToBook": 1.5370811,
-          "enterpriseToEbitda": 7.094,
-          "enterpriseToRevenue": 1.236,
+          "enterpriseToEbitda": 7.082,
+          "enterpriseToRevenue": 1.234,
           "trailingEps": 2.89,
           "forwardEps": 5.04814,
           "priceToSalesTrailing12Months": 1.2781645
@@ -4183,6 +4152,7 @@
           "returnOnAssets": 0.06232
         },
         "solidite": {
+          "ebitda": 357702016,
           "totalDebt": 333518016,
           "totalCash": 435904000,
           "debtToEquity": 19.419,
@@ -4220,7 +4190,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:26.355002+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:51.133303+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4238,18 +4208,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 10704335872,
+          "marketCap": 10822289408,
           "sharesOutstanding": 117954114
         },
         "valorisation": {
-          "trailingPE": 23.26923,
-          "forwardPE": 19.36661,
-          "priceToBook": 2.485552,
-          "enterpriseToEbitda": 9.944,
-          "enterpriseToRevenue": 2.618,
+          "trailingPE": 23.52564,
+          "forwardPE": 19.580015,
+          "priceToBook": 2.5129411,
+          "enterpriseToEbitda": 9.927,
+          "enterpriseToRevenue": 2.613,
           "trailingEps": 3.9,
           "forwardEps": 4.6859,
-          "priceToSalesTrailing12Months": 2.6823876
+          "priceToSalesTrailing12Months": 2.7119455
         },
         "croissance": {
           "revenueGrowth": -0.039,
@@ -4264,6 +4234,7 @@
           "returnOnAssets": 0.07231
         },
         "solidite": {
+          "ebitda": 1050600000,
           "totalDebt": 421800000,
           "totalCash": 657699968,
           "debtToEquity": 9.811,
@@ -4302,7 +4273,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:26.646221+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:51.348131+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4320,18 +4291,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 10710895616,
+          "marketCap": 10817667072,
           "sharesOutstanding": 2809783802
         },
         "valorisation": {
-          "trailingPE": 42.355553,
-          "forwardPE": 29.44994,
-          "priceToBook": 0.5200546,
-          "enterpriseToEbitda": -116.51,
-          "enterpriseToRevenue": 3.134,
+          "trailingPE": 42.777775,
+          "forwardPE": 29.743511,
+          "priceToBook": 0.52523875,
+          "enterpriseToEbitda": -117.202,
+          "enterpriseToRevenue": 3.152,
           "trailingEps": 0.09,
           "forwardEps": 0.12944,
-          "priceToSalesTrailing12Months": 3.543486
+          "priceToSalesTrailing12Months": 3.5788093
         },
         "croissance": {
           "revenueGrowth": 0.063,
@@ -4346,6 +4317,7 @@
           "returnOnAssets": -0.00484
         },
         "solidite": {
+          "ebitda": -81300000,
           "totalDebt": 136300000,
           "totalCash": 1582499968,
           "debtToEquity": 0.655,
@@ -4379,7 +4351,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:26.866568+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:51.513677+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4397,18 +4369,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 14484064256,
+          "marketCap": 14400060416,
           "sharesOutstanding": 442126512
         },
         "valorisation": {
-          "trailingPE": 28.99115,
-          "forwardPE": 20.181236,
-          "priceToBook": 8.775783,
-          "enterpriseToEbitda": 13.633,
-          "enterpriseToRevenue": 2.474,
+          "trailingPE": 28.82301,
+          "forwardPE": 20.116364,
+          "priceToBook": 8.724886,
+          "enterpriseToEbitda": 13.513,
+          "enterpriseToRevenue": 2.452,
           "trailingEps": 1.13,
-          "forwardEps": 1.62329,
-          "priceToSalesTrailing12Months": 2.1463914
+          "forwardEps": 1.61908,
+          "priceToSalesTrailing12Months": 2.1339428
         },
         "croissance": {
           "revenueGrowth": 0.02,
@@ -4423,6 +4395,7 @@
           "returnOnAssets": 0.09711
         },
         "solidite": {
+          "ebitda": 1224600064,
           "totalDebt": 3042099968,
           "totalCash": 942099968,
           "debtToEquity": 178.527,
@@ -4459,7 +4432,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:27.115599+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:51.673528+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4477,18 +4450,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2261528320,
+          "marketCap": 2264300032,
           "sharesOutstanding": 138574050
         },
         "valorisation": {
-          "trailingPE": 7.6981134,
-          "forwardPE": 8.461966,
-          "priceToBook": 0.66158587,
-          "enterpriseToEbitda": 14.188,
-          "enterpriseToRevenue": 8.847,
+          "trailingPE": 7.7075477,
+          "forwardPE": 8.472336,
+          "priceToBook": 0.66239667,
+          "enterpriseToEbitda": 14.204,
+          "enterpriseToRevenue": 8.857,
           "trailingEps": 2.12,
           "forwardEps": 1.92863,
-          "priceToSalesTrailing12Months": 4.0214458
+          "priceToSalesTrailing12Months": 4.0263743
         },
         "croissance": {
           "revenueGrowth": -0.013,
@@ -4503,6 +4476,7 @@
           "returnOnAssets": 0.03199
         },
         "solidite": {
+          "ebitda": 350659008,
           "totalDebt": 2793530112,
           "totalCash": 85360000,
           "debtToEquity": 81.591,
@@ -4540,88 +4514,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:27.402871+00:00",
-      "periode_comptable": "NON_CERTIFIEE",
-      "date_publication_financiere": "NON_DISPONIBLE",
-      "valide_par_document_primaire": false,
-      "achat_autorise": false
-    },
-    "CLARI.PA": {
-      "ticker": "CLARI.PA",
-      "donnees": {
-        "identite": {
-          "longName": "Clariane SE",
-          "shortName": "CLARIANE SE",
-          "sector": "Healthcare",
-          "industry": "Medical Care Facilities",
-          "country": "France",
-          "currency": "EUR",
-          "financialCurrency": "EUR",
-          "quoteType": "EQUITY",
-          "marketCap": 1649235328,
-          "sharesOutstanding": 357286663
-        },
-        "valorisation": {
-          "trailingPE": 153.86667,
-          "forwardPE": 16.646233,
-          "priceToBook": 0.45536157,
-          "enterpriseToEbitda": 13.859,
-          "enterpriseToRevenue": 1.658,
-          "trailingEps": 0.03,
-          "forwardEps": 0.2773,
-          "priceToSalesTrailing12Months": 0.30804822
-        },
-        "croissance": {
-          "revenueGrowth": 0.016,
-          "earningsGrowth": null,
-          "earningsQuarterlyGrowth": null
-        },
-        "rentabilite": {
-          "profitMargins": 0.00235,
-          "operatingMargins": 0.09384,
-          "grossMargins": 0.31274998,
-          "returnOnEquity": 0.00672,
-          "returnOnAssets": 0.02183
-        },
-        "solidite": {
-          "totalDebt": 8347006976,
-          "totalCash": 1418546944,
-          "debtToEquity": 213.12,
-          "currentRatio": 0.841,
-          "quickRatio": 0.779,
-          "freeCashflow": 898725376,
-          "operatingCashflow": 1103586048
-        },
-        "actionnaire": {
-          "dividendYield": 0.0,
-          "dividendRate": null,
-          "payoutRatio": 0.0
-        },
-        "estimations": {
-          "targetMeanPrice": 4.6,
-          "targetLowPrice": 4.6,
-          "targetHighPrice": 4.6,
-          "numberOfAnalystOpinions": 3,
-          "recommendationMean": 2.33333
-        }
-      },
-      "evaluation": {
-        "score_observe_sur_indicateurs_disponibles_100": 55.6,
-        "couverture_score_pct": 90.0,
-        "criteres_positifs": [
-          "PER_FORWARD_POSITIF",
-          "CROISSANCE_CA_POSITIVE",
-          "MARGE_NETTE_POSITIVE",
-          "FCF_POSITIF"
-        ],
-        "criteres_non_evaluables": [
-          "CROISSANCE_BPA_POSITIVE"
-        ],
-        "comparable_avec_secteur_financier": true,
-        "decision": "EXPLORATOIRE_NON_VALIDE"
-      },
-      "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:27.626418+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:51.839012+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4639,18 +4532,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2387601408,
+          "marketCap": 2380126208,
           "sharesOutstanding": 149505412
         },
         "valorisation": {
-          "trailingPE": 11.82963,
-          "forwardPE": 9.696241,
-          "priceToBook": 1.1151456,
-          "enterpriseToEbitda": 18.117,
-          "enterpriseToRevenue": 3.3,
+          "trailingPE": 11.792592,
+          "forwardPE": 10.299208,
+          "priceToBook": 1.1116542,
+          "enterpriseToEbitda": 18.099,
+          "enterpriseToRevenue": 3.297,
           "trailingEps": 1.35,
-          "forwardEps": 1.64703,
-          "priceToSalesTrailing12Months": 1.3116375
+          "forwardEps": 1.54575,
+          "priceToSalesTrailing12Months": 1.307531
         },
         "croissance": {
           "revenueGrowth": -0.039,
@@ -4665,6 +4558,7 @@
           "returnOnAssets": 0.0242
         },
         "solidite": {
+          "ebitda": 331612000,
           "totalDebt": 4637471232,
           "totalCash": 1018030016,
           "debtToEquity": 216.536,
@@ -4699,7 +4593,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:27.854109+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:52.005964+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4717,18 +4611,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 4886095360,
+          "marketCap": 4866179072,
           "sharesOutstanding": 110645272
         },
         "valorisation": {
-          "trailingPE": 7.510204,
-          "forwardPE": 8.802143,
-          "priceToBook": 0.57804835,
-          "enterpriseToEbitda": 18.998,
-          "enterpriseToRevenue": 16.11,
+          "trailingPE": 7.479592,
+          "forwardPE": 8.766265,
+          "priceToBook": 0.5756921,
+          "enterpriseToEbitda": 19.036,
+          "enterpriseToRevenue": 16.142,
           "trailingEps": 5.88,
           "forwardEps": 5.01696,
-          "priceToSalesTrailing12Months": 4.170447
+          "priceToSalesTrailing12Months": 4.1534476
         },
         "croissance": {
           "revenueGrowth": 0.045,
@@ -4743,6 +4637,7 @@
           "returnOnAssets": 0.02113
         },
         "solidite": {
+          "ebitda": 993500032,
           "totalDebt": 10486400000,
           "totalCash": 665500032,
           "debtToEquity": 83.059,
@@ -4779,7 +4674,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:28.242959+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:52.261972+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4797,18 +4692,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1318992000,
+          "marketCap": 1303167232,
           "sharesOutstanding": 158247396
         },
         "valorisation": {
-          "trailingPE": 10.042169,
-          "forwardPE": 6.639001,
-          "priceToBook": 1.1221056,
+          "trailingPE": 8.760638,
+          "forwardPE": 6.5178156,
+          "priceToBook": 1.1086429,
           "enterpriseToEbitda": null,
           "enterpriseToRevenue": null,
-          "trailingEps": 0.83,
-          "forwardEps": 1.25546,
-          "priceToSalesTrailing12Months": 0.31611553
+          "trailingEps": 0.94,
+          "forwardEps": 1.26346,
+          "priceToSalesTrailing12Months": 0.31232288
         },
         "croissance": {
           "revenueGrowth": 0.429,
@@ -4823,6 +4718,7 @@
           "returnOnAssets": 0.04959
         },
         "solidite": {
+          "ebitda": 338400000,
           "totalDebt": 1286400000,
           "totalCash": 283100000,
           "debtToEquity": 101.539,
@@ -4837,7 +4733,7 @@
           "payoutRatio": 0.1566
         },
         "estimations": {
-          "targetMeanPrice": 10.03,
+          "targetMeanPrice": 9.86,
           "targetLowPrice": 8.9,
           "targetHighPrice": 11.5,
           "numberOfAnalystOpinions": 5,
@@ -4862,7 +4758,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:28.469179+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:52.435147+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4880,18 +4776,18 @@
           "currency": "EUR",
           "financialCurrency": "USD",
           "quoteType": "EQUITY",
-          "marketCap": 522341568,
+          "marketCap": 457442688,
           "sharesOutstanding": 315043169
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": -11.127517,
-          "priceToBook": 3.9379077,
-          "enterpriseToEbitda": -1.762,
-          "enterpriseToRevenue": 97.096,
+          "forwardPE": -9.7449665,
+          "priceToBook": 3.4486382,
+          "enterpriseToEbitda": -1.538,
+          "enterpriseToRevenue": 84.733,
           "trailingEps": -0.52,
           "forwardEps": -0.149,
-          "priceToSalesTrailing12Months": 139.81305
+          "priceToSalesTrailing12Months": 122.44183
         },
         "croissance": {
           "revenueGrowth": -0.429,
@@ -4906,6 +4802,7 @@
           "returnOnAssets": -0.79917
         },
         "solidite": {
+          "ebitda": -205862000,
           "totalDebt": 7500000,
           "totalCash": 165700000,
           "debtToEquity": 5.047,
@@ -4939,7 +4836,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:28.690412+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:52.648424+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -4957,18 +4854,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 5722670592,
+          "marketCap": 5790747136,
           "sharesOutstanding": 212738689
         },
         "valorisation": {
-          "trailingPE": 17.697369,
-          "forwardPE": 16.465387,
-          "priceToBook": 2.4854476,
-          "enterpriseToEbitda": 10.313,
-          "enterpriseToRevenue": 2.254,
-          "trailingEps": 1.52,
-          "forwardEps": 1.63373,
-          "priceToSalesTrailing12Months": 1.5301259
+          "trailingPE": 17.79085,
+          "forwardPE": 16.590075,
+          "priceToBook": 2.5150142,
+          "enterpriseToEbitda": 10.443,
+          "enterpriseToRevenue": 2.282,
+          "trailingEps": 1.53,
+          "forwardEps": 1.64074,
+          "priceToSalesTrailing12Months": 1.5483282
         },
         "croissance": {
           "revenueGrowth": 0.038,
@@ -4983,6 +4880,7 @@
           "returnOnAssets": 0.0371
         },
         "solidite": {
+          "ebitda": 817299968,
           "totalDebt": 3910500096,
           "totalCash": 1328999936,
           "debtToEquity": 161.131,
@@ -4997,7 +4895,7 @@
           "payoutRatio": 0.42430001
         },
         "estimations": {
-          "targetMeanPrice": 29.35,
+          "targetMeanPrice": 29.24167,
           "targetLowPrice": 22.4,
           "targetHighPrice": 37.0,
           "numberOfAnalystOpinions": 12,
@@ -5022,7 +4920,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:28.912144+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:52.823678+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5040,18 +4938,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 22517522432,
+          "marketCap": 23159769088,
           "sharesOutstanding": 97309955
         },
         "valorisation": {
-          "trailingPE": 69.48949,
-          "forwardPE": 38.169765,
-          "priceToBook": 5.1506925,
-          "enterpriseToEbitda": 29.564,
-          "enterpriseToRevenue": 8.068,
+          "trailingPE": 71.47147,
+          "forwardPE": 39.258446,
+          "priceToBook": 5.2976007,
+          "enterpriseToEbitda": 29.844,
+          "enterpriseToRevenue": 8.145,
           "trailingEps": 3.33,
           "forwardEps": 6.06239,
-          "priceToSalesTrailing12Months": 7.3553023
+          "priceToSalesTrailing12Months": 7.5650907
         },
         "croissance": {
           "revenueGrowth": 0.08,
@@ -5066,6 +4964,7 @@
           "returnOnAssets": 0.04613
         },
         "solidite": {
+          "ebitda": 835500032,
           "totalDebt": 2310400000,
           "totalCash": 172000000,
           "debtToEquity": 52.624,
@@ -5102,7 +5001,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:29.141069+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:53.048452+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5120,18 +5019,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 5893848064,
+          "marketCap": 5922528768,
           "sharesOutstanding": 239004379
         },
         "valorisation": {
-          "trailingPE": 16.117647,
-          "forwardPE": 11.341893,
-          "priceToBook": 1.5328195,
-          "enterpriseToEbitda": 6.355,
-          "enterpriseToRevenue": 1.974,
+          "trailingPE": 16.19608,
+          "forwardPE": 11.397085,
+          "priceToBook": 1.5402786,
+          "enterpriseToEbitda": 6.38,
+          "enterpriseToRevenue": 1.982,
           "trailingEps": 1.53,
           "forwardEps": 2.17424,
-          "priceToSalesTrailing12Months": 1.2001809
+          "priceToSalesTrailing12Months": 1.2060212
         },
         "croissance": {
           "revenueGrowth": 0.049,
@@ -5146,6 +5045,7 @@
           "returnOnAssets": 0.04188
         },
         "solidite": {
+          "ebitda": 1525699968,
           "totalDebt": 4816900096,
           "totalCash": 446600000,
           "debtToEquity": 138.656,
@@ -5185,7 +5085,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:29.369266+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:53.201687+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5203,18 +5103,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1752515584,
+          "marketCap": 1776654848,
           "sharesOutstanding": 160928873
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 54.45,
-          "priceToBook": 1.2927351,
-          "enterpriseToEbitda": 17.426,
-          "enterpriseToRevenue": 1.656,
+          "forwardPE": 55.2,
+          "priceToBook": 1.3105414,
+          "enterpriseToEbitda": 17.372,
+          "enterpriseToRevenue": 1.651,
           "trailingEps": -1.22,
           "forwardEps": 0.2,
-          "priceToSalesTrailing12Months": 0.29215908
+          "priceToSalesTrailing12Months": 0.2961833
         },
         "croissance": {
           "revenueGrowth": 0.035,
@@ -5229,6 +5129,7 @@
           "returnOnAssets": 0.01217
         },
         "solidite": {
+          "ebitda": 570004992,
           "totalDebt": 8020633088,
           "totalCash": 590886016,
           "debtToEquity": 380.545,
@@ -5265,7 +5166,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:29.594264+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:53.416352+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5283,18 +5184,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 17564233728,
+          "marketCap": 17803610112,
           "sharesOutstanding": 99740109
         },
         "valorisation": {
-          "trailingPE": 24.057377,
-          "forwardPE": 18.861317,
-          "priceToBook": 3.6797128,
-          "enterpriseToEbitda": 15.752,
-          "enterpriseToRevenue": 9.425,
+          "trailingPE": 24.385246,
+          "forwardPE": 19.11837,
+          "priceToBook": 3.729862,
+          "enterpriseToEbitda": 15.899,
+          "enterpriseToRevenue": 9.513,
           "trailingEps": 7.32,
           "forwardEps": 9.33657,
-          "priceToSalesTrailing12Months": 8.469067
+          "priceToSalesTrailing12Months": 8.584488
         },
         "croissance": {
           "revenueGrowth": 0.249,
@@ -5309,6 +5210,7 @@
           "returnOnAssets": 0.00183
         },
         "solidite": {
+          "ebitda": 1240946048,
           "totalDebt": 3036900096,
           "totalCash": 1529500032,
           "debtToEquity": 60.139,
@@ -5346,7 +5248,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:29.814040+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:53.629415+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5364,18 +5266,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1083190784,
+          "marketCap": 1050347712,
           "sharesOutstanding": 63159818
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 15.958387,
-          "priceToBook": 1.113564,
-          "enterpriseToEbitda": 17.613,
-          "enterpriseToRevenue": 1.119,
+          "forwardPE": 15.474518,
+          "priceToBook": 1.0798,
+          "enterpriseToEbitda": 17.58,
+          "enterpriseToRevenue": 1.117,
           "trailingEps": -12.48,
           "forwardEps": 1.07467,
-          "priceToSalesTrailing12Months": 0.3603429
+          "priceToSalesTrailing12Months": 0.34941706
         },
         "croissance": {
           "revenueGrowth": 0.157,
@@ -5390,6 +5292,7 @@
           "returnOnAssets": -0.00851
         },
         "solidite": {
+          "ebitda": 191000000,
           "totalDebt": 3119000064,
           "totalCash": 1252000000,
           "debtToEquity": 215.549,
@@ -5404,9 +5307,9 @@
           "payoutRatio": 3.0333
         },
         "estimations": {
-          "targetMeanPrice": 33.96969,
+          "targetMeanPrice": 29.80303,
           "targetLowPrice": 20.0,
-          "targetHighPrice": 50.0,
+          "targetHighPrice": 48.0,
           "numberOfAnalystOpinions": 6,
           "recommendationMean": 2.5
         }
@@ -5426,7 +5329,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:30.102541+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:53.797494+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5444,18 +5347,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1991693824,
+          "marketCap": 2009361152,
           "sharesOutstanding": 1177820111
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": -8.900937,
-          "priceToBook": 0.5500976,
-          "enterpriseToEbitda": 6.071,
-          "enterpriseToRevenue": 2.802,
+          "forwardPE": -8.979893,
+          "priceToBook": 0.55497724,
+          "enterpriseToEbitda": 6.014,
+          "enterpriseToRevenue": 2.776,
           "trailingEps": -0.52,
           "forwardEps": -0.18998,
-          "priceToSalesTrailing12Months": 1.6115332
+          "priceToSalesTrailing12Months": 1.6258283
         },
         "croissance": {
           "revenueGrowth": 0.011,
@@ -5470,6 +5373,7 @@
           "returnOnAssets": -0.00546
         },
         "solidite": {
+          "ebitda": 570499968,
           "totalDebt": 3168800000,
           "totalCash": 1762899968,
           "debtToEquity": 85.955,
@@ -5506,7 +5410,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:30.319764+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:53.957941+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5524,18 +5428,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2166808064,
+          "marketCap": 2180382720,
           "sharesOutstanding": 16967958
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 32.466953,
-          "priceToBook": -10.116454,
-          "enterpriseToEbitda": 36.119,
-          "enterpriseToRevenue": 3.871,
+          "forwardPE": 32.67035,
+          "priceToBook": -10.179831,
+          "enterpriseToEbitda": 36.327,
+          "enterpriseToRevenue": 3.894,
           "trailingEps": -4.89,
           "forwardEps": 3.93323,
-          "priceToSalesTrailing12Months": 4.0653973
+          "priceToSalesTrailing12Months": 4.0908666
         },
         "croissance": {
           "revenueGrowth": 0.247,
@@ -5550,6 +5454,7 @@
           "returnOnAssets": 0.01919
         },
         "solidite": {
+          "ebitda": 57128000,
           "totalDebt": 403611008,
           "totalCash": 503287008,
           "debtToEquity": 120.799,
@@ -5588,7 +5493,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:30.578575+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:54.114678+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5606,18 +5511,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3288679168,
+          "marketCap": 3225337856,
           "sharesOutstanding": 50673020
         },
         "valorisation": {
-          "trailingPE": 154.52382,
-          "forwardPE": 26.593784,
-          "priceToBook": 7.3283653,
-          "enterpriseToEbitda": 33.411,
-          "enterpriseToRevenue": 6.984,
+          "trailingPE": 151.54762,
+          "forwardPE": 26.081577,
+          "priceToBook": 7.1872177,
+          "enterpriseToEbitda": 32.901,
+          "enterpriseToRevenue": 6.877,
           "trailingEps": 0.42,
           "forwardEps": 2.44042,
-          "priceToSalesTrailing12Months": 6.554078
+          "priceToSalesTrailing12Months": 6.427844
         },
         "croissance": {
           "revenueGrowth": 0.153,
@@ -5632,6 +5537,7 @@
           "returnOnAssets": 0.06191
         },
         "solidite": {
+          "ebitda": 104887000,
           "totalDebt": 269472000,
           "totalCash": 69234000,
           "debtToEquity": 59.765,
@@ -5646,9 +5552,9 @@
           "payoutRatio": 0.76629996
         },
         "estimations": {
-          "targetMeanPrice": 69.85,
-          "targetLowPrice": 63.0,
-          "targetHighPrice": 75.0,
+          "targetMeanPrice": 71.25,
+          "targetLowPrice": 67.0,
+          "targetHighPrice": 80.0,
           "numberOfAnalystOpinions": 10,
           "recommendationMean": 1.6
         }
@@ -5668,7 +5574,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:30.864370+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:54.281393+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5686,18 +5592,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3108740864,
+          "marketCap": 3085882368,
           "sharesOutstanding": 45716777
         },
         "valorisation": {
-          "trailingPE": 36.363636,
-          "forwardPE": 18.827595,
-          "priceToBook": 2.7409408,
-          "enterpriseToEbitda": 13.842,
-          "enterpriseToRevenue": 1.838,
+          "trailingPE": 36.096256,
+          "forwardPE": 18.689156,
+          "priceToBook": 2.7207868,
+          "enterpriseToEbitda": 13.692,
+          "enterpriseToRevenue": 1.818,
           "trailingEps": 1.87,
           "forwardEps": 3.61172,
-          "priceToSalesTrailing12Months": 1.6837863
+          "priceToSalesTrailing12Months": 1.6714054
         },
         "croissance": {
           "revenueGrowth": 0.044,
@@ -5712,6 +5618,7 @@
           "returnOnAssets": 0.05011
         },
         "solidite": {
+          "ebitda": 245192992,
           "totalDebt": 511807008,
           "totalCash": 246756000,
           "debtToEquity": 44.769,
@@ -5748,7 +5655,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:31.089490+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:54.448659+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5766,18 +5673,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2833304832,
+          "marketCap": 2787215104,
           "sharesOutstanding": 242577479
         },
         "valorisation": {
-          "trailingPE": 14.243903,
-          "forwardPE": 6.0974655,
-          "priceToBook": 0.82842755,
-          "enterpriseToEbitda": 3.404,
-          "enterpriseToRevenue": 0.36,
+          "trailingPE": 14.012195,
+          "forwardPE": 5.998277,
+          "priceToBook": 0.8149514,
+          "enterpriseToEbitda": 3.389,
+          "enterpriseToRevenue": 0.359,
           "trailingEps": 0.82,
           "forwardEps": 1.91555,
-          "priceToSalesTrailing12Months": 0.137399
+          "priceToSalesTrailing12Months": 0.13516392
         },
         "croissance": {
           "revenueGrowth": -0.026,
@@ -5792,6 +5699,7 @@
           "returnOnAssets": 0.03669
         },
         "solidite": {
+          "ebitda": 2182000128,
           "totalDebt": 6887000064,
           "totalCash": 3043000064,
           "debtToEquity": 165.275,
@@ -5828,7 +5736,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:31.339704+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:54.662885+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5846,18 +5754,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1786199936,
+          "marketCap": 1705204608,
           "sharesOutstanding": 195640735
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 3.9609544,
-          "priceToBook": 0.880764,
-          "enterpriseToEbitda": 4.476,
-          "enterpriseToRevenue": 0.442,
-          "trailingEps": -6.23,
+          "forwardPE": 3.7813447,
+          "priceToBook": 0.84082574,
+          "enterpriseToEbitda": 4.459,
+          "enterpriseToRevenue": 0.44,
+          "trailingEps": -6.36,
           "forwardEps": 2.305,
-          "priceToSalesTrailing12Months": 0.0855886
+          "priceToSalesTrailing12Months": 0.08170759
         },
         "croissance": {
           "revenueGrowth": -0.043,
@@ -5872,6 +5780,7 @@
           "returnOnAssets": 0.02451
         },
         "solidite": {
+          "ebitda": 2059699968,
           "totalDebt": 9715900416,
           "totalCash": 4065999872,
           "debtToEquity": 254.917,
@@ -5886,7 +5795,7 @@
           "payoutRatio": 0.4464
         },
         "estimations": {
-          "targetMeanPrice": 13.71923,
+          "targetMeanPrice": 14.06538,
           "targetLowPrice": 9.85,
           "targetHighPrice": 32.0,
           "numberOfAnalystOpinions": 13,
@@ -5907,7 +5816,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:31.560913+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:54.821801+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -5925,18 +5834,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 11350084608,
+          "marketCap": 11317532672,
           "sharesOutstanding": 542547073
         },
         "valorisation": {
-          "trailingPE": 34.866665,
-          "forwardPE": 32.672695,
-          "priceToBook": 4.645792,
-          "enterpriseToEbitda": 17.438,
-          "enterpriseToRevenue": 8.84,
+          "trailingPE": 34.766666,
+          "forwardPE": 32.578987,
+          "priceToBook": 4.6324677,
+          "enterpriseToEbitda": 17.488,
+          "enterpriseToRevenue": 8.865,
           "trailingEps": 0.6,
           "forwardEps": 0.64029,
-          "priceToSalesTrailing12Months": 6.5607424
+          "priceToSalesTrailing12Months": 6.5419264
         },
         "croissance": {
           "revenueGrowth": 0.108,
@@ -5951,6 +5860,7 @@
           "returnOnAssets": 0.04732
         },
         "solidite": {
+          "ebitda": 877000000,
           "totalDebt": 5304000000,
           "totalCash": 1360999936,
           "debtToEquity": 217.021,
@@ -5988,7 +5898,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:31.783144+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:54.980987+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6006,18 +5916,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 4699496960,
+          "marketCap": 4618088448,
           "sharesOutstanding": 74007821
         },
         "valorisation": {
-          "trailingPE": 29.128439,
-          "forwardPE": 9.607267,
-          "priceToBook": 0.46306422,
-          "enterpriseToEbitda": 18.539,
-          "enterpriseToRevenue": 13.081,
+          "trailingPE": 28.623854,
+          "forwardPE": 9.440842,
+          "priceToBook": 0.45504266,
+          "enterpriseToEbitda": 18.503,
+          "enterpriseToRevenue": 13.055,
           "trailingEps": 2.18,
           "forwardEps": 6.60958,
-          "priceToSalesTrailing12Months": 5.3179116
+          "priceToSalesTrailing12Months": 5.2257905
         },
         "croissance": {
           "revenueGrowth": 0.041,
@@ -6032,6 +5942,7 @@
           "returnOnAssets": 0.02122
         },
         "solidite": {
+          "ebitda": 623523008,
           "totalDebt": 7094211072,
           "totalCash": 254884000,
           "debtToEquity": 69.734,
@@ -6068,89 +5979,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:32.015522+00:00",
-      "periode_comptable": "NON_CERTIFIEE",
-      "date_publication_financiere": "NON_DISPONIBLE",
-      "valide_par_document_primaire": false,
-      "achat_autorise": false
-    },
-    "GTT.PA": {
-      "ticker": "GTT.PA",
-      "donnees": {
-        "identite": {
-          "longName": "Gaztransport & Technigaz SA",
-          "shortName": "GAZTRANSPORT & TECHNIGAZ",
-          "sector": "Energy",
-          "industry": "Oil & Gas Equipment & Services",
-          "country": "France",
-          "currency": "EUR",
-          "financialCurrency": "EUR",
-          "quoteType": "EQUITY",
-          "marketCap": 7419274752,
-          "sharesOutstanding": 37059315
-        },
-        "valorisation": {
-          "trailingPE": 16.795301,
-          "forwardPE": 16.332216,
-          "priceToBook": 12.093753,
-          "enterpriseToEbitda": 13.176,
-          "enterpriseToRevenue": 8.912,
-          "trailingEps": 11.92,
-          "forwardEps": 12.25798,
-          "priceToSalesTrailing12Months": 9.254428
-        },
-        "croissance": {
-          "revenueGrowth": -0.004,
-          "earningsGrowth": 0.166,
-          "earningsQuarterlyGrowth": 0.169
-        },
-        "rentabilite": {
-          "profitMargins": 0.55382,
-          "operatingMargins": 0.70088995,
-          "grossMargins": 0.96769,
-          "returnOnEquity": 0.79594004,
-          "returnOnAssets": 0.36543
-        },
-        "solidite": {
-          "totalDebt": 102300000,
-          "totalCash": 381900000,
-          "debtToEquity": 16.626,
-          "currentRatio": 1.951,
-          "quickRatio": 1.868,
-          "freeCashflow": 331628000,
-          "operatingCashflow": 488800000
-        },
-        "actionnaire": {
-          "dividendYield": 4.3,
-          "dividendRate": 8.6,
-          "payoutRatio": 0.75
-        },
-        "estimations": {
-          "targetMeanPrice": 233.83333,
-          "targetLowPrice": 184.0,
-          "targetHighPrice": 275.0,
-          "numberOfAnalystOpinions": 12,
-          "recommendationMean": null
-        }
-      },
-      "evaluation": {
-        "score_observe_sur_indicateurs_disponibles_100": 85.0,
-        "couverture_score_pct": 100.0,
-        "criteres_positifs": [
-          "PER_TTM_POSITIF",
-          "PER_FORWARD_POSITIF",
-          "CROISSANCE_BPA_POSITIVE",
-          "ROE_SUP_10",
-          "MARGE_OPERATIONNELLE_SUP_10",
-          "MARGE_NETTE_POSITIVE",
-          "FCF_POSITIF"
-        ],
-        "criteres_non_evaluables": [],
-        "comparable_avec_secteur_financier": true,
-        "decision": "EXPLORATOIRE_NON_VALIDE"
-      },
-      "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:32.237850+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:55.137792+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6168,18 +5997,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1097947136,
+          "marketCap": 1089606400,
           "sharesOutstanding": 75825077
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 5.2063484,
-          "priceToBook": 0.30733964,
-          "enterpriseToEbitda": 16.872,
-          "enterpriseToRevenue": 3.284,
+          "forwardPE": 5.166797,
+          "priceToBook": 0.3050049,
+          "enterpriseToEbitda": 16.884,
+          "enterpriseToRevenue": 3.287,
           "trailingEps": -2.47,
           "forwardEps": 2.78122,
-          "priceToSalesTrailing12Months": 0.8329139
+          "priceToSalesTrailing12Months": 0.82658654
         },
         "croissance": {
           "revenueGrowth": -0.03,
@@ -6194,6 +6023,7 @@
           "returnOnAssets": 0.01586
         },
         "solidite": {
+          "ebitda": 256600000,
           "totalDebt": 4008699904,
           "totalCash": 781500032,
           "debtToEquity": 112.106,
@@ -6231,7 +6061,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:32.481340+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:55.294883+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6256,8 +6086,8 @@
           "trailingPE": 41.41675,
           "forwardPE": 27.7883,
           "priceToBook": 3.8244114,
-          "enterpriseToEbitda": 45.566,
-          "enterpriseToRevenue": 1.006,
+          "enterpriseToEbitda": 45.529,
+          "enterpriseToRevenue": 1.005,
           "trailingEps": 9.67,
           "forwardEps": 14.41254,
           "priceToSalesTrailing12Months": 0.6416348
@@ -6275,6 +6105,7 @@
           "returnOnAssets": 0.03243
         },
         "solidite": {
+          "ebitda": 89618000,
           "totalDebt": 1832055040,
           "totalCash": 366568000,
           "debtToEquity": 267.102,
@@ -6311,7 +6142,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:32.705709+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:55.457427+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6329,18 +6160,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 15052236800,
+          "marketCap": 14813180928,
           "sharesOutstanding": 82432839
         },
         "valorisation": {
-          "trailingPE": 29.546926,
-          "forwardPE": 12.500924,
-          "priceToBook": 3.1953802,
-          "enterpriseToEbitda": 9.403,
-          "enterpriseToRevenue": 3.273,
+          "trailingPE": 29.077671,
+          "forwardPE": 12.302388,
+          "priceToBook": 3.144632,
+          "enterpriseToEbitda": 9.359,
+          "enterpriseToRevenue": 3.257,
           "trailingEps": 6.18,
           "forwardEps": 14.60692,
-          "priceToSalesTrailing12Months": 3.507617
+          "priceToSalesTrailing12Months": 3.4519098
         },
         "croissance": {
           "revenueGrowth": 0.187,
@@ -6355,6 +6186,7 @@
           "returnOnAssets": 0.10277
         },
         "solidite": {
+          "ebitda": 1493600000,
           "totalDebt": 963100032,
           "totalCash": 1971299968,
           "debtToEquity": 20.443,
@@ -6393,7 +6225,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:32.925036+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:55.672979+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6411,18 +6243,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1437040128,
+          "marketCap": 1455074816,
           "sharesOutstanding": 40988022
         },
         "valorisation": {
-          "trailingPE": 8.765,
-          "forwardPE": 6.2848997,
-          "priceToBook": 0.9606796,
-          "enterpriseToEbitda": 5.762,
-          "enterpriseToRevenue": 0.717,
+          "trailingPE": 8.875,
+          "forwardPE": 6.363775,
+          "priceToBook": 0.972736,
+          "enterpriseToEbitda": 5.78,
+          "enterpriseToRevenue": 0.719,
           "trailingEps": 4.0,
           "forwardEps": 5.57845,
-          "priceToSalesTrailing12Months": 0.5658184
+          "priceToSalesTrailing12Months": 0.57291937
         },
         "croissance": {
           "revenueGrowth": 0.013,
@@ -6437,6 +6269,7 @@
           "returnOnAssets": 0.06467
         },
         "solidite": {
+          "ebitda": 316060992,
           "totalDebt": 639660992,
           "totalCash": 290321984,
           "debtToEquity": 41.754,
@@ -6475,7 +6308,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:33.148358+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:55.896010+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6493,18 +6326,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3238576640,
+          "marketCap": 3224518656,
           "sharesOutstanding": 87861547
         },
         "valorisation": {
-          "trailingPE": 27.714285,
-          "forwardPE": 25.577507,
-          "priceToBook": 4.559624,
-          "enterpriseToEbitda": 21.244,
-          "enterpriseToRevenue": 3.751,
+          "trailingPE": 27.593985,
+          "forwardPE": 25.46648,
+          "priceToBook": 4.539832,
+          "enterpriseToEbitda": 21.324,
+          "enterpriseToRevenue": 3.765,
           "trailingEps": 1.33,
           "forwardEps": 1.44111,
-          "priceToSalesTrailing12Months": 3.7365592
+          "priceToSalesTrailing12Months": 3.7203395
         },
         "croissance": {
           "revenueGrowth": -0.073,
@@ -6519,6 +6352,7 @@
           "returnOnAssets": 0.10078
         },
         "solidite": {
+          "ebitda": 153028000,
           "totalDebt": 128182000,
           "totalCash": 114940000,
           "debtToEquity": 18.024,
@@ -6533,7 +6367,7 @@
           "payoutRatio": 0.75
         },
         "estimations": {
-          "targetMeanPrice": 35.47778,
+          "targetMeanPrice": 35.53333,
           "targetLowPrice": 24.0,
           "targetHighPrice": 41.0,
           "numberOfAnalystOpinions": 9,
@@ -6554,7 +6388,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:33.376165+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:56.051553+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6572,18 +6406,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 11293060096,
+          "marketCap": 11315989504,
           "sharesOutstanding": 286625891
         },
         "valorisation": {
-          "trailingPE": 8.259958,
-          "forwardPE": 13.5246935,
-          "priceToBook": 1.1929272,
-          "enterpriseToEbitda": 18.348,
-          "enterpriseToRevenue": 12.075,
+          "trailingPE": 8.27673,
+          "forwardPE": 13.552155,
+          "priceToBook": 1.1953493,
+          "enterpriseToEbitda": 18.457,
+          "enterpriseToRevenue": 12.147,
           "trailingEps": 4.77,
           "forwardEps": 2.91319,
-          "priceToSalesTrailing12Months": 6.4561286
+          "priceToSalesTrailing12Months": 6.469237
         },
         "croissance": {
           "revenueGrowth": 0.007,
@@ -6598,6 +6432,7 @@
           "returnOnAssets": 0.03206
         },
         "solidite": {
+          "ebitda": 1151200000,
           "totalDebt": 8022300160,
           "totalCash": 355000000,
           "debtToEquity": 68.996,
@@ -6637,7 +6472,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:33.664383+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:56.259919+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6655,18 +6490,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 955329280,
+          "marketCap": 966480960,
           "sharesOutstanding": 92930862
         },
         "valorisation": {
-          "trailingPE": 18.035088,
-          "forwardPE": 7.884342,
-          "priceToBook": 0.6187552,
-          "enterpriseToEbitda": 19.448,
-          "enterpriseToRevenue": 12.72,
+          "trailingPE": 18.245613,
+          "forwardPE": 7.976377,
+          "priceToBook": 0.62597805,
+          "enterpriseToEbitda": 19.526,
+          "enterpriseToRevenue": 12.771,
           "trailingEps": 0.57,
           "forwardEps": 1.30385,
-          "priceToSalesTrailing12Months": 5.1906247
+          "priceToSalesTrailing12Months": 5.251216
         },
         "croissance": {
           "revenueGrowth": 0.039,
@@ -6681,6 +6516,7 @@
           "returnOnAssets": 0.01899
         },
         "solidite": {
+          "ebitda": 120377000,
           "totalDebt": 1367405056,
           "totalCash": 45257000,
           "debtToEquity": 84.887,
@@ -6718,7 +6554,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:33.887039+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:56.434225+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6736,18 +6572,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3488441856,
+          "marketCap": 3426597120,
           "sharesOutstanding": 38653096
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 17.9602,
-          "priceToBook": 1.1379541,
-          "enterpriseToEbitda": 9.061,
-          "enterpriseToRevenue": 1.212,
+          "forwardPE": 17.64179,
+          "priceToBook": 1.1177799,
+          "enterpriseToEbitda": 9.019,
+          "enterpriseToRevenue": 1.206,
           "trailingEps": -2.36,
           "forwardEps": 5.025,
-          "priceToSalesTrailing12Months": 0.4413347
+          "priceToSalesTrailing12Months": 0.4335105
         },
         "croissance": {
           "revenueGrowth": 0.032,
@@ -6762,6 +6598,7 @@
           "returnOnAssets": 0.0378
         },
         "solidite": {
+          "ebitda": 1057299968,
           "totalDebt": 5646700032,
           "totalCash": 1468999936,
           "debtToEquity": 113.442,
@@ -6798,7 +6635,89 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:34.108974+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:56.653151+00:00",
+      "periode_comptable": "NON_CERTIFIEE",
+      "date_publication_financiere": "NON_DISPONIBLE",
+      "valide_par_document_primaire": false,
+      "achat_autorise": false
+    },
+    "MMT.PA": {
+      "ticker": "MMT.PA",
+      "donnees": {
+        "identite": {
+          "longName": "Métropole Télévision S.A.",
+          "shortName": "METROPOLE TV",
+          "sector": "Communication Services",
+          "industry": "Broadcasting",
+          "country": "France",
+          "currency": "EUR",
+          "financialCurrency": "EUR",
+          "quoteType": "EQUITY",
+          "marketCap": 1545436416,
+          "sharesOutstanding": 125645235
+        },
+        "valorisation": {
+          "trailingPE": 15.375,
+          "forwardPE": 9.953873,
+          "priceToBook": 1.321444,
+          "enterpriseToEbitda": 9.415,
+          "enterpriseToRevenue": 1.234,
+          "trailingEps": 0.8,
+          "forwardEps": 1.2357,
+          "priceToSalesTrailing12Months": 1.2194717
+        },
+        "croissance": {
+          "revenueGrowth": 0.018,
+          "earningsGrowth": -0.387,
+          "earningsQuarterlyGrowth": -0.387
+        },
+        "rentabilite": {
+          "profitMargins": 0.0793,
+          "operatingMargins": 0.11213,
+          "grossMargins": 0.20516,
+          "returnOnEquity": 0.06893,
+          "returnOnAssets": 0.04754
+        },
+        "solidite": {
+          "ebitda": 166100000,
+          "totalDebt": 98400000,
+          "totalCash": 33400000,
+          "debtToEquity": 8.288,
+          "currentRatio": 1.597,
+          "quickRatio": 0.704,
+          "freeCashflow": 22537500,
+          "operatingCashflow": 123900000
+        },
+        "actionnaire": {
+          "dividendYield": 10.65,
+          "dividendRate": 1.25,
+          "payoutRatio": 1.5645
+        },
+        "estimations": {
+          "targetMeanPrice": 12.0,
+          "targetLowPrice": 10.5,
+          "targetHighPrice": 18.0,
+          "numberOfAnalystOpinions": 7,
+          "recommendationMean": 3.0
+        }
+      },
+      "evaluation": {
+        "score_observe_sur_indicateurs_disponibles_100": 75.0,
+        "couverture_score_pct": 100.0,
+        "criteres_positifs": [
+          "PER_TTM_POSITIF",
+          "PER_FORWARD_POSITIF",
+          "CROISSANCE_CA_POSITIVE",
+          "MARGE_OPERATIONNELLE_SUP_10",
+          "MARGE_NETTE_POSITIVE",
+          "FCF_POSITIF"
+        ],
+        "criteres_non_evaluables": [],
+        "comparable_avec_secteur_financier": true,
+        "decision": "EXPLORATOIRE_NON_VALIDE"
+      },
+      "source": "Yahoo Finance / yfinance .info",
+      "date_collecte_utc": "2026-12-08T19:52:56.815851+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6816,18 +6735,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 923060544,
+          "marketCap": 948309952,
           "sharesOutstanding": 24278288
         },
         "valorisation": {
-          "trailingPE": 61.322582,
-          "forwardPE": 10.988471,
-          "priceToBook": 1.143218,
-          "enterpriseToEbitda": 8.295,
-          "enterpriseToRevenue": 1.185,
+          "trailingPE": 63.0,
+          "forwardPE": 11.198427,
+          "priceToBook": 1.1744896,
+          "enterpriseToEbitda": 8.349,
+          "enterpriseToRevenue": 1.193,
           "trailingEps": 0.62,
-          "forwardEps": 3.45999,
-          "priceToSalesTrailing12Months": 0.7773141
+          "forwardEps": 3.48799,
+          "priceToSalesTrailing12Months": 0.7985768
         },
         "croissance": {
           "revenueGrowth": 0.002,
@@ -6842,6 +6761,7 @@
           "returnOnAssets": 0.03733
         },
         "solidite": {
+          "ebitda": 169700000,
           "totalDebt": 522500000,
           "totalCash": 62400000,
           "debtToEquity": 62.816,
@@ -6856,8 +6776,8 @@
           "payoutRatio": 1.4516001
         },
         "estimations": {
-          "targetMeanPrice": 49.8,
-          "targetLowPrice": 42.0,
+          "targetMeanPrice": 51.0,
+          "targetLowPrice": 48.0,
           "targetHighPrice": 55.0,
           "numberOfAnalystOpinions": 5,
           "recommendationMean": 1.4
@@ -6878,7 +6798,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:34.329460+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:57.185615+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6896,18 +6816,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1502929920,
+          "marketCap": 1534516992,
           "sharesOutstanding": 50946775
         },
         "valorisation": {
           "trailingPE": null,
           "forwardPE": "Infinity",
-          "priceToBook": -44.901066,
-          "enterpriseToEbitda": -50.172,
-          "enterpriseToRevenue": 129.882,
+          "priceToBook": -45.84475,
+          "enterpriseToEbitda": -52.185,
+          "enterpriseToRevenue": 135.092,
           "trailingEps": -1.09,
           "forwardEps": 0.0,
-          "priceToSalesTrailing12Months": 130.62141
+          "priceToSalesTrailing12Months": 133.36668
         },
         "croissance": {
           "revenueGrowth": -0.792,
@@ -6922,6 +6842,7 @@
           "returnOnAssets": -0.21339001
         },
         "solidite": {
+          "ebitda": -29786000,
           "totalDebt": 106611000,
           "totalCash": 110891000,
           "debtToEquity": null,
@@ -6957,7 +6878,7 @@
         "decision": "ANALYSE_INCOMPLETE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:34.556422+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:57.340395+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -6975,18 +6896,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 5358977024,
+          "marketCap": 5411259904,
           "sharesOutstanding": 43568918
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 13.132326,
-          "priceToBook": 2.52375,
-          "enterpriseToEbitda": 8.643,
-          "enterpriseToRevenue": 0.751,
+          "forwardPE": 13.260447,
+          "priceToBook": 2.5483718,
+          "enterpriseToEbitda": 8.584,
+          "enterpriseToRevenue": 0.746,
           "trailingEps": -0.9,
           "forwardEps": 9.3662,
-          "priceToSalesTrailing12Months": 0.6253912
+          "priceToSalesTrailing12Months": 0.63149256
         },
         "croissance": {
           "revenueGrowth": 0.191,
@@ -7001,6 +6922,7 @@
           "returnOnAssets": 0.03549
         },
         "solidite": {
+          "ebitda": 745000000,
           "totalDebt": 2494000128,
           "totalCash": 1456000000,
           "debtToEquity": 115.785,
@@ -7037,7 +6959,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:34.853213+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:57.510674+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7055,18 +6977,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2166301440,
+          "marketCap": 2162908672,
           "sharesOutstanding": 84819946
         },
         "valorisation": {
-          "trailingPE": 17.49315,
-          "forwardPE": 13.002088,
-          "priceToBook": 0.8121343,
-          "enterpriseToEbitda": 7.778,
-          "enterpriseToRevenue": 1.06,
+          "trailingPE": 17.465754,
+          "forwardPE": 12.981724,
+          "priceToBook": 0.81086236,
+          "enterpriseToEbitda": 7.771,
+          "enterpriseToRevenue": 1.059,
           "trailingEps": 1.46,
           "forwardEps": 1.9643,
-          "priceToSalesTrailing12Months": 0.6325522
+          "priceToSalesTrailing12Months": 0.6315615
         },
         "croissance": {
           "revenueGrowth": 0.069,
@@ -7081,6 +7003,7 @@
           "returnOnAssets": null
         },
         "solidite": {
+          "ebitda": 466524992,
           "totalDebt": 2342700032,
           "totalCash": 883699968,
           "debtToEquity": 87.594,
@@ -7119,7 +7042,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:35.080791+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:57.680949+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7137,18 +7060,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1386542336,
+          "marketCap": 1369406848,
           "sharesOutstanding": 142795290
         },
         "valorisation": {
-          "trailingPE": 7.1397057,
-          "forwardPE": 6.3870234,
-          "priceToBook": 0.63401896,
-          "enterpriseToEbitda": 4.557,
-          "enterpriseToRevenue": 0.283,
+          "trailingPE": 7.0514708,
+          "forwardPE": 6.30809,
+          "priceToBook": 0.6261835,
+          "enterpriseToEbitda": 4.539,
+          "enterpriseToRevenue": 0.282,
           "trailingEps": 1.36,
           "forwardEps": 1.52027,
-          "priceToSalesTrailing12Months": 0.13747197
+          "priceToSalesTrailing12Months": 0.13577305
         },
         "croissance": {
           "revenueGrowth": -0.024,
@@ -7163,6 +7086,7 @@
           "returnOnAssets": 0.0319
         },
         "solidite": {
+          "ebitda": 626000000,
           "totalDebt": 2248000000,
           "totalCash": 815000000,
           "debtToEquity": 101.216,
@@ -7199,7 +7123,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:35.365718+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:57.834312+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7217,18 +7141,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2472386304,
+          "marketCap": 2458338816,
           "sharesOutstanding": 137640360
         },
         "valorisation": {
-          "trailingPE": 10.181818,
-          "forwardPE": 8.148202,
-          "priceToBook": 3.9806137,
-          "enterpriseToEbitda": 0.97,
-          "enterpriseToRevenue": 0.353,
+          "trailingPE": 10.123966,
+          "forwardPE": 8.101906,
+          "priceToBook": 3.9579968,
+          "enterpriseToEbitda": 0.938,
+          "enterpriseToRevenue": 0.341,
           "trailingEps": 1.21,
           "forwardEps": 1.51199,
-          "priceToSalesTrailing12Months": 1.8989142
+          "priceToSalesTrailing12Months": 1.8881251
         },
         "croissance": {
           "revenueGrowth": -0.008,
@@ -7243,6 +7167,7 @@
           "returnOnAssets": 0.03507
         },
         "solidite": {
+          "ebitda": 474000000,
           "totalDebt": 1286000000,
           "totalCash": 2625999872,
           "debtToEquity": 242.642,
@@ -7280,7 +7205,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:35.605648+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:58.046785+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7298,18 +7223,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3149473536,
+          "marketCap": 3131055616,
           "sharesOutstanding": 52622783
         },
         "valorisation": {
-          "trailingPE": 43.68613,
-          "forwardPE": 27.544088,
-          "priceToBook": 1.6090872,
-          "enterpriseToEbitda": 17.361,
-          "enterpriseToRevenue": 3.969,
+          "trailingPE": 43.430656,
+          "forwardPE": 27.383013,
+          "priceToBook": 1.5996774,
+          "enterpriseToEbitda": 17.192,
+          "enterpriseToRevenue": 3.931,
           "trailingEps": 1.37,
           "forwardEps": 2.17288,
-          "priceToSalesTrailing12Months": 3.292362
+          "priceToSalesTrailing12Months": 3.2731085
         },
         "croissance": {
           "revenueGrowth": 0.044,
@@ -7324,6 +7249,7 @@
           "returnOnAssets": 0.03326
         },
         "solidite": {
+          "ebitda": 218700000,
           "totalDebt": 707100032,
           "totalCash": 60600000,
           "debtToEquity": 36.112,
@@ -7359,7 +7285,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:35.823465+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:58.220055+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7377,18 +7303,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3169345792,
+          "marketCap": 3159904000,
           "sharesOutstanding": 62946291
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 5.72853,
-          "priceToBook": 0.5354617,
-          "enterpriseToEbitda": -1585.612,
-          "enterpriseToRevenue": 14.344,
+          "forwardPE": 5.7114644,
+          "priceToBook": 0.5338665,
+          "enterpriseToEbitda": -1571.325,
+          "enterpriseToRevenue": 14.214,
           "trailingEps": -1.58,
           "forwardEps": 8.78934,
-          "priceToSalesTrailing12Months": 9.032795
+          "priceToSalesTrailing12Months": 9.005885
         },
         "croissance": {
           "revenueGrowth": null,
@@ -7403,6 +7329,7 @@
           "returnOnAssets": -0.00044
         },
         "solidite": {
+          "ebitda": -3174000,
           "totalDebt": 1648443008,
           "totalCash": 85945000,
           "debtToEquity": 26.332,
@@ -7439,7 +7366,7 @@
         "decision": "ANALYSE_INCOMPLETE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:36.045374+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:58.396155+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7457,18 +7384,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3737357568,
+          "marketCap": 3836579328,
           "sharesOutstanding": 103356130
         },
         "valorisation": {
-          "trailingPE": 10.957576,
-          "forwardPE": 10.674539,
-          "priceToBook": 1.320865,
-          "enterpriseToEbitda": 8.422,
-          "enterpriseToRevenue": 0.77,
+          "trailingPE": 11.248485,
+          "forwardPE": 10.957933,
+          "priceToBook": 1.3559322,
+          "enterpriseToEbitda": 8.49,
+          "enterpriseToRevenue": 0.776,
           "trailingEps": 3.3,
           "forwardEps": 3.3875,
-          "priceToSalesTrailing12Months": 0.5100525
+          "priceToSalesTrailing12Months": 0.5235937
         },
         "croissance": {
           "revenueGrowth": 0.242,
@@ -7483,6 +7410,7 @@
           "returnOnAssets": 0.04952
         },
         "solidite": {
+          "ebitda": 669601024,
           "totalDebt": 2420445952,
           "totalCash": 639476992,
           "debtToEquity": 82.03,
@@ -7521,7 +7449,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:36.273082+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:58.580755+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7539,18 +7467,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 10443299840,
+          "marketCap": 10360073216,
           "sharesOutstanding": 308243788
         },
         "valorisation": {
-          "trailingPE": 14.794761,
-          "forwardPE": 11.063147,
-          "priceToBook": 1.8055853,
-          "enterpriseToEbitda": 12.18,
-          "enterpriseToRevenue": 0.756,
+          "trailingPE": 14.676856,
+          "forwardPE": 10.974981,
+          "priceToBook": 1.791196,
+          "enterpriseToEbitda": 12.139,
+          "enterpriseToRevenue": 0.753,
           "trailingEps": 2.29,
           "forwardEps": 3.06242,
-          "priceToSalesTrailing12Months": 0.5320559
+          "priceToSalesTrailing12Months": 0.52781576
         },
         "croissance": {
           "revenueGrowth": 0.022,
@@ -7565,6 +7493,7 @@
           "returnOnAssets": 0.04782
         },
         "solidite": {
+          "ebitda": 1217699968,
           "totalDebt": 5907100160,
           "totalCash": 1033800000,
           "debtToEquity": 106.997,
@@ -7603,7 +7532,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:36.603354+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:58.793469+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7621,18 +7550,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 6428443136,
+          "marketCap": 6767910912,
           "sharesOutstanding": 178667119
         },
         "valorisation": {
-          "trailingPE": 7.960177,
-          "forwardPE": 7.8585033,
-          "priceToBook": 1.4892384,
-          "enterpriseToEbitda": 6.013,
-          "enterpriseToRevenue": 0.518,
+          "trailingPE": 8.380531,
+          "forwardPE": 8.273489,
+          "priceToBook": 1.5678809,
+          "enterpriseToEbitda": 6.181,
+          "enterpriseToRevenue": 0.533,
           "trailingEps": 4.52,
           "forwardEps": 4.57848,
-          "priceToSalesTrailing12Months": 0.41447088
+          "priceToSalesTrailing12Months": 0.43635792
         },
         "croissance": {
           "revenueGrowth": -0.008,
@@ -7647,6 +7576,7 @@
           "returnOnAssets": 0.02221
         },
         "solidite": {
+          "ebitda": 1336999936,
           "totalDebt": 3238000128,
           "totalCash": 3630000128,
           "debtToEquity": 51.186,
@@ -7661,7 +7591,7 @@
           "payoutRatio": 0.42040002
         },
         "estimations": {
-          "targetMeanPrice": 38.09143,
+          "targetMeanPrice": 38.19857,
           "targetLowPrice": 33.2,
           "targetHighPrice": 46.0,
           "numberOfAnalystOpinions": 14,
@@ -7682,7 +7612,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:36.870259+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:59.099812+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7700,18 +7630,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1901800320,
+          "marketCap": 1848067968,
           "sharesOutstanding": 356733841
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": -31.758547,
-          "priceToBook": 1.0110366,
-          "enterpriseToEbitda": 6.585,
-          "enterpriseToRevenue": 2.468,
+          "forwardPE": -30.86126,
+          "priceToBook": 0.98247135,
+          "enterpriseToEbitda": 6.589,
+          "enterpriseToRevenue": 2.47,
           "trailingEps": -0.74,
           "forwardEps": -0.14711,
-          "priceToSalesTrailing12Months": 0.56668663
+          "priceToSalesTrailing12Months": 0.5506758
         },
         "croissance": {
           "revenueGrowth": -0.005,
@@ -7726,6 +7656,7 @@
           "returnOnAssets": null
         },
         "solidite": {
+          "ebitda": 1258000000,
           "totalDebt": 7100000256,
           "totalCash": 920000000,
           "debtToEquity": 262.963,
@@ -7740,7 +7671,7 @@
           "payoutRatio": 0.3704
         },
         "estimations": {
-          "targetMeanPrice": 7.56364,
+          "targetMeanPrice": 7.51818,
           "targetLowPrice": 4.2,
           "targetHighPrice": 11.5,
           "numberOfAnalystOpinions": 11,
@@ -7761,7 +7692,7 @@
         "decision": "ANALYSE_INCOMPLETE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:37.140672+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:59.306185+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7779,18 +7710,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2911020544,
+          "marketCap": 2902789888,
           "sharesOutstanding": 54873152
         },
         "valorisation": {
-          "trailingPE": 24.334862,
-          "forwardPE": 7.218669,
-          "priceToBook": 0.95138174,
-          "enterpriseToEbitda": 7.609,
-          "enterpriseToRevenue": 0.695,
+          "trailingPE": 24.266054,
+          "forwardPE": 7.1982584,
+          "priceToBook": 0.9486917,
+          "enterpriseToEbitda": 7.672,
+          "enterpriseToRevenue": 0.7,
           "trailingEps": 2.18,
           "forwardEps": 7.349,
-          "priceToSalesTrailing12Months": 0.35651988
+          "priceToSalesTrailing12Months": 0.35551184
         },
         "croissance": {
           "revenueGrowth": -0.001,
@@ -7805,6 +7736,7 @@
           "returnOnAssets": 0.04024
         },
         "solidite": {
+          "ebitda": 745299968,
           "totalDebt": 3468400128,
           "totalCash": 934700032,
           "debtToEquity": 105.544,
@@ -7842,7 +7774,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:37.366537+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:59.459654+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7860,18 +7792,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3761729536,
+          "marketCap": 3718779392,
           "sharesOutstanding": 35791907
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 24.96105,
-          "priceToBook": 2.8854601,
-          "enterpriseToEbitda": 34.346,
-          "enterpriseToRevenue": 5.316,
+          "forwardPE": 24.676054,
+          "priceToBook": 2.852515,
+          "enterpriseToEbitda": 33.05,
+          "enterpriseToRevenue": 5.115,
           "trailingEps": -5.61,
           "forwardEps": 4.21056,
-          "priceToSalesTrailing12Months": 5.5460405
+          "priceToSalesTrailing12Months": 5.4827175
         },
         "croissance": {
           "revenueGrowth": 0.373,
@@ -7886,6 +7818,7 @@
           "returnOnAssets": 0.00258
         },
         "solidite": {
+          "ebitda": 104973000,
           "totalDebt": 1097265024,
           "totalCash": 1253806976,
           "debtToEquity": 84.163,
@@ -7922,7 +7855,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:37.586286+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:59.718441+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -7940,18 +7873,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2492844544,
+          "marketCap": 2578516480,
           "sharesOutstanding": 104477978
         },
         "valorisation": {
-          "trailingPE": 72.30303,
-          "forwardPE": 10.6834545,
-          "priceToBook": 2.055125,
-          "enterpriseToEbitda": 9.229,
-          "enterpriseToRevenue": 0.974,
+          "trailingPE": 74.78788,
+          "forwardPE": 11.051902,
+          "priceToBook": 2.1257536,
+          "enterpriseToEbitda": 9.321,
+          "enterpriseToRevenue": 0.983,
           "trailingEps": 0.33,
-          "forwardEps": 2.23336,
-          "priceToSalesTrailing12Months": 0.55249214
+          "forwardEps": 2.2331,
+          "priceToSalesTrailing12Months": 0.57147974
         },
         "croissance": {
           "revenueGrowth": -0.05,
@@ -7966,6 +7899,7 @@
           "returnOnAssets": 0.02881
         },
         "solidite": {
+          "ebitda": 476000000,
           "totalDebt": 2208999936,
           "totalCash": 378000000,
           "debtToEquity": 172.578,
@@ -7975,15 +7909,15 @@
           "operatingCashflow": 547000000
         },
         "actionnaire": {
-          "dividendYield": 10.18,
+          "dividendYield": 10.01,
           "dividendRate": 2.43,
           "payoutRatio": 7.3636
         },
         "estimations": {
-          "targetMeanPrice": 24.08,
+          "targetMeanPrice": 24.075,
           "targetLowPrice": 19.0,
           "targetHighPrice": 30.0,
-          "numberOfAnalystOpinions": 15,
+          "numberOfAnalystOpinions": 16,
           "recommendationMean": 3.46667
         }
       },
@@ -8001,7 +7935,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:37.873558+00:00",
+      "date_collecte_utc": "2026-12-08T19:52:59.932314+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8019,18 +7953,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3963514368,
+          "marketCap": 3851485184,
           "sharesOutstanding": 19315372
         },
         "valorisation": {
-          "trailingPE": 13.204633,
-          "forwardPE": 10.215399,
-          "priceToBook": 1.8903904,
-          "enterpriseToEbitda": 9.184,
-          "enterpriseToRevenue": 0.887,
+          "trailingPE": 12.831403,
+          "forwardPE": 9.92666,
+          "priceToBook": 1.8369583,
+          "enterpriseToEbitda": 9.122,
+          "enterpriseToRevenue": 0.881,
           "trailingEps": 15.54,
           "forwardEps": 20.08732,
-          "priceToSalesTrailing12Months": 0.68772805
+          "priceToSalesTrailing12Months": 0.66828936
         },
         "croissance": {
           "revenueGrowth": 0.041,
@@ -8045,6 +7979,7 @@
           "returnOnAssets": 0.05495
         },
         "solidite": {
+          "ebitda": 556700032,
           "totalDebt": 1393200000,
           "totalCash": 270400000,
           "debtToEquity": 65.109,
@@ -8059,7 +7994,7 @@
           "payoutRatio": 0.3411
         },
         "estimations": {
-          "targetMeanPrice": 222.88889,
+          "targetMeanPrice": 223.0,
           "targetLowPrice": 160.0,
           "targetHighPrice": 259.0,
           "numberOfAnalystOpinions": 9,
@@ -8083,7 +8018,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:38.106893+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:00.118311+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8101,18 +8036,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 8207183872,
+          "marketCap": 8248669696,
           "sharesOutstanding": 172855594
         },
         "valorisation": {
-          "trailingPE": 26.674158,
-          "forwardPE": 13.742999,
-          "priceToBook": 3.8532708,
-          "enterpriseToEbitda": 13.24,
-          "enterpriseToRevenue": 1.055,
+          "trailingPE": 26.80899,
+          "forwardPE": 13.812467,
+          "priceToBook": 3.8727481,
+          "enterpriseToEbitda": 13.295,
+          "enterpriseToRevenue": 1.059,
           "trailingEps": 1.78,
           "forwardEps": 3.45485,
-          "priceToSalesTrailing12Months": 0.76944274
+          "priceToSalesTrailing12Months": 0.7733321
         },
         "croissance": {
           "revenueGrowth": 0.035,
@@ -8127,6 +8062,7 @@
           "returnOnAssets": 0.04206
         },
         "solidite": {
+          "ebitda": 849800000,
           "totalDebt": 3606500096,
           "totalCash": 416200000,
           "debtToEquity": 171.216,
@@ -8165,86 +8101,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:38.335049+00:00",
-      "periode_comptable": "NON_CERTIFIEE",
-      "date_publication_financiere": "NON_DISPONIBLE",
-      "valide_par_document_primaire": false,
-      "achat_autorise": false
-    },
-    "SW.PA": {
-      "ticker": "SW.PA",
-      "donnees": {
-        "identite": {
-          "longName": "Sodexo S.A.",
-          "shortName": "SODEXO",
-          "sector": "Industrials",
-          "industry": "Specialty Business Services",
-          "country": "France",
-          "currency": "EUR",
-          "financialCurrency": "EUR",
-          "quoteType": "EQUITY",
-          "marketCap": 9296823296,
-          "sharesOutstanding": 145604136
-        },
-        "valorisation": {
-          "trailingPE": 30.845411,
-          "forwardPE": 15.593632,
-          "priceToBook": 2.4730806,
-          "enterpriseToEbitda": 12.506,
-          "enterpriseToRevenue": 0.536,
-          "trailingEps": 2.07,
-          "forwardEps": 4.09462,
-          "priceToSalesTrailing12Months": 0.38796574
-        },
-        "croissance": {
-          "revenueGrowth": 0.03,
-          "earningsGrowth": -0.553,
-          "earningsQuarterlyGrowth": -0.556
-        },
-        "rentabilite": {
-          "profitMargins": 0.01269,
-          "operatingMargins": 0.03021,
-          "grossMargins": 0.10604,
-          "returnOnEquity": 0.08002,
-          "returnOnAssets": 0.03084
-        },
-        "solidite": {
-          "totalDebt": 4653000192,
-          "totalCash": 1131000064,
-          "debtToEquity": 123.291,
-          "currentRatio": 0.885,
-          "quickRatio": 0.793,
-          "freeCashflow": 744499968,
-          "operatingCashflow": 907000000
-        },
-        "actionnaire": {
-          "dividendYield": 2.73,
-          "dividendRate": 1.74,
-          "payoutRatio": 1.3043
-        },
-        "estimations": {
-          "targetMeanPrice": 61.01667,
-          "targetLowPrice": 48.5,
-          "targetHighPrice": 80.0,
-          "numberOfAnalystOpinions": 18,
-          "recommendationMean": 2.94444
-        }
-      },
-      "evaluation": {
-        "score_observe_sur_indicateurs_disponibles_100": 50.0,
-        "couverture_score_pct": 100.0,
-        "criteres_positifs": [
-          "PER_FORWARD_POSITIF",
-          "CROISSANCE_CA_POSITIVE",
-          "MARGE_NETTE_POSITIVE",
-          "FCF_POSITIF"
-        ],
-        "criteres_non_evaluables": [],
-        "comparable_avec_secteur_financier": true,
-        "decision": "EXPLORATOIRE_NON_VALIDE"
-      },
-      "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:38.565311+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:00.282012+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8262,18 +8119,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 5960744960,
+          "marketCap": 5912536064,
           "sharesOutstanding": 172176358
         },
         "valorisation": {
-          "trailingPE": 22.776316,
-          "forwardPE": 12.063264,
-          "priceToBook": 2.78184,
-          "enterpriseToEbitda": 6.957,
-          "enterpriseToRevenue": 0.38,
+          "trailingPE": 22.592106,
+          "forwardPE": 11.965699,
+          "priceToBook": 2.7593412,
+          "enterpriseToEbitda": 6.888,
+          "enterpriseToRevenue": 0.376,
           "trailingEps": 1.52,
           "forwardEps": 2.86987,
-          "priceToSalesTrailing12Months": 0.78466994
+          "priceToSalesTrailing12Months": 0.7783237
         },
         "croissance": {
           "revenueGrowth": 0.095,
@@ -8288,6 +8145,7 @@
           "returnOnAssets": 0.0254
         },
         "solidite": {
+          "ebitda": 414600000,
           "totalDebt": 1671600000,
           "totalCash": 4957599744,
           "debtToEquity": 75.365,
@@ -8325,7 +8183,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:38.796518+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:00.455396+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8343,18 +8201,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1339089664,
+          "marketCap": 1370672000,
           "sharesOutstanding": 210548691
         },
         "valorisation": {
-          "trailingPE": 13.250001,
-          "forwardPE": 14.329811,
-          "priceToBook": 0.6694737,
-          "enterpriseToEbitda": 6.371,
-          "enterpriseToRevenue": 0.486,
+          "trailingPE": 13.562501,
+          "forwardPE": 14.667778,
+          "priceToBook": 0.68526316,
+          "enterpriseToEbitda": 6.391,
+          "enterpriseToRevenue": 0.487,
           "trailingEps": 0.48,
           "forwardEps": 0.44383,
-          "priceToSalesTrailing12Months": 0.6219934
+          "priceToSalesTrailing12Months": 0.6366631
         },
         "croissance": {
           "revenueGrowth": -0.07,
@@ -8369,6 +8227,7 @@
           "returnOnAssets": 0.02881
         },
         "solidite": {
+          "ebitda": 164100000,
           "totalDebt": 202800000,
           "totalCash": 536400000,
           "debtToEquity": 9.957,
@@ -8404,7 +8263,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:39.018638+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:00.679957+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8422,18 +8281,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2385978880,
+          "marketCap": 2417942528,
           "sharesOutstanding": 18802040
         },
         "valorisation": {
-          "trailingPE": 9.5990925,
-          "forwardPE": 8.04543,
-          "priceToBook": 1.0812054,
-          "enterpriseToEbitda": 4.511,
-          "enterpriseToRevenue": 0.517,
+          "trailingPE": 9.727686,
+          "forwardPE": 8.15321,
+          "priceToBook": 1.0956897,
+          "enterpriseToEbitda": 4.533,
+          "enterpriseToRevenue": 0.519,
           "trailingEps": 13.22,
           "forwardEps": 15.77293,
-          "priceToSalesTrailing12Months": 0.62788916
+          "priceToSalesTrailing12Months": 0.6363007
         },
         "croissance": {
           "revenueGrowth": 0.018,
@@ -8448,6 +8307,7 @@
           "returnOnAssets": 0.06954
         },
         "solidite": {
+          "ebitda": 435300000,
           "totalDebt": 134700000,
           "totalCash": 585299968,
           "debtToEquity": 6.033,
@@ -8486,7 +8346,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:39.239374+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:00.841321+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8504,18 +8364,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 417780032,
+          "marketCap": 419587360,
           "sharesOutstanding": 139028294
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": -79.60265,
-          "priceToBook": 0.3357167,
-          "enterpriseToEbitda": -0.796,
-          "enterpriseToRevenue": 0.797,
+          "forwardPE": -79.94702,
+          "priceToBook": 0.33716902,
+          "enterpriseToEbitda": -0.794,
+          "enterpriseToRevenue": 0.795,
           "trailingEps": -11.82,
           "forwardEps": -0.03775,
-          "priceToSalesTrailing12Months": 0.29598302
+          "priceToSalesTrailing12Months": 0.29726344
         },
         "croissance": {
           "revenueGrowth": 0.024,
@@ -8530,6 +8390,7 @@
           "returnOnAssets": -0.19530001
         },
         "solidite": {
+          "ebitda": -1413100032,
           "totalDebt": 1804800000,
           "totalCash": 1029800000,
           "debtToEquity": 153.482,
@@ -8566,7 +8427,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:39.465157+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:01.010750+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8584,18 +8445,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2929853696,
+          "marketCap": 2943211264,
           "sharesOutstanding": 44526647
         },
         "valorisation": {
-          "trailingPE": 10.511182,
-          "forwardPE": 9.374783,
-          "priceToBook": 0.9683592,
-          "enterpriseToEbitda": 6.431,
-          "enterpriseToRevenue": 1.137,
+          "trailingPE": 10.559105,
+          "forwardPE": 9.417524,
+          "priceToBook": 0.97277415,
+          "enterpriseToEbitda": 6.462,
+          "enterpriseToRevenue": 1.142,
           "trailingEps": 6.26,
           "forwardEps": 7.01883,
-          "priceToSalesTrailing12Months": 0.7314144
+          "priceToSalesTrailing12Months": 0.734749
         },
         "croissance": {
           "revenueGrowth": 0.08,
@@ -8610,6 +8471,7 @@
           "returnOnAssets": 0.04383
         },
         "solidite": {
+          "ebitda": 708129984,
           "totalDebt": 1825500032,
           "totalCash": 491300000,
           "debtToEquity": 55.063,
@@ -8624,10 +8486,10 @@
           "payoutRatio": 0.3096
         },
         "estimations": {
-          "targetMeanPrice": 84.8,
+          "targetMeanPrice": 85.83333,
           "targetLowPrice": 70.0,
           "targetHighPrice": 97.0,
-          "numberOfAnalystOpinions": 5,
+          "numberOfAnalystOpinions": 6,
           "recommendationMean": 1.6
         }
       },
@@ -8649,7 +8511,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:39.695013+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:01.177168+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8667,18 +8529,18 @@
           "currency": "EUR",
           "financialCurrency": "USD",
           "quoteType": "EQUITY",
-          "marketCap": 714369280,
+          "marketCap": 734222912,
           "sharesOutstanding": 7219498
         },
         "valorisation": {
-          "trailingPE": 224.88635,
-          "forwardPE": 8.170378,
-          "priceToBook": 0.72964674,
-          "enterpriseToEbitda": 3.436,
-          "enterpriseToRevenue": 1.472,
+          "trailingPE": 231.13635,
+          "forwardPE": 8.397448,
+          "priceToBook": 0.7499249,
+          "enterpriseToEbitda": 3.449,
+          "enterpriseToRevenue": 1.477,
           "trailingEps": 0.44,
           "forwardEps": 12.110823,
-          "priceToSalesTrailing12Months": 0.65895146
+          "priceToSalesTrailing12Months": 0.6772649
         },
         "croissance": {
           "revenueGrowth": -0.115,
@@ -8693,6 +8555,7 @@
           "returnOnAssets": 0.02828
         },
         "solidite": {
+          "ebitda": 464300000,
           "totalDebt": 1045500032,
           "totalCash": 204800000,
           "debtToEquity": 91.702,
@@ -8707,9 +8570,9 @@
           "payoutRatio": 0.0
         },
         "estimations": {
-          "targetMeanPrice": 145.26945,
-          "targetLowPrice": 103.62487,
-          "targetHighPrice": 191.21213,
+          "targetMeanPrice": 144.76602,
+          "targetLowPrice": 103.26576,
+          "targetHighPrice": 190.5495,
           "numberOfAnalystOpinions": 6,
           "recommendationMean": null
         }
@@ -8730,7 +8593,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:39.922031+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:01.339313+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8748,18 +8611,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 3109582592,
+          "marketCap": 3105391616,
           "sharesOutstanding": 8381624
         },
         "valorisation": {
-          "trailingPE": 19.797226,
-          "forwardPE": 15.83947,
-          "priceToBook": 2.5548851,
-          "enterpriseToEbitda": 11.299,
-          "enterpriseToRevenue": 2.207,
+          "trailingPE": 19.770544,
+          "forwardPE": 15.818123,
+          "priceToBook": 2.551442,
+          "enterpriseToEbitda": 11.27,
+          "enterpriseToRevenue": 2.201,
           "trailingEps": 18.74,
           "forwardEps": 23.4225,
-          "priceToSalesTrailing12Months": 2.0808904
+          "priceToSalesTrailing12Months": 2.0780857
         },
         "croissance": {
           "revenueGrowth": 0.04,
@@ -8774,6 +8637,7 @@
           "returnOnAssets": 0.07598
         },
         "solidite": {
+          "ebitda": 291886016,
           "totalDebt": 361464992,
           "totalCash": 172531008,
           "debtToEquity": 29.71,
@@ -8813,7 +8677,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:40.144168+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:01.517701+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8831,18 +8695,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 1606618880,
+          "marketCap": 1627561728,
           "sharesOutstanding": 997280541
         },
         "valorisation": {
-          "trailingPE": 80.549995,
-          "forwardPE": 15.694105,
-          "priceToBook": 0.3472731,
-          "enterpriseToEbitda": -51.124,
-          "enterpriseToRevenue": 10.665,
+          "trailingPE": 81.6,
+          "forwardPE": 15.8986845,
+          "priceToBook": 0.35179996,
+          "enterpriseToEbitda": -51.282,
+          "enterpriseToRevenue": 10.698,
           "trailingEps": 0.02,
           "forwardEps": 0.10265,
-          "priceToSalesTrailing12Months": 5.31993
+          "priceToSalesTrailing12Months": 5.3892775
         },
         "croissance": {
           "revenueGrowth": -0.034,
@@ -8857,6 +8721,7 @@
           "returnOnAssets": -0.00887
         },
         "solidite": {
+          "ebitda": -63000000,
           "totalDebt": 1800999936,
           "totalCash": 185000000,
           "debtToEquity": 38.974,
@@ -8890,7 +8755,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:40.368793+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:01.729789+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8908,18 +8773,18 @@
           "currency": "EUR",
           "financialCurrency": "USD",
           "quoteType": "EQUITY",
-          "marketCap": 4158027776,
+          "marketCap": 4154047488,
           "sharesOutstanding": 265349567
         },
         "valorisation": {
-          "trailingPE": 14.376146,
-          "forwardPE": 9.797423,
-          "priceToBook": 1.7284234,
-          "enterpriseToEbitda": 5.259,
-          "enterpriseToRevenue": 1.061,
+          "trailingPE": 14.362385,
+          "forwardPE": 9.788045,
+          "priceToBook": 1.7267689,
+          "enterpriseToEbitda": 5.238,
+          "enterpriseToRevenue": 1.057,
           "trailingEps": 1.09,
           "forwardEps": 1.5994,
-          "priceToSalesTrailing12Months": 1.027385
+          "priceToSalesTrailing12Months": 1.0264016
         },
         "croissance": {
           "revenueGrowth": -0.076,
@@ -8934,6 +8799,7 @@
           "returnOnAssets": 0.06787
         },
         "solidite": {
+          "ebitda": 816832768,
           "totalDebt": 1086000000,
           "totalCash": 960000000,
           "debtToEquity": 39.505,
@@ -8971,7 +8837,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:40.589902+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:01.894347+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -8989,18 +8855,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 468788608,
+          "marketCap": 446338496,
           "sharesOutstanding": 190255119
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 16.64865,
-          "priceToBook": 7.247059,
-          "enterpriseToEbitda": -6.97,
-          "enterpriseToRevenue": 4.287,
+          "forwardPE": 15.851351,
+          "priceToBook": 6.8999996,
+          "enterpriseToEbitda": -6.862,
+          "enterpriseToRevenue": 4.22,
           "trailingEps": -0.76,
           "forwardEps": 0.148,
-          "priceToSalesTrailing12Months": 3.5604649
+          "priceToSalesTrailing12Months": 3.3899555
         },
         "croissance": {
           "revenueGrowth": -0.383,
@@ -9015,6 +8881,7 @@
           "returnOnAssets": -0.14774999
         },
         "solidite": {
+          "ebitda": -80978752,
           "totalDebt": 210159008,
           "totalCash": 85187000,
           "debtToEquity": 346.717,
@@ -9050,7 +8917,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:40.814816+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:02.075648+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -9068,18 +8935,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 2330726400,
+          "marketCap": 2375804928,
           "sharesOutstanding": 16695748
         },
         "valorisation": {
-          "trailingPE": 8.813131,
-          "forwardPE": 12.416792,
-          "priceToBook": 4.303064,
-          "enterpriseToEbitda": 10.468,
-          "enterpriseToRevenue": 1.268,
+          "trailingPE": 8.983586,
+          "forwardPE": 12.656945,
+          "priceToBook": 4.386289,
+          "enterpriseToEbitda": 10.664,
+          "enterpriseToRevenue": 1.291,
           "trailingEps": 15.84,
           "forwardEps": 11.24284,
-          "priceToSalesTrailing12Months": 1.3892506
+          "priceToSalesTrailing12Months": 1.4161202
         },
         "croissance": {
           "revenueGrowth": 0.335,
@@ -9094,6 +8961,7 @@
           "returnOnAssets": 0.06654
         },
         "solidite": {
+          "ebitda": 203178000,
           "totalDebt": 51960000,
           "totalCash": 238786000,
           "debtToEquity": 9.753,
@@ -9133,7 +9001,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:41.035776+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:02.238057+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
@@ -9151,18 +9019,18 @@
           "currency": "EUR",
           "financialCurrency": "EUR",
           "quoteType": "EQUITY",
-          "marketCap": 551438336,
+          "marketCap": 565577792,
           "sharesOutstanding": 56557781
         },
         "valorisation": {
           "trailingPE": null,
-          "forwardPE": 2.5826514,
-          "priceToBook": 0.14794022,
-          "enterpriseToEbitda": 9.15,
-          "enterpriseToRevenue": 0.629,
+          "forwardPE": 2.6578567,
+          "priceToBook": 0.15173356,
+          "enterpriseToEbitda": 9.245,
+          "enterpriseToRevenue": 0.636,
           "trailingEps": -37.13,
-          "forwardEps": 3.77519,
-          "priceToSalesTrailing12Months": 0.13938233
+          "forwardEps": 3.76243,
+          "priceToSalesTrailing12Months": 0.14295624
         },
         "croissance": {
           "revenueGrowth": -0.037,
@@ -9177,6 +9045,7 @@
           "returnOnAssets": 0.00175
         },
         "solidite": {
+          "ebitda": 272100000,
           "totalDebt": 3012300032,
           "totalCash": 1855800064,
           "debtToEquity": 66.775,
@@ -9191,7 +9060,7 @@
           "payoutRatio": 0.0
         },
         "estimations": {
-          "targetMeanPrice": 11.72353,
+          "targetMeanPrice": 11.62941,
           "targetLowPrice": 8.0,
           "targetHighPrice": 17.2,
           "numberOfAnalystOpinions": 17,
@@ -9212,7 +9081,7 @@
         "decision": "EXPLORATOIRE_NON_VALIDE"
       },
       "source": "Yahoo Finance / yfinance .info",
-      "date_collecte_utc": "2026-12-05T16:07:41.257354+00:00",
+      "date_collecte_utc": "2026-12-08T19:53:02.404728+00:00",
       "periode_comptable": "NON_CERTIFIEE",
       "date_publication_financiere": "NON_DISPONIBLE",
       "valide_par_document_primaire": false,
