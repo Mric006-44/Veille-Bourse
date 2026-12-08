@@ -13,11 +13,11 @@ on:
         default: false
   schedule:
     - cron: '15 17 * * 1-5'
-    - cron: '0 7 * * 6'
+    - cron: '20 7 * * 6'
 permissions:
   contents: write
 concurrency:
-  group: veille-bourse
+  group: veille-bourse-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   veille:
@@ -29,22 +29,48 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: pip
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests
       - name: Collecte et analyse
+        id: collecte
         run: |
           args=()
-          if [ '${{ inputs.refresh_financials }}' = true ] || [ '${{ github.event.schedule }}' = '0 7 * * 6' ]; then args+=(--refresh); fi
-          if [ '${{ inputs.annual_accounts }}' = true ] || [ '${{ github.event.schedule }}' = '0 7 * * 6' ]; then args+=(--annual); fi
+          if [ '${{ inputs.refresh_financials }}' = true ] || [ '${{ github.event.schedule }}' = '20 7 * * 6' ]; then args+=(--refresh); fi
+          if [ '${{ inputs.annual_accounts }}' = true ] || [ '${{ github.event.schedule }}' = '20 7 * * 6' ]; then args+=(--annual); fi
           python src/pipeline.py "${args[@]}"
       - name: Backtests facultatifs
         if: inputs.backtests
         run: python src/run_backtests.py
       - name: Rapports publics
+        id: export
         run: python src/export_reports.py
       - name: Publication
+        id: publication
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/
           if ! git diff --cached --quiet; then git commit -m 'Veille - rapports'; git push; fi
+      - name: Préparer le diagnostic en cas d'échec
+        if: failure()
+        env:
+          COLLECTE: ${{ steps.collecte.outcome }}
+          EXPORT: ${{ steps.export.outcome }}
+          PUBLICATION: ${{ steps.publication.outcome }}
+        run: |
+          python - <<'PYDIAG'
+          import json, os
+          from pathlib import Path
+          keys = ("GITHUB_RUN_ID", "GITHUB_SHA", "GITHUB_REF", "COLLECTE", "EXPORT", "PUBLICATION")
+          Path("diagnostic-run.json").write_text(json.dumps({k: os.getenv(k) for k in keys}, indent=2))
+          PYDIAG
+      - name: Diagnostic en cas d'échec
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostic-veille
+          path: |
+            diagnostic-run.json
+            data/status.json
+          if-no-files-found: warn
