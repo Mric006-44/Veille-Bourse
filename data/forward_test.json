@@ -1,11 +1,15 @@
 {
-  "session": "2026-12-08",
+  "session": "2026-12-09",
   "start_session": "2026-12-08",
   "simulation_only": true,
   "benchmark_cac40_price_only": [
     {
       "session": "2026-12-08",
       "value": 2000.0
+    },
+    {
+      "session": "2026-12-09",
+      "value": 2015.7200232734506
     }
   ],
   "benchmark_cash": 2000,
@@ -28,6 +32,10 @@
         {
           "session": "2026-12-08",
           "value": 2000.0
+        },
+        {
+          "session": "2026-12-09",
+          "value": 2000.0
         }
       ]
     },
@@ -47,32 +55,37 @@
         {
           "ticker": "DSY.PA",
           "sector": "Technology",
-          "price": 23.61,
-          "stop": 22.6226,
+          "price": 23.53,
+          "stop": 22.5714,
           "target": 26.12,
           "tax": 0.004,
-          "session": "2026-12-08",
-          "recorded_utc": "2026-12-08T20:49:33.168274+00:00",
-          "signal_id": "689e707cff912e0a4883c440120dd4d45531ee1ca92d886012a09dfd3b169df6",
-          "eligibility": "FRANCE_EUR_PROXY_NON_VERIFIE_PEA"
-        },
-        {
-          "ticker": "TRI.PA",
-          "sector": "Consumer Cyclical",
-          "price": 128.6,
-          "stop": 124.1923,
-          "target": 137.8,
-          "tax": 0.004,
-          "session": "2026-12-08",
-          "recorded_utc": "2026-12-08T20:49:33.168274+00:00",
-          "signal_id": "689e707cff912e0a4883c440120dd4d45531ee1ca92d886012a09dfd3b169df6",
+          "session": "2026-12-09",
+          "recorded_utc": "2026-12-09T18:50:41.997079+00:00",
+          "signal_id": "7ca12cd5c90236cf7827d3b18a7071c1ac0c2e5164d36a97f7a788be56f78773",
           "eligibility": "FRANCE_EUR_PROXY_NON_VERIFIE_PEA"
         }
       ],
-      "rejections": [],
+      "rejections": [
+        {
+          "ticker": "DSY.PA",
+          "session": "2026-12-09",
+          "reason": "ENTRY_OR_RISK_LIMIT",
+          "signal_id": "689e707cff912e0a4883c440120dd4d45531ee1ca92d886012a09dfd3b169df6"
+        },
+        {
+          "ticker": "TRI.PA",
+          "session": "2026-12-09",
+          "reason": "ENTRY_OR_RISK_LIMIT",
+          "signal_id": "689e707cff912e0a4883c440120dd4d45531ee1ca92d886012a09dfd3b169df6"
+        }
+      ],
       "equity_history": [
         {
           "session": "2026-12-08",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-09",
           "value": 2000.0
         }
       ]
@@ -95,6 +108,10 @@
         {
           "session": "2026-12-08",
           "value": 2000.0
+        },
+        {
+          "session": "2026-12-09",
+          "value": 2000.0
         }
       ]
     },
@@ -115,6 +132,10 @@
       "equity_history": [
         {
           "session": "2026-12-08",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-09",
           "value": 2000.0
         }
       ]
