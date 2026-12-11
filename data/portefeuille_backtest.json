@@ -1,6 +1,6 @@
 {
   "schema_version": "6.1",
-  "generated_utc": "2026-12-08T20:58:26.075378+00:00",
+  "generated_utc": "2026-12-11T20:24:52.319275+00:00",
   "source": "Yahoo Finance, historiques OHLC ajustes selon ratio Adj Close/Close (approximation)",
   "configuration": {
     "initial_capital_eur": 2000,
@@ -41,31 +41,31 @@
   },
   "portfolio": {
     "start_date": "2024-06-07",
-    "end_date": "2026-12-08",
-    "split_date": "2025-12-02",
+    "end_date": "2026-12-11",
+    "split_date": "2025-12-04",
     "metrics": {
       "total": {
-        "trades": 178,
-        "win_rate_pct": 37.08,
-        "net_pnl_eur": -535.87,
-        "profit_factor": 0.695,
-        "avg_pnl_eur": -3.01,
+        "trades": 179,
+        "win_rate_pct": 36.31,
+        "net_pnl_eur": -547.78,
+        "profit_factor": 0.69,
+        "avg_pnl_eur": -3.06,
         "max_drawdown_pct_mark_to_market": -29.67,
-        "return_pct_on_initial_capital": -26.8,
+        "return_pct_on_initial_capital": -27.39,
         "max_simultaneous_stop_risk_eur": 59.78
       },
       "chronological_test": {
         "trades": 109,
-        "win_rate_pct": 34.86,
-        "net_pnl_eur": -482.08,
-        "profit_factor": 0.562,
-        "avg_pnl_eur": -4.42
+        "win_rate_pct": 33.94,
+        "net_pnl_eur": -474.69,
+        "profit_factor": 0.565,
+        "avg_pnl_eur": -4.35
       }
     },
     "by_strategy": {
       "CASSURE": {
-        "trades": 126,
-        "net_pnl_eur": -540.45
+        "trades": 127,
+        "net_pnl_eur": -552.36
       },
       "TENDANCE": {
         "trades": 49,
@@ -84,7 +84,7 @@
       "capital": 0,
       "risk": 1,
       "qty_zero": 1,
-      "positions": 7714
+      "positions": 7805
     },
     "trades": [
       {
@@ -2191,11 +2191,11 @@
         "ticker": "BVI.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-11-26",
-        "exit_date": "2026-12-08",
+        "exit_date": "2026-12-09",
         "quantity": 15,
         "entry": 31.8318,
         "exit": 32.5374,
-        "reason": "END_OF_TEST",
+        "reason": "TIME_EXIT",
         "risk_theoretical_eur": 18.93,
         "pnl_eur": 7.21
       },
@@ -2203,25 +2203,37 @@
         "ticker": "ATE.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-12-07",
-        "exit_date": "2026-12-08",
+        "exit_date": "2026-12-11",
         "quantity": 4,
         "entry": 90.2902,
-        "exit": 91.2586,
+        "exit": 90.2596,
         "reason": "END_OF_TEST",
         "risk_theoretical_eur": 16.5,
-        "pnl_eur": 1.33
+        "pnl_eur": -2.65
       },
       {
         "ticker": "RCO.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-12-07",
-        "exit_date": "2026-12-08",
+        "exit_date": "2026-12-11",
         "quantity": 6,
         "entry": 59.8598,
-        "exit": 59.4405,
+        "exit": 59.6403,
         "reason": "END_OF_TEST",
         "risk_theoretical_eur": 18.64,
-        "pnl_eur": -5.02
+        "pnl_eur": -3.83
+      },
+      {
+        "ticker": "IDL.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-12-10",
+        "exit_date": "2026-12-11",
+        "quantity": 1,
+        "entry": 405.9055,
+        "exit": 399.6,
+        "reason": "END_OF_TEST",
+        "risk_theoretical_eur": 13.96,
+        "pnl_eur": -9.12
       }
     ],
     "equity_curve": [
@@ -4767,7 +4779,19 @@
       },
       {
         "date": "2026-12-08",
-        "equity_eur": 1464.09
+        "equity_eur": 1469.53
+      },
+      {
+        "date": "2026-12-09",
+        "equity_eur": 1468.84
+      },
+      {
+        "date": "2026-12-10",
+        "equity_eur": 1455.51
+      },
+      {
+        "date": "2026-12-11",
+        "equity_eur": 1452.18
       }
     ]
   },

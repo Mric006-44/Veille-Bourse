@@ -1,6 +1,6 @@
 {
   "schema_version": "8.9",
-  "genere_utc": "2026-12-08T20:59:47.410483+00:00",
+  "genere_utc": "2026-12-11T20:26:01.332591+00:00",
   "univers_configure": 120,
   "univers_valide": 108,
   "erreurs_historiques": {
@@ -19,13 +19,13 @@
   },
   "resultat": {
     "capital_initial_eur": 2000.0,
-    "valeur_finale_mtm_eur": 2432.77,
-    "pnl_mtm_eur": 432.77,
-    "cagr_pct": 4.0,
+    "valeur_finale_mtm_eur": 2418.34,
+    "pnl_mtm_eur": 418.34,
+    "cagr_pct": 3.88,
     "max_drawdown_pct": 11.38,
-    "sharpe_indicatif": 0.634,
-    "sortino_indicatif": 0.911,
-    "calmar_indicatif": 0.351,
+    "sharpe_indicatif": 0.614,
+    "sortino_indicatif": 0.882,
+    "calmar_indicatif": 0.341,
     "max_positions_observe": 3,
     "max_risque_ouvert_eur": 58.51,
     "trades_clos": 84,
@@ -35,27 +35,12 @@
       "AIR.PA"
     ],
     "rejets": {
-      "ttf_inconnue": 219,
+      "ttf_inconnue": 212,
       "taille_nulle": 4,
-      "max_positions": 18163,
-      "secteur": 1
+      "max_positions": 18255,
+      "secteur": 2
     },
     "equity_curve": [
-      {
-        "date": "2021-12-08",
-        "valeur_eur": 2000.0,
-        "positions": 0
-      },
-      {
-        "date": "2021-12-09",
-        "valeur_eur": 2000.0,
-        "positions": 0
-      },
-      {
-        "date": "2021-12-10",
-        "valeur_eur": 2000.0,
-        "positions": 0
-      },
       {
         "date": "2021-12-13",
         "valeur_eur": 2000.0,
@@ -1473,7 +1458,7 @@
       },
       {
         "date": "2023-01-17",
-        "valeur_eur": 2073.94,
+        "valeur_eur": 2073.95,
         "positions": 3
       },
       {
@@ -6444,6 +6429,21 @@
       {
         "date": "2026-12-08",
         "valeur_eur": 2432.77,
+        "positions": 3
+      },
+      {
+        "date": "2026-12-09",
+        "valeur_eur": 2438.75,
+        "positions": 3
+      },
+      {
+        "date": "2026-12-10",
+        "valeur_eur": 2418.7,
+        "positions": 3
+      },
+      {
+        "date": "2026-12-11",
+        "valeur_eur": 2418.34,
         "positions": 3
       }
     ],

@@ -1,6 +1,6 @@
 {
   "schema_version": "6.0",
-  "generated_utc": "2026-12-08T20:58:04.431312+00:00",
+  "generated_utc": "2026-12-11T20:24:33.902336+00:00",
   "rules": {
     "fee_pct": 0.35,
     "max_risk_eur": 20,
@@ -1004,10 +1004,10 @@
         "metrics": {
           "trades": 25,
           "wins_pct": 52.0,
-          "net_pnl_eur": 6.04,
-          "avg_pnl_eur": 0.24,
-          "profit_factor": 1.031,
-          "max_drawdown_eur_sequential": 73.84,
+          "net_pnl_eur": -10.51,
+          "avg_pnl_eur": -0.42,
+          "profit_factor": 0.951,
+          "max_drawdown_eur_sequential": 90.39,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -1278,12 +1278,12 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 15.75,
-            "exit": 15.78,
+            "exit": 15.3311,
             "quantity": 37,
-            "pnl_eur": -2.97,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -19.52,
+            "reason": "STOP",
             "risk_at_stop_eur": 19.52
           }
         ]
@@ -1548,10 +1548,10 @@
       "TENDANCE": {
         "metrics": {
           "trades": 9,
-          "wins_pct": 22.22,
-          "net_pnl_eur": -29.11,
-          "avg_pnl_eur": -3.23,
-          "profit_factor": 0.681,
+          "wins_pct": 33.33,
+          "net_pnl_eur": -17.55,
+          "avg_pnl_eur": -1.95,
+          "profit_factor": 0.796,
           "max_drawdown_eur_sequential": 68.96,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -1647,11 +1647,11 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 121.0,
-            "exit": 120.6,
+            "exit": 123.5,
             "quantity": 4,
-            "pnl_eur": -4.98,
+            "pnl_eur": 6.58,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.23
           }
@@ -2692,11 +2692,11 @@
       },
       "CASSURE": {
         "metrics": {
-          "trades": 22,
-          "wins_pct": 50.0,
-          "net_pnl_eur": 95.79,
-          "avg_pnl_eur": 4.35,
-          "profit_factor": 1.559,
+          "trades": 23,
+          "wins_pct": 52.17,
+          "net_pnl_eur": 125.32,
+          "avg_pnl_eur": 5.45,
+          "profit_factor": 1.731,
           "max_drawdown_eur_sequential": 77.47,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -2942,6 +2942,17 @@
             "pnl_eur": 42.09,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.47
+          },
+          {
+            "signal_date": "2026-12-10",
+            "entry_date": "2026-12-11",
+            "exit_date": "2026-12-11",
+            "entry": 15.0,
+            "exit": 16.245,
+            "quantity": 26,
+            "pnl_eur": 29.53,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 19.76
           }
         ]
       }
@@ -4115,10 +4126,10 @@
       "REBOND_POTENTIEL": {
         "metrics": {
           "trades": 22,
-          "wins_pct": 54.55,
-          "net_pnl_eur": 25.94,
-          "avg_pnl_eur": 1.18,
-          "profit_factor": 1.214,
+          "wins_pct": 59.09,
+          "net_pnl_eur": 37.54,
+          "avg_pnl_eur": 1.71,
+          "profit_factor": 1.335,
           "max_drawdown_eur_sequential": 54.4,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -4357,11 +4368,11 @@
           {
             "signal_date": "2026-12-04",
             "entry_date": "2026-12-07",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 200.0,
-            "exit": 196.78,
+            "exit": 202.6,
             "quantity": 2,
-            "pnl_eur": -9.22,
+            "pnl_eur": 2.38,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.84
           }
@@ -4761,10 +4772,10 @@
       "REBOND_POTENTIEL": {
         "metrics": {
           "trades": 39,
-          "wins_pct": 38.46,
-          "net_pnl_eur": -100.71,
-          "avg_pnl_eur": -2.58,
-          "profit_factor": 0.758,
+          "wins_pct": 35.9,
+          "net_pnl_eur": -121.23,
+          "avg_pnl_eur": -3.11,
+          "profit_factor": 0.721,
           "max_drawdown_eur_sequential": 255.49,
           "status": "EXPLORATOIRE"
         },
@@ -5190,12 +5201,12 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 56.15,
-            "exit": 56.85,
+            "exit": 54.2763,
             "quantity": 8,
-            "pnl_eur": 2.44,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -18.08,
+            "reason": "STOP",
             "risk_at_stop_eur": 18.08
           }
         ]
@@ -5960,9 +5971,9 @@
         "metrics": {
           "trades": 13,
           "wins_pct": 46.15,
-          "net_pnl_eur": 80.79,
-          "avg_pnl_eur": 6.21,
-          "profit_factor": 1.878,
+          "net_pnl_eur": 101.11,
+          "avg_pnl_eur": 7.78,
+          "profit_factor": 2.098,
           "max_drawdown_eur_sequential": 64.38,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -6102,11 +6113,11 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 328.0,
-            "exit": 336.2,
+            "exit": 356.6,
             "quantity": 1,
-            "pnl_eur": 5.88,
+            "pnl_eur": 26.2,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 13.01
           }
@@ -6117,11 +6128,11 @@
       "TENDANCE": {
         "metrics": {
           "trades": 19,
-          "wins_pct": 42.11,
-          "net_pnl_eur": -56.42,
-          "avg_pnl_eur": -2.97,
-          "profit_factor": 0.63,
-          "max_drawdown_eur_sequential": 112.22,
+          "wins_pct": 36.84,
+          "net_pnl_eur": -75.55,
+          "avg_pnl_eur": -3.98,
+          "profit_factor": 0.555,
+          "max_drawdown_eur_sequential": 129.55,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -6326,12 +6337,12 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 98.05,
-            "exit": 99.1,
+            "exit": 95.2606,
             "quantity": 5,
-            "pnl_eur": 1.8,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -17.33,
+            "reason": "STOP",
             "risk_at_stop_eur": 17.33
           }
         ]
@@ -6628,9 +6639,9 @@
         "metrics": {
           "trades": 18,
           "wins_pct": 38.89,
-          "net_pnl_eur": -55.61,
-          "avg_pnl_eur": -3.09,
-          "profit_factor": 0.713,
+          "net_pnl_eur": -70.87,
+          "avg_pnl_eur": -3.94,
+          "profit_factor": 0.661,
           "max_drawdown_eur_sequential": 133.55,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -6825,12 +6836,12 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 98.8,
-            "exit": 99.1,
+            "exit": 96.0384,
             "quantity": 5,
-            "pnl_eur": -1.96,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -17.22,
+            "reason": "STOP",
             "risk_at_stop_eur": 17.22
           }
         ]
@@ -7705,11 +7716,11 @@
     "ARG.PA": {
       "TENDANCE": {
         "metrics": {
-          "trades": 4,
-          "wins_pct": 0.0,
-          "net_pnl_eur": -70.16,
-          "avg_pnl_eur": -17.54,
-          "profit_factor": 0.0,
+          "trades": 5,
+          "wins_pct": 20.0,
+          "net_pnl_eur": -70.12,
+          "avg_pnl_eur": -14.02,
+          "profit_factor": 0.001,
           "max_drawdown_eur_sequential": 70.16,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -7757,6 +7768,17 @@
             "pnl_eur": -18.36,
             "reason": "STOP",
             "risk_at_stop_eur": 18.36
+          },
+          {
+            "signal_date": "2026-12-08",
+            "entry_date": "2026-12-09",
+            "exit_date": "2026-12-11",
+            "entry": 70.5,
+            "exit": 71.0,
+            "quantity": 9,
+            "pnl_eur": 0.04,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 18.69
           }
         ]
       },
@@ -7764,9 +7786,9 @@
         "metrics": {
           "trades": 20,
           "wins_pct": 40.0,
-          "net_pnl_eur": -86.6,
-          "avg_pnl_eur": -4.33,
-          "profit_factor": 0.57,
+          "net_pnl_eur": -83.01,
+          "avg_pnl_eur": -4.15,
+          "profit_factor": 0.588,
           "max_drawdown_eur_sequential": 96.63,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -7983,11 +8005,11 @@
           {
             "signal_date": "2026-11-25",
             "entry_date": "2026-11-26",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-09",
             "entry": 68.5,
-            "exit": 70.1,
+            "exit": 70.5,
             "quantity": 9,
-            "pnl_eur": 10.03,
+            "pnl_eur": 13.62,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.85
           }
@@ -8022,10 +8044,10 @@
       "TENDANCE": {
         "metrics": {
           "trades": 7,
-          "wins_pct": 42.86,
-          "net_pnl_eur": 0.16,
-          "avg_pnl_eur": 0.02,
-          "profit_factor": 1.003,
+          "wins_pct": 28.57,
+          "net_pnl_eur": -3.83,
+          "avg_pnl_eur": -0.55,
+          "profit_factor": 0.942,
           "max_drawdown_eur_sequential": 43.8,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -8099,11 +8121,11 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 90.4,
-            "exit": 91.35,
+            "exit": 90.35,
             "quantity": 4,
-            "pnl_eur": 1.26,
+            "pnl_eur": -2.73,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 17.04
           }
@@ -8378,10 +8400,10 @@
       "CASSURE": {
         "metrics": {
           "trades": 23,
-          "wins_pct": 30.43,
-          "net_pnl_eur": -161.57,
-          "avg_pnl_eur": -7.02,
-          "profit_factor": 0.275,
+          "wins_pct": 26.09,
+          "net_pnl_eur": -165.56,
+          "avg_pnl_eur": -7.2,
+          "profit_factor": 0.263,
           "max_drawdown_eur_sequential": 181.94,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -8631,11 +8653,11 @@
           {
             "signal_date": "2026-12-04",
             "entry_date": "2026-12-07",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 90.2,
-            "exit": 91.35,
+            "exit": 90.35,
             "quantity": 4,
-            "pnl_eur": 2.06,
+            "pnl_eur": -1.93,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 16.15
           }
@@ -9381,23 +9403,23 @@
         "metrics": {
           "trades": 15,
           "wins_pct": 33.33,
-          "net_pnl_eur": -54.63,
-          "avg_pnl_eur": -3.64,
-          "profit_factor": 0.65,
+          "net_pnl_eur": -95.03,
+          "avg_pnl_eur": -6.34,
+          "profit_factor": 0.444,
           "max_drawdown_eur_sequential": 124.47,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
           {
-            "signal_date": "2022-09-23",
-            "entry_date": "2022-09-26",
-            "exit_date": "2022-10-07",
-            "entry": 59.05,
-            "exit": 65.2,
-            "quantity": 9,
-            "pnl_eur": 51.44,
+            "signal_date": "2022-10-03",
+            "entry_date": "2022-10-04",
+            "exit_date": "2022-10-17",
+            "entry": 64.3,
+            "exit": 68.45,
+            "quantity": 7,
+            "pnl_eur": 25.8,
             "reason": "TIME_EXIT",
-            "risk_at_stop_eur": 19.13
+            "risk_at_stop_eur": 19.2
           },
           {
             "signal_date": "2022-10-21",
@@ -9545,12 +9567,12 @@
           {
             "signal_date": "2026-12-04",
             "entry_date": "2026-12-07",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-10",
             "entry": 65.1,
-            "exit": 65.1,
+            "exit": 63.6182,
             "quantity": 10,
-            "pnl_eur": -4.56,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -19.32,
+            "reason": "STOP",
             "risk_at_stop_eur": 19.32
           }
         ]
@@ -9559,10 +9581,10 @@
         "metrics": {
           "trades": 33,
           "wins_pct": 42.42,
-          "net_pnl_eur": -81.66,
-          "avg_pnl_eur": -2.47,
-          "profit_factor": 0.744,
-          "max_drawdown_eur_sequential": 200.48,
+          "net_pnl_eur": -97.41,
+          "avg_pnl_eur": -2.95,
+          "profit_factor": 0.709,
+          "max_drawdown_eur_sequential": 209.66,
           "status": "EXPLORATOIRE"
         },
         "trades": [
@@ -9921,12 +9943,12 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 65.0,
-            "exit": 65.1,
+            "exit": 63.5196,
             "quantity": 10,
-            "pnl_eur": -3.55,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -19.3,
+            "reason": "STOP",
             "risk_at_stop_eur": 19.3
           }
         ]
@@ -9934,24 +9956,24 @@
       "CASSURE": {
         "metrics": {
           "trades": 19,
-          "wins_pct": 42.11,
-          "net_pnl_eur": -16.35,
-          "avg_pnl_eur": -0.86,
-          "profit_factor": 0.91,
+          "wins_pct": 36.84,
+          "net_pnl_eur": -86.1,
+          "avg_pnl_eur": -4.53,
+          "profit_factor": 0.569,
           "max_drawdown_eur_sequential": 124.36,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
           {
-            "signal_date": "2022-09-23",
-            "entry_date": "2022-09-26",
-            "exit_date": "2022-10-07",
-            "entry": 59.05,
-            "exit": 65.2,
-            "quantity": 9,
-            "pnl_eur": 51.44,
-            "reason": "TIME_EXIT",
-            "risk_at_stop_eur": 19.13
+            "signal_date": "2022-09-30",
+            "entry_date": "2022-10-03",
+            "exit_date": "2022-10-03",
+            "entry": 64.5,
+            "exit": 62.3281,
+            "quantity": 7,
+            "pnl_eur": -18.31,
+            "reason": "STOP",
+            "risk_at_stop_eur": 18.31
           },
           {
             "signal_date": "2023-01-25",
@@ -11979,11 +12001,11 @@
       },
       "REBOND_POTENTIEL": {
         "metrics": {
-          "trades": 27,
-          "wins_pct": 44.44,
-          "net_pnl_eur": -31.36,
-          "avg_pnl_eur": -1.16,
-          "profit_factor": 0.879,
+          "trades": 28,
+          "wins_pct": 46.43,
+          "net_pnl_eur": -31.0,
+          "avg_pnl_eur": -1.11,
+          "profit_factor": 0.881,
           "max_drawdown_eur_sequential": 93.05,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -12284,6 +12306,17 @@
             "pnl_eur": -19.89,
             "reason": "STOP",
             "risk_at_stop_eur": 19.89
+          },
+          {
+            "signal_date": "2026-12-10",
+            "entry_date": "2026-12-11",
+            "exit_date": "2026-12-11",
+            "entry": 90.79,
+            "exit": 91.5,
+            "quantity": 5,
+            "pnl_eur": 0.36,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 19.19
           }
         ]
       },
@@ -12671,9 +12704,9 @@
         "metrics": {
           "trades": 34,
           "wins_pct": 29.41,
-          "net_pnl_eur": -297.08,
-          "avg_pnl_eur": -8.74,
-          "profit_factor": 0.276,
+          "net_pnl_eur": -300.94,
+          "avg_pnl_eur": -8.85,
+          "profit_factor": 0.267,
           "max_drawdown_eur_sequential": 318.83,
           "status": "EXPLORATOIRE"
         },
@@ -13044,11 +13077,11 @@
           {
             "signal_date": "2026-11-27",
             "entry_date": "2026-11-30",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 3.7,
-            "exit": 3.85,
+            "exit": 3.828,
             "quantity": 176,
-            "pnl_eur": 21.75,
+            "pnl_eur": 17.89,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.98
           }
@@ -13171,11 +13204,11 @@
       "TENDANCE": {
         "metrics": {
           "trades": 17,
-          "wins_pct": 17.65,
-          "net_pnl_eur": -244.37,
-          "avg_pnl_eur": -14.37,
-          "profit_factor": 0.134,
-          "max_drawdown_eur_sequential": 258.01,
+          "wins_pct": 23.53,
+          "net_pnl_eur": -241.98,
+          "avg_pnl_eur": -14.23,
+          "profit_factor": 0.138,
+          "max_drawdown_eur_sequential": 256.61,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -13358,11 +13391,11 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 32.43,
-            "exit": 32.57,
+            "exit": 32.72,
             "quantity": 16,
-            "pnl_eur": -1.4,
+            "pnl_eur": 0.99,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.84
           }
@@ -13945,7 +13978,7 @@
           {
             "signal_date": "2026-11-25",
             "entry_date": "2026-11-26",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-09",
             "entry": 31.8,
             "exit": 32.57,
             "quantity": 16,
@@ -15554,9 +15587,9 @@
         "metrics": {
           "trades": 11,
           "wins_pct": 27.27,
-          "net_pnl_eur": -77.36,
-          "avg_pnl_eur": -7.03,
-          "profit_factor": 0.386,
+          "net_pnl_eur": -85.49,
+          "avg_pnl_eur": -7.77,
+          "profit_factor": 0.321,
           "max_drawdown_eur_sequential": 99.4,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -15674,11 +15707,11 @@
           {
             "signal_date": "2026-11-26",
             "entry_date": "2026-11-27",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-10",
             "entry": 15.58,
-            "exit": 16.34,
+            "exit": 16.1,
             "quantity": 34,
-            "pnl_eur": 22.04,
+            "pnl_eur": 13.91,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.6
           }
@@ -15943,26 +15976,15 @@
       },
       "REBOND_POTENTIEL": {
         "metrics": {
-          "trades": 31,
-          "wins_pct": 38.71,
-          "net_pnl_eur": -32.21,
-          "avg_pnl_eur": -1.04,
-          "profit_factor": 0.903,
+          "trades": 30,
+          "wins_pct": 36.67,
+          "net_pnl_eur": -66.79,
+          "avg_pnl_eur": -2.23,
+          "profit_factor": 0.808,
           "max_drawdown_eur_sequential": 175.21,
           "status": "EXPLORATOIRE"
         },
         "trades": [
-          {
-            "signal_date": "2022-09-23",
-            "entry_date": "2022-09-26",
-            "exit_date": "2022-10-07",
-            "entry": 9.91,
-            "exit": 10.44,
-            "quantity": 42,
-            "pnl_eur": 19.27,
-            "reason": "TIME_EXIT",
-            "risk_at_stop_eur": 19.96
-          },
           {
             "signal_date": "2022-10-11",
             "entry_date": "2022-10-12",
@@ -16285,12 +16307,12 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 15.91,
-            "exit": 15.92,
+            "exit": 15.5541,
             "quantity": 42,
-            "pnl_eur": -4.26,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -19.57,
+            "reason": "STOP",
             "risk_at_stop_eur": 19.57
           }
         ]
@@ -16734,9 +16756,9 @@
         "metrics": {
           "trades": 32,
           "wins_pct": 37.5,
-          "net_pnl_eur": -99.62,
-          "avg_pnl_eur": -3.11,
-          "profit_factor": 0.679,
+          "net_pnl_eur": -89.32,
+          "avg_pnl_eur": -2.79,
+          "profit_factor": 0.712,
           "max_drawdown_eur_sequential": 140.95,
           "status": "EXPLORATOIRE"
         },
@@ -17085,11 +17107,11 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 43.66,
-            "exit": 43.98,
+            "exit": 44.92,
             "quantity": 11,
-            "pnl_eur": 0.15,
+            "pnl_eur": 10.45,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.61
           }
@@ -17233,12 +17255,12 @@
     "CS.PA": {
       "TENDANCE": {
         "metrics": {
-          "trades": 20,
-          "wins_pct": 35.0,
-          "net_pnl_eur": -126.93,
-          "avg_pnl_eur": -6.35,
-          "profit_factor": 0.461,
-          "max_drawdown_eur_sequential": 138.36,
+          "trades": 21,
+          "wins_pct": 33.33,
+          "net_pnl_eur": -149.78,
+          "avg_pnl_eur": -7.13,
+          "profit_factor": 0.42,
+          "max_drawdown_eur_sequential": 161.21,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -17461,6 +17483,17 @@
             "pnl_eur": -19.37,
             "reason": "STOP",
             "risk_at_stop_eur": 19.37
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-11",
+            "entry": 47.48,
+            "exit": 46.05,
+            "quantity": 13,
+            "pnl_eur": -22.85,
+            "reason": "GAP_BELOW_STOP",
+            "risk_at_stop_eur": 18.68
           }
         ]
       },
@@ -17908,12 +17941,12 @@
       },
       "CASSURE": {
         "metrics": {
-          "trades": 19,
-          "wins_pct": 47.37,
-          "net_pnl_eur": -65.75,
-          "avg_pnl_eur": -3.46,
-          "profit_factor": 0.55,
-          "max_drawdown_eur_sequential": 84.25,
+          "trades": 20,
+          "wins_pct": 45.0,
+          "net_pnl_eur": -92.51,
+          "avg_pnl_eur": -4.63,
+          "profit_factor": 0.465,
+          "max_drawdown_eur_sequential": 109.19,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -18125,6 +18158,17 @@
             "pnl_eur": 0.01,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.57
+          },
+          {
+            "signal_date": "2026-12-08",
+            "entry_date": "2026-12-09",
+            "exit_date": "2026-12-11",
+            "entry": 47.78,
+            "exit": 46.05,
+            "quantity": 13,
+            "pnl_eur": -26.76,
+            "reason": "GAP_BELOW_STOP",
+            "risk_at_stop_eur": 19.2
           }
         ]
       }
@@ -20079,9 +20123,9 @@
         "metrics": {
           "trades": 18,
           "wins_pct": 50.0,
-          "net_pnl_eur": -6.37,
-          "avg_pnl_eur": -0.35,
-          "profit_factor": 0.951,
+          "net_pnl_eur": -16.84,
+          "avg_pnl_eur": -0.94,
+          "profit_factor": 0.881,
           "max_drawdown_eur_sequential": 57.13,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -20276,12 +20320,12 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 120.0,
-            "exit": 118.4,
+            "exit": 116.3,
             "quantity": 5,
-            "pnl_eur": -12.17,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -22.64,
+            "reason": "GAP_BELOW_STOP",
             "risk_at_stop_eur": 19.54
           }
         ]
@@ -20291,11 +20335,11 @@
       "TENDANCE": {
         "metrics": {
           "trades": 14,
-          "wins_pct": 42.86,
-          "net_pnl_eur": -37.32,
-          "avg_pnl_eur": -2.67,
-          "profit_factor": 0.567,
-          "max_drawdown_eur_sequential": 50.93,
+          "wins_pct": 35.71,
+          "net_pnl_eur": -59.64,
+          "avg_pnl_eur": -4.26,
+          "profit_factor": 0.39,
+          "max_drawdown_eur_sequential": 59.64,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -20445,11 +20489,11 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 231.0,
-            "exit": 238.0,
+            "exit": 226.8,
             "quantity": 2,
-            "pnl_eur": 10.72,
+            "pnl_eur": -11.6,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.98
           }
@@ -20972,10 +21016,10 @@
       "REBOND_POTENTIEL": {
         "metrics": {
           "trades": 26,
-          "wins_pct": 38.46,
-          "net_pnl_eur": -119.54,
-          "avg_pnl_eur": -4.6,
-          "profit_factor": 0.612,
+          "wins_pct": 34.62,
+          "net_pnl_eur": -140.0,
+          "avg_pnl_eur": -5.38,
+          "profit_factor": 0.574,
           "max_drawdown_eur_sequential": 159.08,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -21258,12 +21302,12 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 23.41,
-            "exit": 23.61,
+            "exit": 22.402,
             "quantity": 17,
-            "pnl_eur": 0.6,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -19.86,
+            "reason": "STOP",
             "risk_at_stop_eur": 19.86
           }
         ]
@@ -21540,11 +21584,11 @@
       },
       "REBOND_POTENTIEL": {
         "metrics": {
-          "trades": 32,
-          "wins_pct": 25.0,
-          "net_pnl_eur": -209.48,
-          "avg_pnl_eur": -6.55,
-          "profit_factor": 0.413,
+          "trades": 33,
+          "wins_pct": 24.24,
+          "net_pnl_eur": -231.88,
+          "avg_pnl_eur": -7.03,
+          "profit_factor": 0.388,
           "max_drawdown_eur_sequential": 267.99,
           "status": "EXPLORATOIRE"
         },
@@ -21900,6 +21944,17 @@
             "pnl_eur": -19.1,
             "reason": "STOP",
             "risk_at_stop_eur": 19.1
+          },
+          {
+            "signal_date": "2026-12-08",
+            "entry_date": "2026-12-09",
+            "exit_date": "2026-12-11",
+            "entry": 25.43,
+            "exit": 24.11,
+            "quantity": 15,
+            "pnl_eur": -22.4,
+            "reason": "GAP_BELOW_STOP",
+            "risk_at_stop_eur": 19.66
           }
         ]
       },
@@ -24174,10 +24229,10 @@
       "CASSURE": {
         "metrics": {
           "trades": 22,
-          "wins_pct": 50.0,
-          "net_pnl_eur": -27.49,
-          "avg_pnl_eur": -1.25,
-          "profit_factor": 0.835,
+          "wins_pct": 54.55,
+          "net_pnl_eur": -25.68,
+          "avg_pnl_eur": -1.17,
+          "profit_factor": 0.845,
           "max_drawdown_eur_sequential": 65.44,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -24416,11 +24471,11 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 45.29,
-            "exit": 45.5,
+            "exit": 45.64,
             "quantity": 13,
-            "pnl_eur": -1.4,
+            "pnl_eur": 0.41,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.41
           }
@@ -25197,11 +25252,11 @@
     "ENX.PA": {
       "TENDANCE": {
         "metrics": {
-          "trades": 20,
-          "wins_pct": 45.0,
-          "net_pnl_eur": 24.76,
-          "avg_pnl_eur": 1.24,
-          "profit_factor": 1.165,
+          "trades": 21,
+          "wins_pct": 42.86,
+          "net_pnl_eur": 6.59,
+          "avg_pnl_eur": 0.31,
+          "profit_factor": 1.039,
           "max_drawdown_eur_sequential": 67.23,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -25425,6 +25480,17 @@
             "pnl_eur": -17.53,
             "reason": "STOP",
             "risk_at_stop_eur": 17.53
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-11",
+            "entry": 179.0,
+            "exit": 174.1803,
+            "quantity": 3,
+            "pnl_eur": -18.17,
+            "reason": "STOP",
+            "risk_at_stop_eur": 18.17
           }
         ]
       },
@@ -25944,9 +26010,9 @@
         "metrics": {
           "trades": 17,
           "wins_pct": 41.18,
-          "net_pnl_eur": -82.62,
-          "avg_pnl_eur": -4.86,
-          "profit_factor": 0.6,
+          "net_pnl_eur": -98.76,
+          "avg_pnl_eur": -5.81,
+          "profit_factor": 0.522,
           "max_drawdown_eur_sequential": 115.54,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -26130,11 +26196,11 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 89.64,
-            "exit": 93.04,
+            "exit": 90.34,
             "quantity": 6,
-            "pnl_eur": 16.56,
+            "pnl_eur": 0.42,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.56
           }
@@ -27034,9 +27100,9 @@
         "metrics": {
           "trades": 13,
           "wins_pct": 38.46,
-          "net_pnl_eur": 15.09,
-          "avg_pnl_eur": 1.16,
-          "profit_factor": 1.161,
+          "net_pnl_eur": 16.29,
+          "avg_pnl_eur": 1.25,
+          "profit_factor": 1.174,
           "max_drawdown_eur_sequential": 69.6,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -27176,11 +27242,11 @@
           {
             "signal_date": "2026-12-01",
             "entry_date": "2026-12-02",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 127.4,
-            "exit": 128.5,
+            "exit": 128.6,
             "quantity": 12,
-            "pnl_eur": 2.45,
+            "pnl_eur": 3.65,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.59
           }
@@ -27403,9 +27469,9 @@
         "metrics": {
           "trades": 16,
           "wins_pct": 31.25,
-          "net_pnl_eur": -43.01,
-          "avg_pnl_eur": -2.69,
-          "profit_factor": 0.743,
+          "net_pnl_eur": -31.8,
+          "avg_pnl_eur": -1.99,
+          "profit_factor": 0.81,
           "max_drawdown_eur_sequential": 111.51,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -27578,11 +27644,11 @@
           {
             "signal_date": "2026-11-27",
             "entry_date": "2026-11-30",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 55.05,
-            "exit": 63.65,
+            "exit": 65.9,
             "quantity": 5,
-            "pnl_eur": 40.92,
+            "pnl_eur": 52.13,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.87
           }
@@ -27591,11 +27657,11 @@
       "CASSURE": {
         "metrics": {
           "trades": 10,
-          "wins_pct": 20.0,
-          "net_pnl_eur": -26.81,
-          "avg_pnl_eur": -2.68,
-          "profit_factor": 0.705,
-          "max_drawdown_eur_sequential": 70.69,
+          "wins_pct": 30.0,
+          "net_pnl_eur": -17.84,
+          "avg_pnl_eur": -1.78,
+          "profit_factor": 0.794,
+          "max_drawdown_eur_sequential": 66.3,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -27701,11 +27767,11 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 64.3,
-            "exit": 63.65,
+            "exit": 65.9,
             "quantity": 4,
-            "pnl_eur": -4.39,
+            "pnl_eur": 4.58,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 17.92
           }
@@ -27715,11 +27781,11 @@
     "FII.PA": {
       "TENDANCE": {
         "metrics": {
-          "trades": 15,
-          "wins_pct": 20.0,
-          "net_pnl_eur": -185.55,
-          "avg_pnl_eur": -12.37,
-          "profit_factor": 0.131,
+          "trades": 16,
+          "wins_pct": 25.0,
+          "net_pnl_eur": -185.42,
+          "avg_pnl_eur": -11.59,
+          "profit_factor": 0.132,
           "max_drawdown_eur_sequential": 185.55,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -27888,6 +27954,17 @@
             "pnl_eur": -8.72,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.53
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-11",
+            "entry": 68.1,
+            "exit": 68.6,
+            "quantity": 6,
+            "pnl_eur": 0.13,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 19.74
           }
         ]
       },
@@ -28685,11 +28762,11 @@
       "CASSURE": {
         "metrics": {
           "trades": 22,
-          "wins_pct": 22.73,
-          "net_pnl_eur": -219.71,
-          "avg_pnl_eur": -9.99,
-          "profit_factor": 0.329,
-          "max_drawdown_eur_sequential": 230.6,
+          "wins_pct": 27.27,
+          "net_pnl_eur": -212.46,
+          "avg_pnl_eur": -9.66,
+          "profit_factor": 0.34,
+          "max_drawdown_eur_sequential": 230.25,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -28927,11 +29004,11 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 11.62,
-            "exit": 11.49,
+            "exit": 11.77,
             "quantity": 26,
-            "pnl_eur": -5.48,
+            "pnl_eur": 1.77,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.4
           }
@@ -29098,11 +29175,11 @@
       "REBOND_POTENTIEL": {
         "metrics": {
           "trades": 28,
-          "wins_pct": 35.71,
-          "net_pnl_eur": -14.25,
-          "avg_pnl_eur": -0.51,
-          "profit_factor": 0.948,
-          "max_drawdown_eur_sequential": 186.56,
+          "wins_pct": 39.29,
+          "net_pnl_eur": -10.9,
+          "avg_pnl_eur": -0.39,
+          "profit_factor": 0.96,
+          "max_drawdown_eur_sequential": 185.84,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -29406,11 +29483,11 @@
           {
             "signal_date": "2026-11-26",
             "entry_date": "2026-11-27",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-10",
             "entry": 8.68,
-            "exit": 8.716,
+            "exit": 8.832,
             "quantity": 29,
-            "pnl_eur": -0.72,
+            "pnl_eur": 2.63,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.93
           }
@@ -29721,10 +29798,10 @@
         "metrics": {
           "trades": 11,
           "wins_pct": 27.27,
-          "net_pnl_eur": -49.32,
-          "avg_pnl_eur": -4.48,
-          "profit_factor": 0.566,
-          "max_drawdown_eur_sequential": 59.16,
+          "net_pnl_eur": -66.28,
+          "avg_pnl_eur": -6.03,
+          "profit_factor": 0.493,
+          "max_drawdown_eur_sequential": 66.28,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -29841,12 +29918,12 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 20.86,
-            "exit": 20.86,
+            "exit": 20.4,
             "quantity": 37,
-            "pnl_eur": -5.4,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -22.36,
+            "reason": "GAP_BELOW_STOP",
             "risk_at_stop_eur": 19.57
           }
         ]
@@ -31311,10 +31388,10 @@
       "REBOND_POTENTIEL": {
         "metrics": {
           "trades": 20,
-          "wins_pct": 75.0,
-          "net_pnl_eur": 187.11,
-          "avg_pnl_eur": 9.36,
-          "profit_factor": 2.885,
+          "wins_pct": 70.0,
+          "net_pnl_eur": 175.81,
+          "avg_pnl_eur": 8.79,
+          "profit_factor": 2.703,
           "max_drawdown_eur_sequential": 24.77,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -31531,11 +31608,11 @@
           {
             "signal_date": "2026-12-01",
             "entry_date": "2026-12-02",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 66.2,
-            "exit": 67.89,
+            "exit": 66.0,
             "quantity": 6,
-            "pnl_eur": 7.32,
+            "pnl_eur": -3.98,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.77
           }
@@ -32444,9 +32521,9 @@
         "metrics": {
           "trades": 18,
           "wins_pct": 33.33,
-          "net_pnl_eur": -78.36,
-          "avg_pnl_eur": -4.35,
-          "profit_factor": 0.471,
+          "net_pnl_eur": -81.15,
+          "avg_pnl_eur": -4.51,
+          "profit_factor": 0.463,
           "max_drawdown_eur_sequential": 83.0,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -32641,11 +32718,11 @@
           {
             "signal_date": "2026-12-01",
             "entry_date": "2026-12-02",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 196.2,
-            "exit": 197.4,
+            "exit": 196.0,
             "quantity": 2,
-            "pnl_eur": -0.36,
+            "pnl_eur": -3.15,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 15.99
           }
@@ -33244,9 +33321,9 @@
         "metrics": {
           "trades": 19,
           "wins_pct": 36.84,
-          "net_pnl_eur": -49.55,
-          "avg_pnl_eur": -2.61,
-          "profit_factor": 0.763,
+          "net_pnl_eur": -38.29,
+          "avg_pnl_eur": -2.02,
+          "profit_factor": 0.817,
           "max_drawdown_eur_sequential": 174.43,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -33452,11 +33529,11 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 257.1,
-            "exit": 262.2,
+            "exit": 273.5,
             "quantity": 1,
-            "pnl_eur": 3.28,
+            "pnl_eur": 14.54,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 11.27
           }
@@ -33503,10 +33580,10 @@
         "metrics": {
           "trades": 31,
           "wins_pct": 25.81,
-          "net_pnl_eur": -308.2,
-          "avg_pnl_eur": -9.94,
-          "profit_factor": 0.279,
-          "max_drawdown_eur_sequential": 324.07,
+          "net_pnl_eur": -302.1,
+          "avg_pnl_eur": -9.75,
+          "profit_factor": 0.283,
+          "max_drawdown_eur_sequential": 317.97,
           "status": "EXPLORATOIRE"
         },
         "trades": [
@@ -33843,11 +33920,11 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 14.54,
-            "exit": 14.37,
+            "exit": 14.55,
             "quantity": 34,
-            "pnl_eur": -9.22,
+            "pnl_eur": -3.12,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.73
           }
@@ -34292,11 +34369,11 @@
       },
       "CASSURE": {
         "metrics": {
-          "trades": 13,
-          "wins_pct": 38.46,
-          "net_pnl_eur": -47.04,
-          "avg_pnl_eur": -3.62,
-          "profit_factor": 0.437,
+          "trades": 14,
+          "wins_pct": 35.71,
+          "net_pnl_eur": -55.36,
+          "avg_pnl_eur": -3.95,
+          "profit_factor": 0.397,
           "max_drawdown_eur_sequential": 61.9,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -34443,6 +34520,17 @@
             "pnl_eur": 14.86,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 17.15
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-11",
+            "entry": 405.5,
+            "exit": 400.0,
+            "quantity": 1,
+            "pnl_eur": -8.32,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 13.56
           }
         ]
       }
@@ -35006,9 +35094,9 @@
         "metrics": {
           "trades": 15,
           "wins_pct": 46.67,
-          "net_pnl_eur": 40.2,
-          "avg_pnl_eur": 2.68,
-          "profit_factor": 1.369,
+          "net_pnl_eur": 33.02,
+          "avg_pnl_eur": 2.2,
+          "profit_factor": 1.303,
           "max_drawdown_eur_sequential": 63.37,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -35170,11 +35258,11 @@
           {
             "signal_date": "2026-11-30",
             "entry_date": "2026-12-01",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 171.1,
-            "exit": 179.7,
+            "exit": 177.3,
             "quantity": 3,
-            "pnl_eur": 22.12,
+            "pnl_eur": 14.94,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.45
           }
@@ -35319,10 +35407,10 @@
       "REBOND_POTENTIEL": {
         "metrics": {
           "trades": 32,
-          "wins_pct": 34.38,
-          "net_pnl_eur": -222.75,
-          "avg_pnl_eur": -6.96,
-          "profit_factor": 0.476,
+          "wins_pct": 31.25,
+          "net_pnl_eur": -245.78,
+          "avg_pnl_eur": -7.68,
+          "profit_factor": 0.447,
           "max_drawdown_eur_sequential": 325.65,
           "status": "EXPLORATOIRE"
         },
@@ -35671,12 +35759,12 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 35.0,
-            "exit": 35.5,
+            "exit": 33.8495,
             "quantity": 14,
-            "pnl_eur": 3.55,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -19.48,
+            "reason": "STOP",
             "risk_at_stop_eur": 19.48
           }
         ]
@@ -37023,11 +37111,11 @@
     "LI.PA": {
       "TENDANCE": {
         "metrics": {
-          "trades": 26,
-          "wins_pct": 34.62,
-          "net_pnl_eur": -137.89,
-          "avg_pnl_eur": -5.3,
-          "profit_factor": 0.525,
+          "trades": 27,
+          "wins_pct": 33.33,
+          "net_pnl_eur": -140.63,
+          "avg_pnl_eur": -5.21,
+          "profit_factor": 0.52,
           "max_drawdown_eur_sequential": 189.81,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -37317,6 +37405,17 @@
             "pnl_eur": 32.99,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.4
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-11",
+            "entry": 38.86,
+            "exit": 38.98,
+            "quantity": 18,
+            "pnl_eur": -2.74,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 19.74
           }
         ]
       },
@@ -38080,10 +38179,10 @@
         "metrics": {
           "trades": 31,
           "wins_pct": 48.39,
-          "net_pnl_eur": 76.76,
-          "avg_pnl_eur": 2.48,
-          "profit_factor": 1.343,
-          "max_drawdown_eur_sequential": 82.11,
+          "net_pnl_eur": 76.66,
+          "avg_pnl_eur": 2.47,
+          "profit_factor": 1.342,
+          "max_drawdown_eur_sequential": 82.21,
           "status": "EXPLORATOIRE"
         },
         "trades": [
@@ -38420,11 +38519,11 @@
           {
             "signal_date": "2026-12-04",
             "entry_date": "2026-12-07",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 131.6,
-            "exit": 131.3,
+            "exit": 131.25,
             "quantity": 2,
-            "pnl_eur": -2.44,
+            "pnl_eur": -2.54,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 16.22
           }
@@ -39124,10 +39223,10 @@
         "metrics": {
           "trades": 2,
           "wins_pct": 0.0,
-          "net_pnl_eur": -23.44,
-          "avg_pnl_eur": -11.72,
+          "net_pnl_eur": -38.15,
+          "avg_pnl_eur": -19.08,
           "profit_factor": 0.0,
-          "max_drawdown_eur_sequential": 23.44,
+          "max_drawdown_eur_sequential": 38.15,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -39145,12 +39244,12 @@
           {
             "signal_date": "2026-11-27",
             "entry_date": "2026-11-30",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 396.1,
-            "exit": 395.05,
+            "exit": 380.2868,
             "quantity": 1,
-            "pnl_eur": -3.82,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -18.53,
+            "reason": "STOP",
             "risk_at_stop_eur": 18.53
           }
         ]
@@ -39396,9 +39495,9 @@
         "metrics": {
           "trades": 31,
           "wins_pct": 41.94,
-          "net_pnl_eur": -14.78,
-          "avg_pnl_eur": -0.48,
-          "profit_factor": 0.947,
+          "net_pnl_eur": -21.84,
+          "avg_pnl_eur": -0.7,
+          "profit_factor": 0.921,
           "max_drawdown_eur_sequential": 151.18,
           "status": "EXPLORATOIRE"
         },
@@ -39736,11 +39835,11 @@
           {
             "signal_date": "2026-11-25",
             "entry_date": "2026-11-26",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-09",
             "entry": 9.89,
-            "exit": 10.4,
+            "exit": 10.28,
             "quantity": 59,
-            "pnl_eur": 25.9,
+            "pnl_eur": 18.84,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.67
           }
@@ -39952,10 +40051,10 @@
         "metrics": {
           "trades": 12,
           "wins_pct": 16.67,
-          "net_pnl_eur": -123.69,
-          "avg_pnl_eur": -10.31,
-          "profit_factor": 0.204,
-          "max_drawdown_eur_sequential": 145.08,
+          "net_pnl_eur": -131.17,
+          "avg_pnl_eur": -10.93,
+          "profit_factor": 0.194,
+          "max_drawdown_eur_sequential": 152.56,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -40083,12 +40182,12 @@
           {
             "signal_date": "2026-12-01",
             "entry_date": "2026-12-02",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 90.3,
-            "exit": 88.65,
+            "exit": 87.15,
             "quantity": 5,
-            "pnl_eur": -11.38,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -18.86,
+            "reason": "GAP_BELOW_STOP",
             "risk_at_stop_eur": 17.56
           }
         ]
@@ -40731,11 +40830,11 @@
       "REBOND_POTENTIEL": {
         "metrics": {
           "trades": 28,
-          "wins_pct": 32.14,
-          "net_pnl_eur": -146.81,
-          "avg_pnl_eur": -5.24,
-          "profit_factor": 0.525,
-          "max_drawdown_eur_sequential": 171.24,
+          "wins_pct": 28.57,
+          "net_pnl_eur": -152.57,
+          "avg_pnl_eur": -5.45,
+          "profit_factor": 0.515,
+          "max_drawdown_eur_sequential": 176.94,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -41039,11 +41138,11 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 32.2,
-            "exit": 32.43,
+            "exit": 32.09,
             "quantity": 17,
-            "pnl_eur": 0.06,
+            "pnl_eur": -5.7,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.36
           }
@@ -41423,23 +41522,23 @@
         "metrics": {
           "trades": 18,
           "wins_pct": 38.89,
-          "net_pnl_eur": -90.01,
-          "avg_pnl_eur": -5.0,
-          "profit_factor": 0.472,
-          "max_drawdown_eur_sequential": 107.25,
+          "net_pnl_eur": -87.84,
+          "avg_pnl_eur": -4.88,
+          "profit_factor": 0.478,
+          "max_drawdown_eur_sequential": 105.72,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
           {
-            "signal_date": "2022-09-27",
-            "entry_date": "2022-09-28",
+            "signal_date": "2022-09-28",
+            "entry_date": "2022-09-29",
             "exit_date": "2022-10-04",
-            "entry": 13.08,
+            "entry": 12.96,
             "exit": 11.8,
             "quantity": 18,
-            "pnl_eur": -24.61,
+            "pnl_eur": -22.44,
             "reason": "GAP_BELOW_STOP",
-            "risk_at_stop_eur": 19.65
+            "risk_at_stop_eur": 19.39
           },
           {
             "signal_date": "2023-03-24",
@@ -41634,24 +41733,13 @@
         "metrics": {
           "trades": 17,
           "wins_pct": 29.41,
-          "net_pnl_eur": -125.89,
-          "avg_pnl_eur": -7.41,
-          "profit_factor": 0.442,
-          "max_drawdown_eur_sequential": 168.17,
+          "net_pnl_eur": -110.71,
+          "avg_pnl_eur": -6.51,
+          "profit_factor": 0.474,
+          "max_drawdown_eur_sequential": 172.4,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
-          {
-            "signal_date": "2022-09-23",
-            "entry_date": "2022-09-26",
-            "exit_date": "2022-09-26",
-            "entry": 15.95,
-            "exit": 15.1766,
-            "quantity": 22,
-            "pnl_eur": -19.41,
-            "reason": "STOP",
-            "risk_at_stop_eur": 19.41
-          },
           {
             "signal_date": "2022-11-17",
             "entry_date": "2022-11-18",
@@ -41827,6 +41915,17 @@
             "pnl_eur": -3.01,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.5
+          },
+          {
+            "signal_date": "2026-12-08",
+            "entry_date": "2026-12-09",
+            "exit_date": "2026-12-11",
+            "entry": 12.26,
+            "exit": 12.24,
+            "quantity": 40,
+            "pnl_eur": -4.23,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 19.6
           }
         ]
       }
@@ -42014,9 +42113,9 @@
         "metrics": {
           "trades": 13,
           "wins_pct": 38.46,
-          "net_pnl_eur": -42.25,
-          "avg_pnl_eur": -3.25,
-          "profit_factor": 0.718,
+          "net_pnl_eur": -49.09,
+          "avg_pnl_eur": -3.78,
+          "profit_factor": 0.673,
           "max_drawdown_eur_sequential": 67.4,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -42156,11 +42255,11 @@
           {
             "signal_date": "2026-12-01",
             "entry_date": "2026-12-02",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 37.04,
-            "exit": 39.06,
+            "exit": 38.08,
             "quantity": 7,
-            "pnl_eur": 12.28,
+            "pnl_eur": 5.44,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.07
           }
@@ -42583,9 +42682,9 @@
         "metrics": {
           "trades": 33,
           "wins_pct": 45.45,
-          "net_pnl_eur": 73.96,
-          "avg_pnl_eur": 2.24,
-          "profit_factor": 1.286,
+          "net_pnl_eur": 63.3,
+          "avg_pnl_eur": 1.92,
+          "profit_factor": 1.235,
           "max_drawdown_eur_sequential": 117.42,
           "status": "EXPLORATOIRE"
         },
@@ -42945,11 +43044,11 @@
           {
             "signal_date": "2026-12-01",
             "entry_date": "2026-12-02",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 56.68,
-            "exit": 57.04,
+            "exit": 54.9,
             "quantity": 5,
-            "pnl_eur": -0.19,
+            "pnl_eur": -10.85,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.52
           }
@@ -43449,10 +43548,10 @@
         "metrics": {
           "trades": 36,
           "wins_pct": 22.22,
-          "net_pnl_eur": -283.24,
-          "avg_pnl_eur": -7.87,
-          "profit_factor": 0.309,
-          "max_drawdown_eur_sequential": 290.1,
+          "net_pnl_eur": -307.96,
+          "avg_pnl_eur": -8.55,
+          "profit_factor": 0.291,
+          "max_drawdown_eur_sequential": 314.82,
           "status": "EXPLORATOIRE"
         },
         "trades": [
@@ -43844,12 +43943,12 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-09",
             "entry": 123.5,
-            "exit": 124.2,
+            "exit": 111.8,
             "quantity": 2,
-            "pnl_eur": -0.33,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -25.05,
+            "reason": "GAP_BELOW_STOP",
             "risk_at_stop_eur": 15.64
           }
         ]
@@ -44873,10 +44972,10 @@
         "metrics": {
           "trades": 27,
           "wins_pct": 37.04,
-          "net_pnl_eur": -107.51,
-          "avg_pnl_eur": -3.98,
-          "profit_factor": 0.649,
-          "max_drawdown_eur_sequential": 152.8,
+          "net_pnl_eur": -111.3,
+          "avg_pnl_eur": -4.12,
+          "profit_factor": 0.641,
+          "max_drawdown_eur_sequential": 156.59,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -45169,11 +45268,11 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 9.64,
-            "exit": 9.59,
+            "exit": 9.495,
             "quantity": 40,
-            "pnl_eur": -4.69,
+            "pnl_eur": -8.48,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.96
           }
@@ -45438,11 +45537,11 @@
     "OR.PA": {
       "TENDANCE": {
         "metrics": {
-          "trades": 15,
-          "wins_pct": 40.0,
-          "net_pnl_eur": -44.04,
-          "avg_pnl_eur": -2.94,
-          "profit_factor": 0.67,
+          "trades": 16,
+          "wins_pct": 43.75,
+          "net_pnl_eur": -40.09,
+          "avg_pnl_eur": -2.51,
+          "profit_factor": 0.7,
           "max_drawdown_eur_sequential": 86.13,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -45611,6 +45710,17 @@
             "pnl_eur": -16.52,
             "reason": "STOP",
             "risk_at_stop_eur": 16.52
+          },
+          {
+            "signal_date": "2026-12-10",
+            "entry_date": "2026-12-11",
+            "exit_date": "2026-12-11",
+            "entry": 454.1,
+            "exit": 461.25,
+            "quantity": 1,
+            "pnl_eur": 3.95,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 13.94
           }
         ]
       },
@@ -47288,11 +47398,11 @@
     "PUB.PA": {
       "TENDANCE": {
         "metrics": {
-          "trades": 16,
-          "wins_pct": 31.25,
-          "net_pnl_eur": -92.18,
-          "avg_pnl_eur": -5.76,
-          "profit_factor": 0.527,
+          "trades": 17,
+          "wins_pct": 35.29,
+          "net_pnl_eur": -89.6,
+          "avg_pnl_eur": -5.27,
+          "profit_factor": 0.54,
           "max_drawdown_eur_sequential": 170.84,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -47472,6 +47582,17 @@
             "pnl_eur": -16.14,
             "reason": "STOP",
             "risk_at_stop_eur": 16.14
+          },
+          {
+            "signal_date": "2026-12-10",
+            "entry_date": "2026-12-11",
+            "exit_date": "2026-12-11",
+            "entry": 104.35,
+            "exit": 105.6,
+            "quantity": 5,
+            "pnl_eur": 2.58,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 18.89
           }
         ]
       },
@@ -47787,12 +47908,12 @@
       },
       "CASSURE": {
         "metrics": {
-          "trades": 22,
-          "wins_pct": 54.55,
-          "net_pnl_eur": 115.6,
-          "avg_pnl_eur": 5.25,
-          "profit_factor": 1.846,
-          "max_drawdown_eur_sequential": 101.67,
+          "trades": 23,
+          "wins_pct": 52.17,
+          "net_pnl_eur": 97.41,
+          "avg_pnl_eur": 4.24,
+          "profit_factor": 1.629,
+          "max_drawdown_eur_sequential": 113.22,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -48037,6 +48158,17 @@
             "pnl_eur": -10.98,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 16.7
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-10",
+            "entry": 108.4,
+            "exit": 105.5097,
+            "quantity": 5,
+            "pnl_eur": -18.19,
+            "reason": "STOP",
+            "risk_at_stop_eur": 18.19
           }
         ]
       }
@@ -48046,9 +48178,9 @@
         "metrics": {
           "trades": 5,
           "wins_pct": 60.0,
-          "net_pnl_eur": 34.37,
-          "avg_pnl_eur": 6.87,
-          "profit_factor": 1.972,
+          "net_pnl_eur": 35.57,
+          "avg_pnl_eur": 7.11,
+          "profit_factor": 2.006,
           "max_drawdown_eur_sequential": 35.36,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -48100,11 +48232,11 @@
           {
             "signal_date": "2026-11-27",
             "entry_date": "2026-11-30",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 55.5,
-            "exit": 59.5,
+            "exit": 59.7,
             "quantity": 6,
-            "pnl_eur": 21.58,
+            "pnl_eur": 22.78,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.33
           }
@@ -48435,9 +48567,9 @@
         "metrics": {
           "trades": 19,
           "wins_pct": 31.58,
-          "net_pnl_eur": -89.93,
-          "avg_pnl_eur": -4.73,
-          "profit_factor": 0.549,
+          "net_pnl_eur": -88.73,
+          "avg_pnl_eur": -4.67,
+          "profit_factor": 0.552,
           "max_drawdown_eur_sequential": 141.14,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -48643,11 +48775,11 @@
           {
             "signal_date": "2026-12-04",
             "entry_date": "2026-12-07",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 59.8,
-            "exit": 59.5,
+            "exit": 59.7,
             "quantity": 6,
-            "pnl_eur": -4.31,
+            "pnl_eur": -3.11,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.29
           }
@@ -49035,11 +49167,11 @@
       },
       "CASSURE": {
         "metrics": {
-          "trades": 14,
-          "wins_pct": 50.0,
-          "net_pnl_eur": 82.05,
-          "avg_pnl_eur": 5.86,
-          "profit_factor": 1.696,
+          "trades": 15,
+          "wins_pct": 46.67,
+          "net_pnl_eur": 63.05,
+          "avg_pnl_eur": 4.2,
+          "profit_factor": 1.46,
           "max_drawdown_eur_sequential": 77.0,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -49197,6 +49329,17 @@
             "pnl_eur": 20.06,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.95
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-11",
+            "entry": 50.9,
+            "exit": 49.3505,
+            "quantity": 10,
+            "pnl_eur": -19.0,
+            "reason": "STOP",
+            "risk_at_stop_eur": 19.0
           }
         ]
       }
@@ -50464,12 +50607,12 @@
     "RUI.PA": {
       "TENDANCE": {
         "metrics": {
-          "trades": 12,
-          "wins_pct": 66.67,
-          "net_pnl_eur": 93.07,
-          "avg_pnl_eur": 7.76,
-          "profit_factor": 2.883,
-          "max_drawdown_eur_sequential": 19.47,
+          "trades": 13,
+          "wins_pct": 61.54,
+          "net_pnl_eur": 73.97,
+          "avg_pnl_eur": 5.69,
+          "profit_factor": 2.079,
+          "max_drawdown_eur_sequential": 35.54,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -50604,6 +50747,17 @@
             "pnl_eur": -3.73,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.67
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-11",
+            "entry": 37.06,
+            "exit": 36.1226,
+            "quantity": 16,
+            "pnl_eur": -19.1,
+            "reason": "STOP",
+            "risk_at_stop_eur": 19.1
           }
         ]
       },
@@ -51323,10 +51477,10 @@
         "metrics": {
           "trades": 33,
           "wins_pct": 39.39,
-          "net_pnl_eur": -5.02,
-          "avg_pnl_eur": -0.15,
-          "profit_factor": 0.985,
-          "max_drawdown_eur_sequential": 149.99,
+          "net_pnl_eur": -8.85,
+          "avg_pnl_eur": -0.27,
+          "profit_factor": 0.974,
+          "max_drawdown_eur_sequential": 153.82,
           "status": "EXPLORATOIRE"
         },
         "trades": [
@@ -51685,11 +51839,11 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 33.87,
-            "exit": 33.61,
+            "exit": 33.26,
             "quantity": 11,
-            "pnl_eur": -5.46,
+            "pnl_eur": -9.29,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.16
           }
@@ -52231,11 +52385,11 @@
       },
       "REBOND_POTENTIEL": {
         "metrics": {
-          "trades": 25,
-          "wins_pct": 52.0,
-          "net_pnl_eur": 29.77,
-          "avg_pnl_eur": 1.19,
-          "profit_factor": 1.168,
+          "trades": 26,
+          "wins_pct": 53.85,
+          "net_pnl_eur": 45.25,
+          "avg_pnl_eur": 1.74,
+          "profit_factor": 1.255,
           "max_drawdown_eur_sequential": 100.14,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -52514,6 +52668,17 @@
             "pnl_eur": 2.96,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 16.09
+          },
+          {
+            "signal_date": "2026-12-08",
+            "entry_date": "2026-12-09",
+            "exit_date": "2026-12-11",
+            "entry": 307.7,
+            "exit": 325.4,
+            "quantity": 1,
+            "pnl_eur": 15.48,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 15.08
           }
         ]
       },
@@ -53468,10 +53633,10 @@
       "TENDANCE": {
         "metrics": {
           "trades": 27,
-          "wins_pct": 48.15,
-          "net_pnl_eur": -59.54,
-          "avg_pnl_eur": -2.21,
-          "profit_factor": 0.766,
+          "wins_pct": 44.44,
+          "net_pnl_eur": -74.21,
+          "avg_pnl_eur": -2.75,
+          "profit_factor": 0.716,
           "max_drawdown_eur_sequential": 135.68,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -53765,11 +53930,11 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 37.12,
-            "exit": 37.88,
+            "exit": 36.96,
             "quantity": 16,
-            "pnl_eur": 7.96,
+            "pnl_eur": -6.71,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.98
           }
@@ -54066,11 +54231,11 @@
       "CASSURE": {
         "metrics": {
           "trades": 25,
-          "wins_pct": 36.0,
-          "net_pnl_eur": -152.88,
-          "avg_pnl_eur": -6.12,
-          "profit_factor": 0.423,
-          "max_drawdown_eur_sequential": 160.84,
+          "wins_pct": 32.0,
+          "net_pnl_eur": -167.55,
+          "avg_pnl_eur": -6.7,
+          "profit_factor": 0.384,
+          "max_drawdown_eur_sequential": 167.55,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -54341,11 +54506,11 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 37.12,
-            "exit": 37.88,
+            "exit": 36.96,
             "quantity": 16,
-            "pnl_eur": 7.96,
+            "pnl_eur": -6.71,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.98
           }
@@ -55937,9 +56102,9 @@
         "metrics": {
           "trades": 26,
           "wins_pct": 38.46,
-          "net_pnl_eur": -64.72,
-          "avg_pnl_eur": -2.49,
-          "profit_factor": 0.773,
+          "net_pnl_eur": -73.08,
+          "avg_pnl_eur": -2.81,
+          "profit_factor": 0.751,
           "max_drawdown_eur_sequential": 133.74,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -56222,12 +56387,12 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 54.0,
-            "exit": 52.9,
+            "exit": 51.7015,
             "quantity": 7,
-            "pnl_eur": -10.32,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -18.68,
+            "reason": "STOP",
             "risk_at_stop_eur": 18.68
           }
         ]
@@ -57196,9 +57361,9 @@
         "metrics": {
           "trades": 48,
           "wins_pct": 35.42,
-          "net_pnl_eur": -196.19,
-          "avg_pnl_eur": -4.09,
-          "profit_factor": 0.632,
+          "net_pnl_eur": -195.75,
+          "avg_pnl_eur": -4.08,
+          "profit_factor": 0.633,
           "max_drawdown_eur_sequential": 318.21,
           "status": "EXPLORATOIRE"
         },
@@ -57723,11 +57888,11 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 23.9,
-            "exit": 24.68,
+            "exit": 24.7,
             "quantity": 22,
-            "pnl_eur": 13.42,
+            "pnl_eur": 13.86,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.64
           }
@@ -58037,10 +58202,10 @@
       "TENDANCE": {
         "metrics": {
           "trades": 13,
-          "wins_pct": 61.54,
-          "net_pnl_eur": -6.01,
-          "avg_pnl_eur": -0.46,
-          "profit_factor": 0.899,
+          "wins_pct": 53.85,
+          "net_pnl_eur": -25.74,
+          "avg_pnl_eur": -1.98,
+          "profit_factor": 0.67,
           "max_drawdown_eur_sequential": 55.25,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -58180,12 +58345,12 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 197.3,
-            "exit": 199.4,
+            "exit": 189.5,
             "quantity": 2,
-            "pnl_eur": 1.42,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -18.31,
+            "reason": "GAP_BELOW_STOP",
             "risk_at_stop_eur": 18.1
           }
         ]
@@ -60253,10 +60418,10 @@
         "metrics": {
           "trades": 32,
           "wins_pct": 28.12,
-          "net_pnl_eur": -251.15,
-          "avg_pnl_eur": -7.85,
-          "profit_factor": 0.427,
-          "max_drawdown_eur_sequential": 256.99,
+          "net_pnl_eur": -256.88,
+          "avg_pnl_eur": -8.03,
+          "profit_factor": 0.421,
+          "max_drawdown_eur_sequential": 262.72,
           "status": "EXPLORATOIRE"
         },
         "trades": [
@@ -60604,12 +60769,12 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 39.53,
-            "exit": 37.275,
+            "exit": 36.125,
             "quantity": 5,
-            "pnl_eur": -12.62,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -18.35,
+            "reason": "GAP_BELOW_STOP",
             "risk_at_stop_eur": 17.69
           }
         ]
@@ -61653,9 +61818,9 @@
         "metrics": {
           "trades": 29,
           "wins_pct": 51.72,
-          "net_pnl_eur": 24.31,
-          "avg_pnl_eur": 0.84,
-          "profit_factor": 1.086,
+          "net_pnl_eur": 19.83,
+          "avg_pnl_eur": 0.68,
+          "profit_factor": 1.07,
           "max_drawdown_eur_sequential": 67.79,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -61971,11 +62136,11 @@
           {
             "signal_date": "2026-12-01",
             "entry_date": "2026-12-02",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 61.9,
-            "exit": 65.0,
+            "exit": 64.5,
             "quantity": 9,
-            "pnl_eur": 23.9,
+            "pnl_eur": 19.42,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.76
           }
@@ -62207,9 +62372,9 @@
         "metrics": {
           "trades": 17,
           "wins_pct": 29.41,
-          "net_pnl_eur": -129.86,
-          "avg_pnl_eur": -7.64,
-          "profit_factor": 0.36,
+          "net_pnl_eur": -134.34,
+          "avg_pnl_eur": -7.9,
+          "profit_factor": 0.338,
           "max_drawdown_eur_sequential": 179.11,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -62393,11 +62558,11 @@
           {
             "signal_date": "2026-11-30",
             "entry_date": "2026-12-01",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 62.0,
-            "exit": 65.0,
+            "exit": 64.5,
             "quantity": 9,
-            "pnl_eur": 23.0,
+            "pnl_eur": 18.52,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 18.92
           }
@@ -64374,12 +64539,12 @@
       },
       "CASSURE": {
         "metrics": {
-          "trades": 15,
-          "wins_pct": 33.33,
-          "net_pnl_eur": -92.06,
-          "avg_pnl_eur": -6.14,
-          "profit_factor": 0.558,
-          "max_drawdown_eur_sequential": 142.0,
+          "trades": 16,
+          "wins_pct": 31.25,
+          "net_pnl_eur": -104.91,
+          "avg_pnl_eur": -6.56,
+          "profit_factor": 0.526,
+          "max_drawdown_eur_sequential": 154.85,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -64547,6 +64712,17 @@
             "pnl_eur": -14.37,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.97
+          },
+          {
+            "signal_date": "2026-12-10",
+            "entry_date": "2026-12-11",
+            "exit_date": "2026-12-11",
+            "entry": 6.57,
+            "exit": 6.455,
+            "quantity": 80,
+            "pnl_eur": -12.85,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 19.79
           }
         ]
       }
@@ -64732,11 +64908,11 @@
       },
       "REBOND_POTENTIEL": {
         "metrics": {
-          "trades": 24,
-          "wins_pct": 54.17,
-          "net_pnl_eur": -4.38,
-          "avg_pnl_eur": -0.18,
-          "profit_factor": 0.977,
+          "trades": 25,
+          "wins_pct": 52.0,
+          "net_pnl_eur": -5.58,
+          "avg_pnl_eur": -0.22,
+          "profit_factor": 0.971,
           "max_drawdown_eur_sequential": 83.21,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -65004,6 +65180,17 @@
             "pnl_eur": -15.72,
             "reason": "STOP",
             "risk_at_stop_eur": 15.72
+          },
+          {
+            "signal_date": "2026-12-08",
+            "entry_date": "2026-12-09",
+            "exit_date": "2026-12-11",
+            "entry": 128.5,
+            "exit": 129.0,
+            "quantity": 3,
+            "pnl_eur": -1.2,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 15.88
           }
         ]
       },
@@ -65369,9 +65556,9 @@
         "metrics": {
           "trades": 34,
           "wins_pct": 32.35,
-          "net_pnl_eur": -213.92,
-          "avg_pnl_eur": -6.29,
-          "profit_factor": 0.424,
+          "net_pnl_eur": -225.22,
+          "avg_pnl_eur": -6.62,
+          "profit_factor": 0.411,
           "max_drawdown_eur_sequential": 312.71,
           "status": "EXPLORATOIRE"
         },
@@ -65742,12 +65929,12 @@
           {
             "signal_date": "2026-12-03",
             "entry_date": "2026-12-04",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 81.03,
-            "exit": 80.46,
+            "exit": 78.57,
             "quantity": 6,
-            "pnl_eur": -6.81,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -18.11,
+            "reason": "GAP_BELOW_STOP",
             "risk_at_stop_eur": 17.56
           }
         ]
@@ -68021,9 +68208,9 @@
         "metrics": {
           "trades": 17,
           "wins_pct": 41.18,
-          "net_pnl_eur": -46.34,
-          "avg_pnl_eur": -2.73,
-          "profit_factor": 0.762,
+          "net_pnl_eur": -52.41,
+          "avg_pnl_eur": -3.08,
+          "profit_factor": 0.731,
           "max_drawdown_eur_sequential": 106.74,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -68207,11 +68394,11 @@
           {
             "signal_date": "2026-11-30",
             "entry_date": "2026-12-01",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 35.24,
-            "exit": 36.25,
+            "exit": 35.96,
             "quantity": 21,
-            "pnl_eur": 15.96,
+            "pnl_eur": 9.89,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 19.97
           }
@@ -68665,11 +68852,11 @@
       },
       "CASSURE": {
         "metrics": {
-          "trades": 27,
-          "wins_pct": 22.22,
-          "net_pnl_eur": -209.05,
-          "avg_pnl_eur": -7.74,
-          "profit_factor": 0.404,
+          "trades": 28,
+          "wins_pct": 21.43,
+          "net_pnl_eur": -220.71,
+          "avg_pnl_eur": -7.88,
+          "profit_factor": 0.391,
           "max_drawdown_eur_sequential": 244.39,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -68970,6 +69157,17 @@
             "pnl_eur": -19.43,
             "reason": "STOP",
             "risk_at_stop_eur": 19.43
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-11",
+            "entry": 107.0,
+            "exit": 101.9,
+            "quantity": 2,
+            "pnl_eur": -11.66,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 13.87
           }
         ]
       }
@@ -68979,9 +69177,9 @@
         "metrics": {
           "trades": 10,
           "wins_pct": 20.0,
-          "net_pnl_eur": -50.55,
-          "avg_pnl_eur": -5.05,
-          "profit_factor": 0.417,
+          "net_pnl_eur": -52.54,
+          "avg_pnl_eur": -5.25,
+          "profit_factor": 0.408,
           "max_drawdown_eur_sequential": 54.68,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -69088,11 +69286,11 @@
           {
             "signal_date": "2026-12-07",
             "entry_date": "2026-12-08",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 368.5,
-            "exit": 370.5,
+            "exit": 368.5,
             "quantity": 1,
-            "pnl_eur": -0.59,
+            "pnl_eur": -2.58,
             "reason": "TIME_EXIT",
             "risk_at_stop_eur": 13.87
           }
@@ -69487,12 +69685,12 @@
       },
       "CASSURE": {
         "metrics": {
-          "trades": 16,
-          "wins_pct": 31.25,
-          "net_pnl_eur": -99.77,
-          "avg_pnl_eur": -6.24,
-          "profit_factor": 0.414,
-          "max_drawdown_eur_sequential": 110.38,
+          "trades": 17,
+          "wins_pct": 29.41,
+          "net_pnl_eur": -107.87,
+          "avg_pnl_eur": -6.35,
+          "profit_factor": 0.396,
+          "max_drawdown_eur_sequential": 118.48,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -69671,6 +69869,17 @@
             "pnl_eur": -13.1,
             "reason": "STOP",
             "risk_at_stop_eur": 13.1
+          },
+          {
+            "signal_date": "2026-12-09",
+            "entry_date": "2026-12-10",
+            "exit_date": "2026-12-11",
+            "entry": 374.0,
+            "exit": 368.5,
+            "quantity": 1,
+            "pnl_eur": -8.1,
+            "reason": "TIME_EXIT",
+            "risk_at_stop_eur": 13.39
           }
         ]
       }
@@ -70691,9 +70900,9 @@
         "metrics": {
           "trades": 22,
           "wins_pct": 31.82,
-          "net_pnl_eur": -87.07,
-          "avg_pnl_eur": -3.96,
-          "profit_factor": 0.652,
+          "net_pnl_eur": -90.64,
+          "avg_pnl_eur": -4.12,
+          "profit_factor": 0.643,
           "max_drawdown_eur_sequential": 115.07,
           "status": "ECHANTILLON_INSUFFISANT"
         },
@@ -70932,12 +71141,12 @@
           {
             "signal_date": "2026-12-02",
             "entry_date": "2026-12-03",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-09",
             "entry": 2.492,
-            "exit": 2.346,
+            "exit": 2.3102,
             "quantity": 100,
-            "pnl_eur": -16.29,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -19.86,
+            "reason": "STOP",
             "risk_at_stop_eur": 19.86
           }
         ]
@@ -71969,10 +72178,10 @@
         "metrics": {
           "trades": 8,
           "wins_pct": 50.0,
-          "net_pnl_eur": -18.39,
-          "avg_pnl_eur": -2.3,
-          "profit_factor": 0.781,
-          "max_drawdown_eur_sequential": 84.15,
+          "net_pnl_eur": -33.04,
+          "avg_pnl_eur": -4.13,
+          "profit_factor": 0.666,
+          "max_drawdown_eur_sequential": 98.8,
           "status": "ECHANTILLON_INSUFFISANT"
         },
         "trades": [
@@ -72056,12 +72265,12 @@
           {
             "signal_date": "2026-12-01",
             "entry_date": "2026-12-02",
-            "exit_date": "2026-12-08",
+            "exit_date": "2026-12-11",
             "entry": 7.113,
-            "exit": 6.989,
+            "exit": 6.82,
             "quantity": 87,
-            "pnl_eur": -15.08,
-            "reason": "TIME_EXIT",
+            "pnl_eur": -29.73,
+            "reason": "GAP_BELOW_STOP",
             "risk_at_stop_eur": 19.8
           }
         ]

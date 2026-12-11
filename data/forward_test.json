@@ -1,5 +1,5 @@
 {
-  "session": "2026-12-10",
+  "session": "2026-12-11",
   "start_session": "2026-12-08",
   "simulation_only": true,
   "benchmark_cac40_price_only": [
@@ -14,6 +14,10 @@
     {
       "session": "2026-12-10",
       "value": 1988.0511087874788
+    },
+    {
+      "session": "2026-12-11",
+      "value": 1980.7062611753793
     }
   ],
   "benchmark_cash": 2000,
@@ -44,41 +48,24 @@
         {
           "session": "2026-12-10",
           "value": 2000.0
+        },
+        {
+          "session": "2026-12-11",
+          "value": 2000.0
         }
       ]
     },
     "value_rebond": {
-      "cash": 1598.3013723601655,
-      "equity": 1983.8187140373805,
-      "return_pct": -0.8090642981309792,
-      "drawdown_pct": 0.8090642981309792,
-      "closed_trades": 0,
-      "win_rate_pct": null,
-      "profit_factor": null,
-      "fees": 1.3954791034634448,
+      "cash": 1980.2898032584656,
+      "equity": 1980.2898032584656,
+      "return_pct": -0.9855098370767257,
+      "drawdown_pct": 0.9855098370767257,
+      "closed_trades": 1,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "fees": 2.7371344051634443,
       "taxes": 1.5948332611010798,
-      "positions": {
-        "DSY.PA": {
-          "ticker": "DSY.PA",
-          "sector": "Technology",
-          "price": 23.53,
-          "stop": 22.5714,
-          "target": 26.12,
-          "tax": 0.004,
-          "session": "2026-12-09",
-          "recorded_utc": "2026-12-09T18:50:41.997079+00:00",
-          "signal_id": "7ca12cd5c90236cf7827d3b18a7071c1ac0c2e5164d36a97f7a788be56f78773",
-          "eligibility": "FRANCE_EUR_PROXY_NON_VERIFIE_PEA",
-          "qty": 17,
-          "entry": 23.453430310309997,
-          "entry_session": "2026-12-10",
-          "cost": 401.6986276398345,
-          "risk": 19.710196741534503,
-          "last_close": 22.78000069,
-          "factor": 1.0,
-          "age": 1
-        }
-      },
+      "positions": {},
       "transactions": [
         {
           "side": "BUY",
@@ -88,6 +75,18 @@
           "price": 23.453430310309997,
           "fee": 1.3954791034634448,
           "tax": 1.5948332611010798,
+          "signal_id": "7ca12cd5c90236cf7827d3b18a7071c1ac0c2e5164d36a97f7a788be56f78773"
+        },
+        {
+          "side": "SELL",
+          "ticker": "DSY.PA",
+          "session": "2026-12-11",
+          "qty": 17,
+          "price": 22.5488286,
+          "fee": 1.3416553016999997,
+          "tax": 0,
+          "reason": "STOP",
+          "pnl": -19.710196741534503,
           "signal_id": "7ca12cd5c90236cf7827d3b18a7071c1ac0c2e5164d36a97f7a788be56f78773"
         }
       ],
@@ -131,6 +130,10 @@
         {
           "session": "2026-12-10",
           "value": 1983.8187140373805
+        },
+        {
+          "session": "2026-12-11",
+          "value": 1980.2898032584656
         }
       ]
     },
@@ -160,6 +163,10 @@
         {
           "session": "2026-12-10",
           "value": 2000.0
+        },
+        {
+          "session": "2026-12-11",
+          "value": 2000.0
         }
       ]
     },
@@ -188,6 +195,10 @@
         },
         {
           "session": "2026-12-10",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-11",
           "value": 2000.0
         }
       ]

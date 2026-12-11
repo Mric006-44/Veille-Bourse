@@ -1,7 +1,7 @@
 {
   "schema_version": "5.0",
-  "genere_utc": "2026-12-11T16:35:17.144933+00:00",
-  "source_v4": "2026-12-11T16:35:17.137600+00:00",
+  "genere_utc": "2026-12-11T20:22:22.792855+00:00",
+  "source_v4": "2026-12-11T20:22:22.786733+00:00",
   "titres_analyses": 120,
   "hypotheses": {
     "version": "5.0",
@@ -23,11 +23,12 @@
   "selections_exploratoires": {
     "TENDANCE": [
       {
-        "ticker": "PUB.PA",
-        "date_seance": "2026-12-10",
+        "ticker": "ADP.PA",
+        "date_seance": "2026-12-11",
         "score_exploratoire_100": 100,
         "configurations": [
-          "TENDANCE"
+          "TENDANCE",
+          "CASSURE"
         ],
         "qualite_v4": "A_VERIFIER",
         "validation_independante": false,
@@ -41,46 +42,18 @@
           "RISQUE_CUMULE_INCONNU"
         ],
         "exemple_risque": {
-          "prix_entree_hypothetique": 105.4,
-          "stop_hypothetique": 102.3412,
-          "risque_par_action_frais_inclus": 3.7859,
-          "quantite_theorique_max": 5,
-          "risque_theorique_total_eur": 18.93,
-          "capital_estime_frais_achat_inclus_eur": 528.84,
-          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-        }
-      },
-      {
-        "ticker": "RUI.PA",
-        "date_seance": "2026-12-10",
-        "score_exploratoire_100": 100,
-        "configurations": [
-          "TENDANCE"
-        ],
-        "qualite_v4": "A_VERIFIER",
-        "validation_independante": false,
-        "eligible_pour_achat": false,
-        "verdict": "A_ETUDIER",
-        "blocages": [
-          "CAPITAL_DISPONIBLE_INCONNU",
-          "ELIGIBILITE_PEA_NON_VERIFIEE",
-          "PAS_DE_SECONDE_SOURCE",
-          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-          "RISQUE_CUMULE_INCONNU"
-        ],
-        "exemple_risque": {
-          "prix_entree_hypothetique": 36.82,
-          "stop_hypothetique": 35.881,
-          "risque_par_action_frais_inclus": 1.1935,
-          "quantite_theorique_max": 16,
-          "risque_theorique_total_eur": 19.1,
-          "capital_estime_frais_achat_inclus_eur": 591.18,
+          "prix_entree_hypothetique": 123.5,
+          "stop_hypothetique": 119.8019,
+          "risque_par_action_frais_inclus": 4.5497,
+          "quantite_theorique_max": 4,
+          "risque_theorique_total_eur": 18.2,
+          "capital_estime_frais_achat_inclus_eur": 495.73,
           "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
         }
       },
       {
         "ticker": "SCR.PA",
-        "date_seance": "2026-12-10",
+        "date_seance": "2026-12-11",
         "score_exploratoire_100": 100,
         "configurations": [
           "TENDANCE"
@@ -97,46 +70,18 @@
           "RISQUE_CUMULE_INCONNU"
         ],
         "exemple_risque": {
-          "prix_entree_hypothetique": 37.36,
-          "stop_hypothetique": 36.3749,
-          "risque_par_action_frais_inclus": 1.2431,
+          "prix_entree_hypothetique": 36.96,
+          "stop_hypothetique": 35.9853,
+          "risque_par_action_frais_inclus": 1.23,
           "quantite_theorique_max": 16,
-          "risque_theorique_total_eur": 19.89,
-          "capital_estime_frais_achat_inclus_eur": 599.85,
+          "risque_theorique_total_eur": 19.68,
+          "capital_estime_frais_achat_inclus_eur": 593.43,
           "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
         }
       },
       {
-        "ticker": "VIRP.PA",
-        "date_seance": "2026-12-10",
-        "score_exploratoire_100": 100,
-        "configurations": [
-          "TENDANCE"
-        ],
-        "qualite_v4": "A_VERIFIER",
-        "validation_independante": false,
-        "eligible_pour_achat": false,
-        "verdict": "A_ETUDIER",
-        "blocages": [
-          "CAPITAL_DISPONIBLE_INCONNU",
-          "ELIGIBILITE_PEA_NON_VERIFIEE",
-          "PAS_DE_SECONDE_SOURCE",
-          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-          "RISQUE_CUMULE_INCONNU"
-        ],
-        "exemple_risque": {
-          "prix_entree_hypothetique": 368.5,
-          "stop_hypothetique": 357.6044,
-          "risque_par_action_frais_inclus": 13.4369,
-          "quantite_theorique_max": 1,
-          "risque_theorique_total_eur": 13.44,
-          "capital_estime_frais_achat_inclus_eur": 369.79,
-          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-        }
-      },
-      {
-        "ticker": "AMUN.PA",
-        "date_seance": "2026-12-10",
+        "ticker": "ARG.PA",
+        "date_seance": "2026-12-11",
         "score_exploratoire_100": 90,
         "configurations": [
           "TENDANCE"
@@ -153,20 +98,132 @@
           "RISQUE_CUMULE_INCONNU"
         ],
         "exemple_risque": {
-          "prix_entree_hypothetique": 98.1,
-          "stop_hypothetique": 95.4124,
-          "risque_par_action_frais_inclus": 3.3648,
-          "quantite_theorique_max": 5,
-          "risque_theorique_total_eur": 16.82,
-          "capital_estime_frais_achat_inclus_eur": 492.22,
+          "prix_entree_hypothetique": 71.0,
+          "stop_hypothetique": 69.46,
+          "risque_par_action_frais_inclus": 2.0317,
+          "quantite_theorique_max": 9,
+          "risque_theorique_total_eur": 18.28,
+          "capital_estime_frais_achat_inclus_eur": 641.24,
+          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+        }
+      },
+      {
+        "ticker": "ERF.PA",
+        "date_seance": "2026-12-11",
+        "score_exploratoire_100": 90,
+        "configurations": [
+          "TENDANCE"
+        ],
+        "qualite_v4": "A_VERIFIER",
+        "validation_independante": false,
+        "eligible_pour_achat": false,
+        "verdict": "A_ETUDIER",
+        "blocages": [
+          "CAPITAL_DISPONIBLE_INCONNU",
+          "ELIGIBILITE_PEA_NON_VERIFIEE",
+          "PAS_DE_SECONDE_SOURCE",
+          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+          "RISQUE_CUMULE_INCONNU"
+        ],
+        "exemple_risque": {
+          "prix_entree_hypothetique": 90.34,
+          "stop_hypothetique": 87.7915,
+          "risque_par_action_frais_inclus": 3.172,
+          "quantite_theorique_max": 6,
+          "risque_theorique_total_eur": 19.03,
+          "capital_estime_frais_achat_inclus_eur": 543.94,
+          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+        }
+      },
+      {
+        "ticker": "EXA.PA",
+        "date_seance": "2026-12-11",
+        "score_exploratoire_100": 90,
+        "configurations": [
+          "TENDANCE"
+        ],
+        "qualite_v4": "A_VERIFIER",
+        "validation_independante": false,
+        "eligible_pour_achat": false,
+        "verdict": "A_ETUDIER",
+        "blocages": [
+          "CAPITAL_DISPONIBLE_INCONNU",
+          "ELIGIBILITE_PEA_NON_VERIFIEE",
+          "PAS_DE_SECONDE_SOURCE",
+          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+          "RISQUE_CUMULE_INCONNU"
+        ],
+        "exemple_risque": {
+          "prix_entree_hypothetique": 128.6,
+          "stop_hypothetique": 127.5566,
+          "risque_par_action_frais_inclus": 1.9399,
+          "quantite_theorique_max": 10,
+          "risque_theorique_total_eur": 19.4,
+          "capital_estime_frais_achat_inclus_eur": 1290.5,
           "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
         }
       }
     ],
     "REBOND_POTENTIEL": [
       {
-        "ticker": "TTE.PA",
-        "date_seance": "2026-12-10",
+        "ticker": "DIM.PA",
+        "date_seance": "2026-12-11",
+        "score_exploratoire_100": 92,
+        "configurations": [
+          "REBOND_POTENTIEL"
+        ],
+        "qualite_v4": "A_VERIFIER",
+        "validation_independante": false,
+        "eligible_pour_achat": false,
+        "verdict": "A_ETUDIER",
+        "blocages": [
+          "CAPITAL_DISPONIBLE_INCONNU",
+          "ELIGIBILITE_PEA_NON_VERIFIEE",
+          "PAS_DE_SECONDE_SOURCE",
+          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+          "RISQUE_CUMULE_INCONNU"
+        ],
+        "exemple_risque": {
+          "prix_entree_hypothetique": 226.8,
+          "stop_hypothetique": 218.8677,
+          "risque_par_action_frais_inclus": 9.4921,
+          "quantite_theorique_max": 2,
+          "risque_theorique_total_eur": 18.98,
+          "capital_estime_frais_achat_inclus_eur": 455.19,
+          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+        }
+      },
+      {
+        "ticker": "MRN.PA",
+        "date_seance": "2026-12-11",
+        "score_exploratoire_100": 90,
+        "configurations": [
+          "REBOND_POTENTIEL"
+        ],
+        "qualite_v4": "A_VERIFIER",
+        "validation_independante": false,
+        "eligible_pour_achat": false,
+        "verdict": "A_ETUDIER",
+        "blocages": [
+          "CAPITAL_DISPONIBLE_INCONNU",
+          "ELIGIBILITE_PEA_NON_VERIFIEE",
+          "PAS_DE_SECONDE_SOURCE",
+          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+          "RISQUE_CUMULE_INCONNU"
+        ],
+        "exemple_risque": {
+          "prix_entree_hypothetique": 38.08,
+          "stop_hypothetique": 35.728,
+          "risque_par_action_frais_inclus": 2.6103,
+          "quantite_theorique_max": 7,
+          "risque_theorique_total_eur": 18.27,
+          "capital_estime_frais_achat_inclus_eur": 267.49,
+          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+        }
+      },
+      {
+        "ticker": "ENX.PA",
+        "date_seance": "2026-12-11",
         "score_exploratoire_100": 72,
         "configurations": [
           "REBOND_POTENTIEL"
@@ -183,19 +240,19 @@
           "RISQUE_CUMULE_INCONNU"
         ],
         "exemple_risque": {
-          "prix_entree_hypothetique": 79.77,
-          "stop_hypothetique": 77.5992,
-          "risque_par_action_frais_inclus": 2.7216,
-          "quantite_theorique_max": 7,
-          "risque_theorique_total_eur": 19.05,
-          "capital_estime_frais_achat_inclus_eur": 560.34,
+          "prix_entree_hypothetique": 173.4,
+          "stop_hypothetique": 168.4674,
+          "risque_par_action_frais_inclus": 6.1291,
+          "quantite_theorique_max": 3,
+          "risque_theorique_total_eur": 18.39,
+          "capital_estime_frais_achat_inclus_eur": 522.02,
           "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
         }
       },
       {
-        "ticker": "FRVIA.PA",
-        "date_seance": "2026-12-10",
-        "score_exploratoire_100": 58,
+        "ticker": "GTT.PA",
+        "date_seance": "2026-12-11",
+        "score_exploratoire_100": 70,
         "configurations": [
           "REBOND_POTENTIEL"
         ],
@@ -211,104 +268,77 @@
           "RISQUE_CUMULE_INCONNU"
         ],
         "exemple_risque": {
-          "prix_entree_hypothetique": 8.832,
-          "stop_hypothetique": 8.2499,
-          "risque_par_action_frais_inclus": 0.6419,
-          "quantite_theorique_max": 31,
-          "risque_theorique_total_eur": 19.9,
-          "capital_estime_frais_achat_inclus_eur": 274.75,
-          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-        }
-      },
-      {
-        "ticker": "NANO.PA",
-        "date_seance": "2026-12-10",
-        "score_exploratoire_100": 58,
-        "configurations": [
-          "REBOND_POTENTIEL"
-        ],
-        "qualite_v4": "A_VERIFIER",
-        "validation_independante": false,
-        "eligible_pour_achat": false,
-        "verdict": "A_ETUDIER",
-        "blocages": [
-          "CAPITAL_DISPONIBLE_INCONNU",
-          "ELIGIBILITE_PEA_NON_VERIFIEE",
-          "PAS_DE_SECONDE_SOURCE",
-          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-          "RISQUE_CUMULE_INCONNU"
-        ],
-        "exemple_risque": {
-          "prix_entree_hypothetique": 27.3,
-          "stop_hypothetique": 24.5318,
-          "risque_par_action_frais_inclus": 2.9497,
-          "quantite_theorique_max": 6,
-          "risque_theorique_total_eur": 17.7,
-          "capital_estime_frais_achat_inclus_eur": 164.37,
-          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-        }
-      },
-      {
-        "ticker": "OPM.PA",
-        "date_seance": "2026-12-10",
-        "score_exploratoire_100": 58,
-        "configurations": [
-          "REBOND_POTENTIEL"
-        ],
-        "qualite_v4": "A_VERIFIER",
-        "validation_independante": false,
-        "eligible_pour_achat": false,
-        "verdict": "A_ETUDIER",
-        "blocages": [
-          "CAPITAL_DISPONIBLE_INCONNU",
-          "ELIGIBILITE_PEA_NON_VERIFIEE",
-          "PAS_DE_SECONDE_SOURCE",
-          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-          "RISQUE_CUMULE_INCONNU"
-        ],
-        "exemple_risque": {
-          "prix_entree_hypothetique": 9.54,
-          "stop_hypothetique": 9.1554,
-          "risque_par_action_frais_inclus": 0.45,
-          "quantite_theorique_max": 44,
-          "risque_theorique_total_eur": 19.8,
-          "capital_estime_frais_achat_inclus_eur": 421.23,
-          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-        }
-      },
-      {
-        "ticker": "AIR.PA",
-        "date_seance": "2026-12-10",
-        "score_exploratoire_100": 50,
-        "configurations": [
-          "REBOND_POTENTIEL"
-        ],
-        "qualite_v4": "A_VERIFIER",
-        "validation_independante": false,
-        "eligible_pour_achat": false,
-        "verdict": "A_ETUDIER",
-        "blocages": [
-          "CAPITAL_DISPONIBLE_INCONNU",
-          "ELIGIBILITE_PEA_NON_VERIFIEE",
-          "PAS_DE_SECONDE_SOURCE",
-          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-          "RISQUE_CUMULE_INCONNU"
-        ],
-        "exemple_risque": {
-          "prix_entree_hypothetique": 201.15,
-          "stop_hypothetique": 192.9998,
-          "risque_par_action_frais_inclus": 9.5298,
+          "prix_entree_hypothetique": 196.0,
+          "stop_hypothetique": 189.4294,
+          "risque_par_action_frais_inclus": 7.9196,
           "quantite_theorique_max": 2,
-          "risque_theorique_total_eur": 19.06,
-          "capital_estime_frais_achat_inclus_eur": 403.71,
+          "risque_theorique_total_eur": 15.84,
+          "capital_estime_frais_achat_inclus_eur": 393.37,
+          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+        }
+      },
+      {
+        "ticker": "RUI.PA",
+        "date_seance": "2026-12-11",
+        "score_exploratoire_100": 70,
+        "configurations": [
+          "REBOND_POTENTIEL"
+        ],
+        "qualite_v4": "A_VERIFIER",
+        "validation_independante": false,
+        "eligible_pour_achat": false,
+        "verdict": "A_ETUDIER",
+        "blocages": [
+          "CAPITAL_DISPONIBLE_INCONNU",
+          "ELIGIBILITE_PEA_NON_VERIFIEE",
+          "PAS_DE_SECONDE_SOURCE",
+          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+          "RISQUE_CUMULE_INCONNU"
+        ],
+        "exemple_risque": {
+          "prix_entree_hypothetique": 36.1,
+          "stop_hypothetique": 35.0995,
+          "risque_par_action_frais_inclus": 1.2497,
+          "quantite_theorique_max": 16,
+          "risque_theorique_total_eur": 20.0,
+          "capital_estime_frais_achat_inclus_eur": 579.62,
           "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
         }
       }
     ],
     "CASSURE": [
       {
+        "ticker": "ADP.PA",
+        "date_seance": "2026-12-11",
+        "score_exploratoire_100": 100,
+        "configurations": [
+          "TENDANCE",
+          "CASSURE"
+        ],
+        "qualite_v4": "A_VERIFIER",
+        "validation_independante": false,
+        "eligible_pour_achat": false,
+        "verdict": "A_ETUDIER",
+        "blocages": [
+          "CAPITAL_DISPONIBLE_INCONNU",
+          "ELIGIBILITE_PEA_NON_VERIFIEE",
+          "PAS_DE_SECONDE_SOURCE",
+          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+          "RISQUE_CUMULE_INCONNU"
+        ],
+        "exemple_risque": {
+          "prix_entree_hypothetique": 123.5,
+          "stop_hypothetique": 119.8019,
+          "risque_par_action_frais_inclus": 4.5497,
+          "quantite_theorique_max": 4,
+          "risque_theorique_total_eur": 18.2,
+          "capital_estime_frais_achat_inclus_eur": 495.73,
+          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+        }
+      },
+      {
         "ticker": "AF.PA",
-        "date_seance": "2026-12-10",
+        "date_seance": "2026-12-11",
         "score_exploratoire_100": 90,
         "configurations": [
           "CASSURE"
@@ -325,68 +355,12 @@
           "RISQUE_CUMULE_INCONNU"
         ],
         "exemple_risque": {
-          "prix_entree_hypothetique": 15.15,
-          "stop_hypothetique": 14.4927,
-          "risque_par_action_frais_inclus": 0.761,
-          "quantite_theorique_max": 26,
+          "prix_entree_hypothetique": 16.245,
+          "stop_hypothetique": 15.4955,
+          "risque_par_action_frais_inclus": 0.8606,
+          "quantite_theorique_max": 23,
           "risque_theorique_total_eur": 19.79,
-          "capital_estime_frais_achat_inclus_eur": 395.28,
-          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-        }
-      },
-      {
-        "ticker": "VIRI.PA",
-        "date_seance": "2026-12-10",
-        "score_exploratoire_100": 80,
-        "configurations": [
-          "CASSURE"
-        ],
-        "qualite_v4": "A_VERIFIER",
-        "validation_independante": false,
-        "eligible_pour_achat": false,
-        "verdict": "A_ETUDIER",
-        "blocages": [
-          "CAPITAL_DISPONIBLE_INCONNU",
-          "ELIGIBILITE_PEA_NON_VERIFIEE",
-          "PAS_DE_SECONDE_SOURCE",
-          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-          "RISQUE_CUMULE_INCONNU"
-        ],
-        "exemple_risque": {
-          "prix_entree_hypothetique": 109.1,
-          "stop_hypothetique": 102.4664,
-          "risque_par_action_frais_inclus": 7.3741,
-          "quantite_theorique_max": 2,
-          "risque_theorique_total_eur": 14.75,
-          "capital_estime_frais_achat_inclus_eur": 218.96,
-          "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-        }
-      },
-      {
-        "ticker": "TFI.PA",
-        "date_seance": "2026-12-10",
-        "score_exploratoire_100": 78,
-        "configurations": [
-          "CASSURE"
-        ],
-        "qualite_v4": "A_VERIFIER",
-        "validation_independante": false,
-        "eligible_pour_achat": false,
-        "verdict": "A_ETUDIER",
-        "blocages": [
-          "CAPITAL_DISPONIBLE_INCONNU",
-          "ELIGIBILITE_PEA_NON_VERIFIEE",
-          "PAS_DE_SECONDE_SOURCE",
-          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-          "RISQUE_CUMULE_INCONNU"
-        ],
-        "exemple_risque": {
-          "prix_entree_hypothetique": 6.58,
-          "stop_hypothetique": 6.378,
-          "risque_par_action_frais_inclus": 0.2474,
-          "quantite_theorique_max": 80,
-          "risque_theorique_total_eur": 19.79,
-          "capital_estime_frais_achat_inclus_eur": 528.24,
+          "capital_estime_frais_achat_inclus_eur": 374.94,
           "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
         }
       }
@@ -395,7 +369,7 @@
   "univers": [
     {
       "ticker": "ABVX.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 10,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -413,7 +387,7 @@
     },
     {
       "ticker": "AC.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 60,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -431,8 +405,8 @@
     },
     {
       "ticker": "ACA.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 48,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 30,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -448,24 +422,27 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 15.64,
-        "stop_hypothetique": 15.2158,
-        "risque_par_action_frais_inclus": 0.5322,
-        "quantite_theorique_max": 37,
-        "risque_theorique_total_eur": 19.69,
-        "capital_estime_frais_achat_inclus_eur": 580.71,
+        "prix_entree_hypothetique": 15.49,
+        "stop_hypothetique": 15.0549,
+        "risque_par_action_frais_inclus": 0.5421,
+        "quantite_theorique_max": 36,
+        "risque_theorique_total_eur": 19.51,
+        "capital_estime_frais_achat_inclus_eur": 559.59,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "ADP.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
-      "configurations": [],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 100,
+      "configurations": [
+        "TENDANCE",
+        "CASSURE"
+      ],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
+      "verdict": "A_ETUDIER",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -473,11 +450,19 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": null
+      "exemple_risque": {
+        "prix_entree_hypothetique": 123.5,
+        "stop_hypothetique": 119.8019,
+        "risque_par_action_frais_inclus": 4.5497,
+        "quantite_theorique_max": 4,
+        "risque_theorique_total_eur": 18.2,
+        "capital_estime_frais_achat_inclus_eur": 495.73,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
     },
     {
       "ticker": "AF.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 90,
       "configurations": [
         "CASSURE"
@@ -494,19 +479,19 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 15.15,
-        "stop_hypothetique": 14.4927,
-        "risque_par_action_frais_inclus": 0.761,
-        "quantite_theorique_max": 26,
+        "prix_entree_hypothetique": 16.245,
+        "stop_hypothetique": 15.4955,
+        "risque_par_action_frais_inclus": 0.8606,
+        "quantite_theorique_max": 23,
         "risque_theorique_total_eur": 19.79,
-        "capital_estime_frais_achat_inclus_eur": 395.28,
+        "capital_estime_frais_achat_inclus_eur": 374.94,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "AI.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 52,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 42,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -523,15 +508,13 @@
     },
     {
       "ticker": "AIR.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 50,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 42,
+      "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
+      "verdict": "SURVEILLANCE",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -539,20 +522,12 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 201.15,
-        "stop_hypothetique": 192.9998,
-        "risque_par_action_frais_inclus": 9.5298,
-        "quantite_theorique_max": 2,
-        "risque_theorique_total_eur": 19.06,
-        "capital_estime_frais_achat_inclus_eur": 403.71,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
+      "exemple_risque": null
     },
     {
       "ticker": "AKE.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 20,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 10,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -568,18 +543,18 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 55.7,
-        "stop_hypothetique": 53.8273,
-        "risque_par_action_frais_inclus": 2.2561,
+        "prix_entree_hypothetique": 54.7,
+        "stop_hypothetique": 52.6932,
+        "risque_par_action_frais_inclus": 2.3827,
         "quantite_theorique_max": 8,
-        "risque_theorique_total_eur": 18.05,
-        "capital_estime_frais_achat_inclus_eur": 447.16,
+        "risque_theorique_total_eur": 19.06,
+        "capital_estime_frais_achat_inclus_eur": 439.13,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "ALO.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -598,7 +573,7 @@
     },
     {
       "ticker": "AM.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 90,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -616,36 +591,8 @@
     },
     {
       "ticker": "AMUN.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 90,
-      "configurations": [
-        "TENDANCE"
-      ],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 98.1,
-        "stop_hypothetique": 95.4124,
-        "risque_par_action_frais_inclus": 3.3648,
-        "quantite_theorique_max": 5,
-        "risque_theorique_total_eur": 16.82,
-        "capital_estime_frais_achat_inclus_eur": 492.22,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
-    },
-    {
-      "ticker": "APAM.AS",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 30,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 62,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -661,8 +608,29 @@
       "exemple_risque": null
     },
     {
+      "ticker": "APAM.AS",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 30,
+      "configurations": [],
+      "qualite_v4": "REJETE",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "SURVEILLANCE",
+      "blocages": [
+        "ANOMALIES_DONNEES",
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "QUALITE_REJETEE",
+        "RISQUE_CUMULE_INCONNU",
+        "STATUT_SOURCE_INATTENDU"
+      ],
+      "exemple_risque": null
+    },
+    {
       "ticker": "ARG.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 90,
       "configurations": [
         "TENDANCE"
@@ -679,47 +647,50 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 70.7,
-        "stop_hypothetique": 69.1454,
-        "risque_par_action_frais_inclus": 2.0441,
+        "prix_entree_hypothetique": 71.0,
+        "stop_hypothetique": 69.46,
+        "risque_par_action_frais_inclus": 2.0317,
         "quantite_theorique_max": 9,
-        "risque_theorique_total_eur": 18.4,
-        "capital_estime_frais_achat_inclus_eur": 638.53,
+        "risque_theorique_total_eur": 18.28,
+        "capital_estime_frais_achat_inclus_eur": 641.24,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "ATE.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 90,
       "configurations": [
         "TENDANCE"
       ],
-      "qualite_v4": "A_VERIFIER",
+      "qualite_v4": "REJETE",
       "validation_independante": false,
       "eligible_pour_achat": false,
       "verdict": "A_ETUDIER",
       "blocages": [
+        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
+        "QUALITE_REJETEE",
+        "RISQUE_CUMULE_INCONNU",
+        "STATUT_SOURCE_INATTENDU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 89.45,
-        "stop_hypothetique": 85.9454,
-        "risque_par_action_frais_inclus": 4.1185,
+        "prix_entree_hypothetique": 90.35,
+        "stop_hypothetique": 86.8493,
+        "risque_par_action_frais_inclus": 4.1209,
         "quantite_theorique_max": 4,
-        "risque_theorique_total_eur": 16.47,
-        "capital_estime_frais_achat_inclus_eur": 359.05,
+        "risque_theorique_total_eur": 16.48,
+        "capital_estime_frais_achat_inclus_eur": 362.66,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "ATO.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 28,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 30,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -735,18 +706,18 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 22.36,
-        "stop_hypothetique": 20.6488,
-        "risque_par_action_frais_inclus": 1.8617,
+        "prix_entree_hypothetique": 22.52,
+        "stop_hypothetique": 20.8069,
+        "risque_par_action_frais_inclus": 1.8648,
         "quantite_theorique_max": 10,
-        "risque_theorique_total_eur": 18.62,
-        "capital_estime_frais_achat_inclus_eur": 224.38,
+        "risque_theorique_total_eur": 18.65,
+        "capital_estime_frais_achat_inclus_eur": 225.99,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "AYV.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 68,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -764,13 +735,15 @@
     },
     {
       "ticker": "BB.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 32,
-      "configurations": [],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 42,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
+      "verdict": "A_ETUDIER",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -778,12 +751,20 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": null
+      "exemple_risque": {
+        "prix_entree_hypothetique": 64.0,
+        "stop_hypothetique": 62.521,
+        "risque_par_action_frais_inclus": 1.9218,
+        "quantite_theorique_max": 10,
+        "risque_theorique_total_eur": 19.22,
+        "capital_estime_frais_achat_inclus_eur": 642.24,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
     },
     {
       "ticker": "BIM.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 70,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 60,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -800,7 +781,7 @@
     },
     {
       "ticker": "BN.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 42,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -818,8 +799,8 @@
     },
     {
       "ticker": "BNP.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 38,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -835,19 +816,19 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 92.97,
-        "stop_hypothetique": 89.7567,
-        "risque_par_action_frais_inclus": 3.8528,
+        "prix_entree_hypothetique": 91.5,
+        "stop_hypothetique": 88.1927,
+        "risque_par_action_frais_inclus": 3.9363,
         "quantite_theorique_max": 5,
-        "risque_theorique_total_eur": 19.26,
-        "capital_estime_frais_achat_inclus_eur": 466.48,
+        "risque_theorique_total_eur": 19.68,
+        "capital_estime_frais_achat_inclus_eur": 459.1,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "BOL.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 78,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 68,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -864,7 +845,7 @@
     },
     {
       "ticker": "BVI.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -882,8 +863,8 @@
     },
     {
       "ticker": "CA.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 20,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 10,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -900,13 +881,15 @@
     },
     {
       "ticker": "CAP.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 70,
-      "configurations": [],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 62,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
+      "verdict": "A_ETUDIER",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -914,12 +897,20 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": null
+      "exemple_risque": {
+        "prix_entree_hypothetique": 124.95,
+        "stop_hypothetique": 119.4391,
+        "risque_par_action_frais_inclus": 6.3662,
+        "quantite_theorique_max": 3,
+        "risque_theorique_total_eur": 19.1,
+        "capital_estime_frais_achat_inclus_eur": 376.16,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
     },
     {
       "ticker": "CARM.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 68,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -936,7 +927,7 @@
     },
     {
       "ticker": "CLARI.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 70,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -955,8 +946,8 @@
     },
     {
       "ticker": "COFA.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 32,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -973,64 +964,8 @@
     },
     {
       "ticker": "COV.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 40,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 44.32,
-        "stop_hypothetique": 43.0166,
-        "risque_par_action_frais_inclus": 1.609,
-        "quantite_theorique_max": 12,
-        "risque_theorique_total_eur": 19.31,
-        "capital_estime_frais_achat_inclus_eur": 533.7,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
-    },
-    {
-      "ticker": "CS.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 90,
-      "configurations": [
-        "TENDANCE"
-      ],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 46.9,
-        "stop_hypothetique": 45.7925,
-        "risque_par_action_frais_inclus": 1.4319,
-        "quantite_theorique_max": 13,
-        "risque_theorique_total_eur": 18.61,
-        "capital_estime_frais_achat_inclus_eur": 611.83,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
-    },
-    {
-      "ticker": "DBG.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 48,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 50,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1046,8 +981,54 @@
       "exemple_risque": null
     },
     {
+      "ticker": "CS.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 62,
+      "configurations": [],
+      "qualite_v4": "A_VERIFIER",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "SURVEILLANCE",
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "exemple_risque": null
+    },
+    {
+      "ticker": "DBG.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 58,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
+      "qualite_v4": "A_VERIFIER",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "A_ETUDIER",
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "exemple_risque": {
+        "prix_entree_hypothetique": 8.06,
+        "stop_hypothetique": 7.6433,
+        "risque_par_action_frais_inclus": 0.4717,
+        "quantite_theorique_max": 42,
+        "risque_theorique_total_eur": 19.81,
+        "capital_estime_frais_achat_inclus_eur": 339.7,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
+    },
+    {
       "ticker": "DBV.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 10,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1065,7 +1046,7 @@
     },
     {
       "ticker": "DEC.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 42,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1083,7 +1064,7 @@
     },
     {
       "ticker": "DG.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 68,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1101,10 +1082,10 @@
     },
     {
       "ticker": "DIM.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 90,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 92,
       "configurations": [
-        "TENDANCE"
+        "REBOND_POTENTIEL"
       ],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1118,19 +1099,19 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 231.0,
-        "stop_hypothetique": 223.2882,
-        "risque_par_action_frais_inclus": 9.3018,
+        "prix_entree_hypothetique": 226.8,
+        "stop_hypothetique": 218.8677,
+        "risque_par_action_frais_inclus": 9.4921,
         "quantite_theorique_max": 2,
-        "risque_theorique_total_eur": 18.6,
-        "capital_estime_frais_achat_inclus_eur": 463.62,
+        "risque_theorique_total_eur": 18.98,
+        "capital_estime_frais_achat_inclus_eur": 455.19,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "DSY.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 42,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 32,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1147,8 +1128,8 @@
     },
     {
       "ticker": "EDEN.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 42,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 10,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1165,8 +1146,8 @@
     },
     {
       "ticker": "EL.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 28,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1183,8 +1164,8 @@
     },
     {
       "ticker": "ELIS.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 48,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 70,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1201,8 +1182,8 @@
     },
     {
       "ticker": "EMEIS.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 58,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 48,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1219,7 +1200,7 @@
     },
     {
       "ticker": "EN.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 68,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1237,8 +1218,8 @@
     },
     {
       "ticker": "ENGI.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 78,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1255,13 +1236,15 @@
     },
     {
       "ticker": "ENX.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 90,
-      "configurations": [],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 72,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
+      "verdict": "A_ETUDIER",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -1269,11 +1252,19 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": null
+      "exemple_risque": {
+        "prix_entree_hypothetique": 173.4,
+        "stop_hypothetique": 168.4674,
+        "risque_par_action_frais_inclus": 6.1291,
+        "quantite_theorique_max": 3,
+        "risque_theorique_total_eur": 18.39,
+        "capital_estime_frais_achat_inclus_eur": 522.02,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
     },
     {
       "ticker": "ERA.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1292,7 +1283,7 @@
     },
     {
       "ticker": "ERF.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 90,
       "configurations": [
         "TENDANCE"
@@ -1309,19 +1300,19 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 90.24,
-        "stop_hypothetique": 87.6454,
-        "risque_par_action_frais_inclus": 3.2171,
+        "prix_entree_hypothetique": 90.34,
+        "stop_hypothetique": 87.7915,
+        "risque_par_action_frais_inclus": 3.172,
         "quantite_theorique_max": 6,
-        "risque_theorique_total_eur": 19.3,
-        "capital_estime_frais_achat_inclus_eur": 543.34,
+        "risque_theorique_total_eur": 19.03,
+        "capital_estime_frais_achat_inclus_eur": 543.94,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "ETL.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 28,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 30,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -1337,24 +1328,26 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 1.688,
-        "stop_hypothetique": 1.5464,
-        "risque_par_action_frais_inclus": 0.1529,
-        "quantite_theorique_max": 130,
-        "risque_theorique_total_eur": 19.88,
-        "capital_estime_frais_achat_inclus_eur": 220.21,
+        "prix_entree_hypothetique": 1.7015,
+        "stop_hypothetique": 1.5634,
+        "risque_par_action_frais_inclus": 0.1496,
+        "quantite_theorique_max": 133,
+        "risque_theorique_total_eur": 19.89,
+        "capital_estime_frais_achat_inclus_eur": 227.09,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "EXA.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
-      "configurations": [],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 90,
+      "configurations": [
+        "TENDANCE"
+      ],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
+      "verdict": "A_ETUDIER",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -1362,11 +1355,19 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": null
+      "exemple_risque": {
+        "prix_entree_hypothetique": 128.6,
+        "stop_hypothetique": 127.5566,
+        "risque_par_action_frais_inclus": 1.9399,
+        "quantite_theorique_max": 10,
+        "risque_theorique_total_eur": 19.4,
+        "capital_estime_frais_achat_inclus_eur": 1290.5,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
     },
     {
       "ticker": "EXENS.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1384,35 +1385,38 @@
     },
     {
       "ticker": "FII.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 90,
       "configurations": [
         "TENDANCE"
       ],
-      "qualite_v4": "A_VERIFIER",
+      "qualite_v4": "REJETE",
       "validation_independante": false,
       "eligible_pour_achat": false,
       "verdict": "A_ETUDIER",
       "blocages": [
+        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
+        "QUALITE_REJETEE",
+        "RISQUE_CUMULE_INCONNU",
+        "STATUT_SOURCE_INATTENDU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 68.4,
-        "stop_hypothetique": 65.6714,
-        "risque_par_action_frais_inclus": 3.1979,
+        "prix_entree_hypothetique": 68.6,
+        "stop_hypothetique": 65.8626,
+        "risque_par_action_frais_inclus": 3.208,
         "quantite_theorique_max": 6,
-        "risque_theorique_total_eur": 19.19,
-        "capital_estime_frais_achat_inclus_eur": 411.84,
+        "risque_theorique_total_eur": 19.25,
+        "capital_estime_frais_achat_inclus_eur": 413.04,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "FR.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 58,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1430,7 +1434,7 @@
     },
     {
       "ticker": "FRVIA.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 58,
       "configurations": [
         "REBOND_POTENTIEL"
@@ -1447,19 +1451,19 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 8.832,
-        "stop_hypothetique": 8.2499,
-        "risque_par_action_frais_inclus": 0.6419,
+        "prix_entree_hypothetique": 8.94,
+        "stop_hypothetique": 8.3716,
+        "risque_par_action_frais_inclus": 0.6289,
         "quantite_theorique_max": 31,
-        "risque_theorique_total_eur": 19.9,
-        "capital_estime_frais_achat_inclus_eur": 274.75,
+        "risque_theorique_total_eur": 19.5,
+        "capital_estime_frais_achat_inclus_eur": 278.11,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "GET.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 70,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1476,79 +1480,7 @@
     },
     {
       "ticker": "GFC.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 0,
-      "configurations": [],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": null
-    },
-    {
-      "ticker": "GLE.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 68,
-      "configurations": [],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": null
-    },
-    {
-      "ticker": "GTT.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 68,
-      "configurations": [],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": null
-    },
-    {
-      "ticker": "HO.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
-      "configurations": [],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": null
-    },
-    {
-      "ticker": "ICAD.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 10,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1565,8 +1497,110 @@
       "exemple_risque": null
     },
     {
+      "ticker": "GLE.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 68,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
+      "qualite_v4": "A_VERIFIER",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "A_ETUDIER",
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "exemple_risque": {
+        "prix_entree_hypothetique": 66.0,
+        "stop_hypothetique": 62.9679,
+        "risque_par_action_frais_inclus": 3.4835,
+        "quantite_theorique_max": 5,
+        "risque_theorique_total_eur": 17.42,
+        "capital_estime_frais_achat_inclus_eur": 331.16,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
+    },
+    {
+      "ticker": "GTT.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 70,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
+      "qualite_v4": "A_VERIFIER",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "A_ETUDIER",
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "exemple_risque": {
+        "prix_entree_hypothetique": 196.0,
+        "stop_hypothetique": 189.4294,
+        "risque_par_action_frais_inclus": 7.9196,
+        "quantite_theorique_max": 2,
+        "risque_theorique_total_eur": 15.84,
+        "capital_estime_frais_achat_inclus_eur": 393.37,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
+    },
+    {
+      "ticker": "HO.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 70,
+      "configurations": [],
+      "qualite_v4": "A_VERIFIER",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "SURVEILLANCE",
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "exemple_risque": null
+    },
+    {
+      "ticker": "ICAD.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
+      "qualite_v4": "A_VERIFIER",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "A_ETUDIER",
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "exemple_risque": {
+        "prix_entree_hypothetique": 14.55,
+        "stop_hypothetique": 14.0763,
+        "risque_par_action_frais_inclus": 0.5739,
+        "quantite_theorique_max": 34,
+        "risque_theorique_total_eur": 19.51,
+        "capital_estime_frais_achat_inclus_eur": 496.43,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
+    },
+    {
       "ticker": "IDL.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1584,7 +1618,7 @@
     },
     {
       "ticker": "IPN.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1602,7 +1636,7 @@
     },
     {
       "ticker": "IPS.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1620,7 +1654,7 @@
     },
     {
       "ticker": "ITP.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 70,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1638,7 +1672,7 @@
     },
     {
       "ticker": "KER.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 30,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1656,36 +1690,29 @@
     },
     {
       "ticker": "LI.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 90,
-      "configurations": [
-        "TENDANCE"
-      ],
-      "qualite_v4": "A_VERIFIER",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 80,
+      "configurations": [],
+      "qualite_v4": "REJETE",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
+      "verdict": "SURVEILLANCE",
       "blocages": [
+        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
+        "QUALITE_REJETEE",
+        "RISQUE_CUMULE_INCONNU",
+        "STATUT_SOURCE_INATTENDU"
       ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 38.6,
-        "stop_hypothetique": 37.7954,
-        "risque_par_action_frais_inclus": 1.072,
-        "quantite_theorique_max": 18,
-        "risque_theorique_total_eur": 19.3,
-        "capital_estime_frais_achat_inclus_eur": 697.23,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
+      "exemple_risque": null
     },
     {
       "ticker": "LR.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 28,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -1701,19 +1728,19 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 132.0,
-        "stop_hypothetique": 125.5075,
-        "risque_par_action_frais_inclus": 7.3937,
+        "prix_entree_hypothetique": 131.25,
+        "stop_hypothetique": 124.766,
+        "risque_par_action_frais_inclus": 7.3801,
         "quantite_theorique_max": 2,
-        "risque_theorique_total_eur": 14.79,
-        "capital_estime_frais_achat_inclus_eur": 264.92,
+        "risque_theorique_total_eur": 14.76,
+        "capital_estime_frais_achat_inclus_eur": 263.42,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "MAU.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 20,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 30,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1731,7 +1758,7 @@
     },
     {
       "ticker": "MC.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 0,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1749,7 +1776,7 @@
     },
     {
       "ticker": "MERY.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 68,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1767,8 +1794,8 @@
     },
     {
       "ticker": "MF.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 50,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 42,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1785,13 +1812,15 @@
     },
     {
       "ticker": "ML.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 20,
-      "configurations": [],
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
+      "verdict": "A_ETUDIER",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -1799,11 +1828,19 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": null
+      "exemple_risque": {
+        "prix_entree_hypothetique": 32.09,
+        "stop_hypothetique": 31.2077,
+        "risque_par_action_frais_inclus": 1.1038,
+        "quantite_theorique_max": 18,
+        "risque_theorique_total_eur": 19.87,
+        "capital_estime_frais_achat_inclus_eur": 579.64,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
     },
     {
       "ticker": "MMB.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 62,
       "configurations": [
         "REBOND_POTENTIEL"
@@ -1821,19 +1858,19 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 18.84,
-        "stop_hypothetique": 18.1773,
-        "risque_par_action_frais_inclus": 0.7923,
-        "quantite_theorique_max": 25,
-        "risque_theorique_total_eur": 19.81,
-        "capital_estime_frais_achat_inclus_eur": 472.65,
+        "prix_entree_hypothetique": 18.82,
+        "stop_hypothetique": 18.1833,
+        "risque_par_action_frais_inclus": 0.7663,
+        "quantite_theorique_max": 26,
+        "risque_theorique_total_eur": 19.92,
+        "capital_estime_frais_achat_inclus_eur": 491.03,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "MMT.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 90,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1850,8 +1887,64 @@
     },
     {
       "ticker": "MRN.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 90,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
+      "qualite_v4": "A_VERIFIER",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "A_ETUDIER",
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "exemple_risque": {
+        "prix_entree_hypothetique": 38.08,
+        "stop_hypothetique": 35.728,
+        "risque_par_action_frais_inclus": 2.6103,
+        "quantite_theorique_max": 7,
+        "risque_theorique_total_eur": 18.27,
+        "capital_estime_frais_achat_inclus_eur": 267.49,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
+    },
+    {
+      "ticker": "MT.AS",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
+      "qualite_v4": "A_VERIFIER",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "A_ETUDIER",
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "exemple_risque": {
+        "prix_entree_hypothetique": 54.9,
+        "stop_hypothetique": 51.8989,
+        "risque_par_action_frais_inclus": 3.3748,
+        "quantite_theorique_max": 5,
+        "risque_theorique_total_eur": 16.87,
+        "capital_estime_frais_achat_inclus_eur": 275.46,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
+    },
+    {
+      "ticker": "NANO.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 48,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1867,64 +1960,8 @@
       "exemple_risque": null
     },
     {
-      "ticker": "MT.AS",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 50,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 56.3,
-        "stop_hypothetique": 53.3819,
-        "risque_par_action_frais_inclus": 3.302,
-        "quantite_theorique_max": 6,
-        "risque_theorique_total_eur": 19.81,
-        "capital_estime_frais_achat_inclus_eur": 338.98,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
-    },
-    {
-      "ticker": "NANO.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 58,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 27.3,
-        "stop_hypothetique": 24.5318,
-        "risque_par_action_frais_inclus": 2.9497,
-        "quantite_theorique_max": 6,
-        "risque_theorique_total_eur": 17.7,
-        "capital_estime_frais_achat_inclus_eur": 164.37,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
-    },
-    {
       "ticker": "NEX.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 10,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -1943,8 +1980,8 @@
     },
     {
       "ticker": "NK.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 70,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 72,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -1961,8 +1998,8 @@
     },
     {
       "ticker": "OPM.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 58,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 50,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -1978,47 +2015,19 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 9.54,
-        "stop_hypothetique": 9.1554,
-        "risque_par_action_frais_inclus": 0.45,
-        "quantite_theorique_max": 44,
-        "risque_theorique_total_eur": 19.8,
-        "capital_estime_frais_achat_inclus_eur": 421.23,
+        "prix_entree_hypothetique": 9.495,
+        "stop_hypothetique": 9.1174,
+        "risque_par_action_frais_inclus": 0.4427,
+        "quantite_theorique_max": 45,
+        "risque_theorique_total_eur": 19.92,
+        "capital_estime_frais_achat_inclus_eur": 428.77,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "OR.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 90,
-      "configurations": [
-        "TENDANCE"
-      ],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 457.75,
-        "stop_hypothetique": 446.9468,
-        "risque_par_action_frais_inclus": 13.9696,
-        "quantite_theorique_max": 1,
-        "risque_theorique_total_eur": 13.97,
-        "capital_estime_frais_achat_inclus_eur": 459.35,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
-    },
-    {
-      "ticker": "ORA.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 58,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2034,8 +2043,39 @@
       "exemple_risque": null
     },
     {
+      "ticker": "ORA.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 68,
+      "configurations": [
+        "CASSURE"
+      ],
+      "qualite_v4": "REJETE",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "A_ETUDIER",
+      "blocages": [
+        "ANOMALIES_DONNEES",
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "QUALITE_REJETEE",
+        "RISQUE_CUMULE_INCONNU",
+        "STATUT_SOURCE_INATTENDU"
+      ],
+      "exemple_risque": {
+        "prix_entree_hypothetique": 15.825,
+        "stop_hypothetique": 15.4105,
+        "risque_par_action_frais_inclus": 0.5238,
+        "quantite_theorique_max": 38,
+        "risque_theorique_total_eur": 19.9,
+        "capital_estime_frais_achat_inclus_eur": 603.45,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
+    },
+    {
       "ticker": "PLX.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 30,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2053,8 +2093,8 @@
     },
     {
       "ticker": "PUB.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 100,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 80,
       "configurations": [
         "TENDANCE"
       ],
@@ -2070,18 +2110,18 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 105.4,
-        "stop_hypothetique": 102.3412,
-        "risque_par_action_frais_inclus": 3.7859,
+        "prix_entree_hypothetique": 105.6,
+        "stop_hypothetique": 102.5614,
+        "risque_par_action_frais_inclus": 3.7671,
         "quantite_theorique_max": 5,
-        "risque_theorique_total_eur": 18.93,
-        "capital_estime_frais_achat_inclus_eur": 528.84,
+        "risque_theorique_total_eur": 18.84,
+        "capital_estime_frais_achat_inclus_eur": 529.85,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "RCO.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 90,
       "configurations": [
         "TENDANCE"
@@ -2098,18 +2138,18 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 59.6,
-        "stop_hypothetique": 57.1375,
-        "risque_par_action_frais_inclus": 2.8711,
-        "quantite_theorique_max": 6,
-        "risque_theorique_total_eur": 17.23,
-        "capital_estime_frais_achat_inclus_eur": 358.85,
+        "prix_entree_hypothetique": 59.7,
+        "stop_hypothetique": 57.3116,
+        "risque_par_action_frais_inclus": 2.798,
+        "quantite_theorique_max": 7,
+        "risque_theorique_total_eur": 19.59,
+        "capital_estime_frais_achat_inclus_eur": 419.36,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "RF.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2127,8 +2167,8 @@
     },
     {
       "ticker": "RI.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 50,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2145,7 +2185,7 @@
     },
     {
       "ticker": "RMS.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 0,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2163,7 +2203,7 @@
     },
     {
       "ticker": "RNO.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 0,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2181,36 +2221,8 @@
     },
     {
       "ticker": "RUI.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 100,
-      "configurations": [
-        "TENDANCE"
-      ],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 36.82,
-        "stop_hypothetique": 35.881,
-        "risque_par_action_frais_inclus": 1.1935,
-        "quantite_theorique_max": 16,
-        "risque_theorique_total_eur": 19.1,
-        "capital_estime_frais_achat_inclus_eur": 591.18,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
-    },
-    {
-      "ticker": "RXL.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 28,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 70,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -2226,18 +2238,46 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 33.76,
-        "stop_hypothetique": 32.3122,
-        "risque_par_action_frais_inclus": 1.6791,
+        "prix_entree_hypothetique": 36.1,
+        "stop_hypothetique": 35.0995,
+        "risque_par_action_frais_inclus": 1.2497,
+        "quantite_theorique_max": 16,
+        "risque_theorique_total_eur": 20.0,
+        "capital_estime_frais_achat_inclus_eur": 579.62,
+        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
+      }
+    },
+    {
+      "ticker": "RXL.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
+      "configurations": [
+        "REBOND_POTENTIEL"
+      ],
+      "qualite_v4": "A_VERIFIER",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "A_ETUDIER",
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "exemple_risque": {
+        "prix_entree_hypothetique": 33.26,
+        "stop_hypothetique": 31.7763,
+        "risque_par_action_frais_inclus": 1.7113,
         "quantite_theorique_max": 11,
-        "risque_theorique_total_eur": 18.47,
-        "capital_estime_frais_achat_inclus_eur": 372.66,
+        "risque_theorique_total_eur": 18.82,
+        "capital_estime_frais_achat_inclus_eur": 367.14,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "SAF.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2255,7 +2295,7 @@
     },
     {
       "ticker": "SAN.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2273,8 +2313,8 @@
     },
     {
       "ticker": "SAVE.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 20,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 38,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2293,7 +2333,7 @@
     },
     {
       "ticker": "SCR.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 100,
       "configurations": [
         "TENDANCE"
@@ -2310,18 +2350,18 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 37.36,
-        "stop_hypothetique": 36.3749,
-        "risque_par_action_frais_inclus": 1.2431,
+        "prix_entree_hypothetique": 36.96,
+        "stop_hypothetique": 35.9853,
+        "risque_par_action_frais_inclus": 1.23,
         "quantite_theorique_max": 16,
-        "risque_theorique_total_eur": 19.89,
-        "capital_estime_frais_achat_inclus_eur": 599.85,
+        "risque_theorique_total_eur": 19.68,
+        "capital_estime_frais_achat_inclus_eur": 593.43,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "SESG.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 48,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2339,25 +2379,7 @@
     },
     {
       "ticker": "SGO.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 38,
-      "configurations": [],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": null
-    },
-    {
-      "ticker": "SK.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2374,8 +2396,29 @@
       "exemple_risque": null
     },
     {
+      "ticker": "SK.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 30,
+      "configurations": [],
+      "qualite_v4": "REJETE",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "SURVEILLANCE",
+      "blocages": [
+        "ANOMALIES_DONNEES",
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "QUALITE_REJETEE",
+        "RISQUE_CUMULE_INCONNU",
+        "STATUT_SOURCE_INATTENDU"
+      ],
+      "exemple_risque": null
+    },
+    {
       "ticker": "SOI.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 68,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2393,8 +2436,8 @@
     },
     {
       "ticker": "SOLB.BR",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 68,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 58,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2411,8 +2454,8 @@
     },
     {
       "ticker": "SOP.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 60,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 22,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2429,8 +2472,8 @@
     },
     {
       "ticker": "SPIE.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 90,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2447,7 +2490,7 @@
     },
     {
       "ticker": "STLAP.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2465,8 +2508,8 @@
     },
     {
       "ticker": "STMPA.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 10,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2483,7 +2526,7 @@
     },
     {
       "ticker": "SU.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2501,7 +2544,7 @@
     },
     {
       "ticker": "SW.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 90,
       "configurations": [
         "TENDANCE"
@@ -2518,19 +2561,19 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 64.15,
-        "stop_hypothetique": 62.5792,
-        "risque_par_action_frais_inclus": 2.0144,
-        "quantite_theorique_max": 9,
-        "risque_theorique_total_eur": 18.13,
-        "capital_estime_frais_achat_inclus_eur": 579.37,
+        "prix_entree_hypothetique": 64.5,
+        "stop_hypothetique": 62.9504,
+        "risque_par_action_frais_inclus": 1.9957,
+        "quantite_theorique_max": 10,
+        "risque_theorique_total_eur": 19.96,
+        "capital_estime_frais_achat_inclus_eur": 647.26,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "TE.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 50,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2547,8 +2590,8 @@
     },
     {
       "ticker": "TEP.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 40,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2565,15 +2608,13 @@
     },
     {
       "ticker": "TFI.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 78,
-      "configurations": [
-        "CASSURE"
-      ],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 68,
+      "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
+      "verdict": "SURVEILLANCE",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -2581,20 +2622,12 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 6.58,
-        "stop_hypothetique": 6.378,
-        "risque_par_action_frais_inclus": 0.2474,
-        "quantite_theorique_max": 80,
-        "risque_theorique_total_eur": 19.79,
-        "capital_estime_frais_achat_inclus_eur": 528.24,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
+      "exemple_risque": null
     },
     {
       "ticker": "TRI.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 38,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -2610,26 +2643,24 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 128.2,
-        "stop_hypothetique": 123.9776,
-        "risque_par_action_frais_inclus": 5.105,
+        "prix_entree_hypothetique": 129.0,
+        "stop_hypothetique": 124.7258,
+        "risque_par_action_frais_inclus": 5.1623,
         "quantite_theorique_max": 3,
-        "risque_theorique_total_eur": 15.31,
-        "capital_estime_frais_achat_inclus_eur": 385.95,
+        "risque_theorique_total_eur": 15.49,
+        "capital_estime_frais_achat_inclus_eur": 388.35,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "TTE.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 72,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
+      "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
+      "verdict": "SURVEILLANCE",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -2637,19 +2668,11 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 79.77,
-        "stop_hypothetique": 77.5992,
-        "risque_par_action_frais_inclus": 2.7216,
-        "quantite_theorique_max": 7,
-        "risque_theorique_total_eur": 19.05,
-        "capital_estime_frais_achat_inclus_eur": 560.34,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
+      "exemple_risque": null
     },
     {
       "ticker": "UBI.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 48,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2668,25 +2691,7 @@
     },
     {
       "ticker": "URW.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 58,
-      "configurations": [],
-      "qualite_v4": "A_VERIFIER",
-      "validation_independante": false,
-      "eligible_pour_achat": false,
-      "verdict": "SURVEILLANCE",
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "exemple_risque": null
-    },
-    {
-      "ticker": "VCT.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 50,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2703,8 +2708,29 @@
       "exemple_risque": null
     },
     {
+      "ticker": "VCT.PA",
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 60,
+      "configurations": [],
+      "qualite_v4": "REJETE",
+      "validation_independante": false,
+      "eligible_pour_achat": false,
+      "verdict": "SURVEILLANCE",
+      "blocages": [
+        "ANOMALIES_DONNEES",
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "QUALITE_REJETEE",
+        "RISQUE_CUMULE_INCONNU",
+        "STATUT_SOURCE_INATTENDU"
+      ],
+      "exemple_risque": null
+    },
+    {
       "ticker": "VIE.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2722,15 +2748,13 @@
     },
     {
       "ticker": "VIRI.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 80,
-      "configurations": [
-        "CASSURE"
-      ],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 78,
+      "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
+      "verdict": "SURVEILLANCE",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -2738,20 +2762,12 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 109.1,
-        "stop_hypothetique": 102.4664,
-        "risque_par_action_frais_inclus": 7.3741,
-        "quantite_theorique_max": 2,
-        "risque_theorique_total_eur": 14.75,
-        "capital_estime_frais_achat_inclus_eur": 218.96,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
+      "exemple_risque": null
     },
     {
       "ticker": "VIRP.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 100,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 90,
       "configurations": [
         "TENDANCE"
       ],
@@ -2768,25 +2784,23 @@
       ],
       "exemple_risque": {
         "prix_entree_hypothetique": 368.5,
-        "stop_hypothetique": 357.6044,
-        "risque_par_action_frais_inclus": 13.4369,
+        "stop_hypothetique": 357.6328,
+        "risque_par_action_frais_inclus": 13.4087,
         "quantite_theorique_max": 1,
-        "risque_theorique_total_eur": 13.44,
+        "risque_theorique_total_eur": 13.41,
         "capital_estime_frais_achat_inclus_eur": 369.79,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     },
     {
       "ticker": "VIV.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 28,
-      "configurations": [
-        "REBOND_POTENTIEL"
-      ],
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 38,
+      "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
       "eligible_pour_achat": false,
-      "verdict": "A_ETUDIER",
+      "verdict": "SURVEILLANCE",
       "blocages": [
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
@@ -2794,19 +2808,11 @@
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
         "RISQUE_CUMULE_INCONNU"
       ],
-      "exemple_risque": {
-        "prix_entree_hypothetique": 1.619,
-        "stop_hypothetique": 1.5536,
-        "risque_par_action_frais_inclus": 0.0765,
-        "quantite_theorique_max": 261,
-        "risque_theorique_total_eur": 19.97,
-        "capital_estime_frais_achat_inclus_eur": 424.04,
-        "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
-      }
+      "exemple_risque": null
     },
     {
       "ticker": "VK.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 20,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2824,44 +2830,50 @@
     },
     {
       "ticker": "VLA.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 0,
       "configurations": [],
-      "qualite_v4": "A_VERIFIER",
+      "qualite_v4": "REJETE",
       "validation_independante": false,
       "eligible_pour_achat": false,
       "verdict": "SURVEILLANCE",
       "blocages": [
+        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
+        "QUALITE_REJETEE",
+        "RISQUE_CUMULE_INCONNU",
+        "STATUT_SOURCE_INATTENDU"
       ],
       "exemple_risque": null
     },
     {
       "ticker": "VLTSA.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 30,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
       "configurations": [],
-      "qualite_v4": "A_VERIFIER",
+      "qualite_v4": "REJETE",
       "validation_independante": false,
       "eligible_pour_achat": false,
       "verdict": "EXCLU_LIQUIDITE",
       "blocages": [
+        "ANOMALIES_DONNEES",
         "CAPITAL_DISPONIBLE_INCONNU",
         "ELIGIBILITE_PEA_NON_VERIFIEE",
         "LIQUIDITE_INSUFFISANTE",
         "PAS_DE_SECONDE_SOURCE",
         "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
+        "QUALITE_REJETEE",
+        "RISQUE_CUMULE_INCONNU",
+        "STATUT_SOURCE_INATTENDU"
       ],
       "exemple_risque": null
     },
     {
       "ticker": "VRLA.PA",
-      "date_seance": "2026-12-10",
+      "date_seance": "2026-12-11",
       "score_exploratoire_100": 80,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
@@ -2880,8 +2892,8 @@
     },
     {
       "ticker": "VU.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 42,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 40,
       "configurations": [],
       "qualite_v4": "A_VERIFIER",
       "validation_independante": false,
@@ -2898,8 +2910,8 @@
     },
     {
       "ticker": "WLN.PA",
-      "date_seance": "2026-12-10",
-      "score_exploratoire_100": 28,
+      "date_seance": "2026-12-11",
+      "score_exploratoire_100": 20,
       "configurations": [
         "REBOND_POTENTIEL"
       ],
@@ -2915,12 +2927,12 @@
         "RISQUE_CUMULE_INCONNU"
       ],
       "exemple_risque": {
-        "prix_entree_hypothetique": 9.947,
-        "stop_hypothetique": 9.0338,
-        "risque_par_action_frais_inclus": 0.9796,
+        "prix_entree_hypothetique": 10.114,
+        "stop_hypothetique": 9.2016,
+        "risque_par_action_frais_inclus": 0.9801,
         "quantite_theorique_max": 20,
-        "risque_theorique_total_eur": 19.59,
-        "capital_estime_frais_achat_inclus_eur": 199.64,
+        "risque_theorique_total_eur": 19.6,
+        "capital_estime_frais_achat_inclus_eur": 202.99,
         "limites": "Hors spread, slippage, gaps, contraintes courtier et liquidite; le stop n est jamais garanti"
       }
     }
