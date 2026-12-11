@@ -1,8 +1,51 @@
 {
   "schema_version": "8.8",
-  "genere_utc": "2026-12-09T18:50:41.902382+00:00",
-  "source_v86": "2026-12-09T18:50:41.870106+00:00",
+  "genere_utc": "2026-12-11T16:35:18.369069+00:00",
+  "source_v86": "2026-12-11T16:35:18.343088+00:00",
   "dossiers": [
+    {
+      "ticker": "PUB.PA",
+      "statut": "SURVEILLANCE",
+      "achat_autorise": false,
+      "score_global_v86_100": 93.29,
+      "strategies": [
+        "croissance_momentum"
+      ],
+      "date_seance": "2026-12-10",
+      "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
+      "fiscalite": "OUI_A_VALIDER_ISIN",
+      "donnees_manquantes": [],
+      "blocages": [
+        "CATALYSEUR_NON_VALIDE",
+        "PEA_NON_VERIFIE",
+        "REGISTRE_POSITIONS_NON_CONFIRME",
+        "SIGNAL_GRAPHIQUE_NON_CONFIRME",
+        "SOURCE_INDEPENDANTE_ABSENTE",
+        "SPREAD_NON_VERIFIE",
+        "TTF_ISIN_NON_VERIFIEE"
+      ],
+      "notes": [
+        "Controle manuel requis; les booleens de configuration ne remplacent pas les justificatifs",
+        "R/R BRUT INFORMATIF: INFERIEUR A 2; NON ELIMINATOIRE; QUALITE DE LA THESE A CONTROLER"
+      ],
+      "plan_exploratoire": {
+        "prix_signal_non_executable": 105.4,
+        "support_structurel": 103.268,
+        "stop_technique_candidat": 102.3412,
+        "objectif_premiere_resistance": 109.55,
+        "ratio_gain_risque_brut": 1.36,
+        "atr14": 2.0392,
+        "quantite_theorique": 4,
+        "risque_estime_eur": 17.66,
+        "gain_net_estime_eur": 11.04,
+        "cout_achat_estime_eur": 425.19,
+        "ttf_estimee_eur": 1.69,
+        "courtages_aller_retour_estimes_eur": 3.01,
+        "methode": "Support/ATR et première résistance, sans confirmation graphique",
+        "avertissement": "Pas de garantie stop, gap/slippage potentiellement supérieurs; courtage réel à contrôler",
+        "ratio_gain_risque_non_eliminatoire": 1.36
+      }
+    },
     {
       "ticker": "IPN.PA",
       "statut": "SURVEILLANCE",
@@ -11,7 +54,7 @@
       "strategies": [
         "croissance_momentum"
       ],
-      "date_seance": "2026-12-09",
+      "date_seance": "2026-12-10",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
       "fiscalite": "INCONNUE",
       "donnees_manquantes": [],
@@ -30,12 +73,12 @@
         "R/R BRUT INFORMATIF: INFERIEUR A 2; NON ELIMINATOIRE; QUALITE DE LA THESE A CONTROLER"
       ],
       "plan_exploratoire": {
-        "prix_signal_non_executable": 176.7,
-        "support_structurel": 170.79,
-        "stop_technique_candidat": 170.0739,
+        "prix_signal_non_executable": 176.0,
+        "support_structurel": 171.24,
+        "stop_technique_candidat": 170.5185,
         "objectif_premiere_resistance": 183.6,
-        "ratio_gain_risque_brut": 1.04,
-        "atr14": 3.5806,
+        "ratio_gain_risque_brut": 1.39,
+        "atr14": 3.6075,
         "quantite_theorique": null,
         "risque_estime_eur": null,
         "gain_net_estime_eur": null,
@@ -44,74 +87,16 @@
         "courtages_aller_retour_estimes_eur": null,
         "methode": "Support/ATR et première résistance, sans confirmation graphique",
         "avertissement": "Pas de garantie stop, gap/slippage potentiellement supérieurs; courtage réel à contrôler",
-        "ratio_gain_risque_non_eliminatoire": 1.04
+        "ratio_gain_risque_non_eliminatoire": 1.39
       }
     },
     {
       "ticker": "VIRP.PA",
       "statut": "SURVEILLANCE",
       "achat_autorise": false,
-      "score_global_v86_100": 90.76,
-      "strategies": [
-        "cassure"
-      ],
-      "date_seance": "2026-12-09",
-      "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
-      "fiscalite": "INCONNUE",
-      "donnees_manquantes": [],
-      "blocages": [
-        "CATALYSEUR_NON_VALIDE",
-        "PEA_NON_VERIFIE",
-        "REGISTRE_POSITIONS_NON_CONFIRME",
-        "SIGNAL_GRAPHIQUE_NON_CONFIRME",
-        "SOURCE_INDEPENDANTE_ABSENTE",
-        "SPREAD_NON_VERIFIE",
-        "TTF_INDETERMINEE",
-        "TTF_ISIN_NON_VERIFIEE",
-        "OBJECTIF_RESISTANCE_ABSENT"
-      ],
-      "notes": [
-        "Controle manuel requis; les booleens de configuration ne remplacent pas les justificatifs"
-      ],
-      "plan_exploratoire": null
-    },
-    {
-      "ticker": "PUB.PA",
-      "statut": "SURVEILLANCE",
-      "achat_autorise": false,
-      "score_global_v86_100": 89.79,
-      "strategies": [
-        "cassure"
-      ],
-      "date_seance": "2026-12-09",
-      "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
-      "fiscalite": "OUI_A_VALIDER_ISIN",
-      "donnees_manquantes": [],
-      "blocages": [
-        "CATALYSEUR_NON_VALIDE",
-        "PEA_NON_VERIFIE",
-        "REGISTRE_POSITIONS_NON_CONFIRME",
-        "SIGNAL_GRAPHIQUE_NON_CONFIRME",
-        "SOURCE_INDEPENDANTE_ABSENTE",
-        "SPREAD_NON_VERIFIE",
-        "TTF_ISIN_NON_VERIFIEE",
-        "OBJECTIF_RESISTANCE_ABSENT"
-      ],
-      "notes": [
-        "Controle manuel requis; les booleens de configuration ne remplacent pas les justificatifs"
-      ],
-      "plan_exploratoire": null
-    },
-    {
-      "ticker": "SOP.PA",
-      "statut": "SURVEILLANCE",
-      "achat_autorise": false,
-      "score_global_v86_100": 87.88,
-      "strategies": [
-        "croissance_momentum",
-        "value_rebond"
-      ],
-      "date_seance": "2026-12-09",
+      "score_global_v86_100": 90.92,
+      "strategies": [],
+      "date_seance": "2026-12-10",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
       "fiscalite": "INCONNUE",
       "donnees_manquantes": [],
@@ -130,12 +115,12 @@
         "R/R BRUT INFORMATIF: INFERIEUR A 2; NON ELIMINATOIRE; QUALITE DE LA THESE A CONTROLER"
       ],
       "plan_exploratoire": {
-        "prix_signal_non_executable": 194.8,
-        "support_structurel": 194.31,
-        "stop_technique_candidat": 186.2319,
-        "objectif_premiere_resistance": 210.4,
-        "ratio_gain_risque_brut": 1.82,
-        "atr14": 5.7121,
+        "prix_signal_non_executable": 368.5,
+        "support_structurel": 355.325,
+        "stop_technique_candidat": 353.8723,
+        "objectif_premiere_resistance": 377.0,
+        "ratio_gain_risque_brut": 0.58,
+        "atr14": 7.2637,
         "quantite_theorique": null,
         "risque_estime_eur": null,
         "gain_net_estime_eur": null,
@@ -144,7 +129,7 @@
         "courtages_aller_retour_estimes_eur": null,
         "methode": "Support/ATR et première résistance, sans confirmation graphique",
         "avertissement": "Pas de garantie stop, gap/slippage potentiellement supérieurs; courtage réel à contrôler",
-        "ratio_gain_risque_non_eliminatoire": 1.82
+        "ratio_gain_risque_non_eliminatoire": 0.58
       }
     },
     {
@@ -153,7 +138,7 @@
       "achat_autorise": false,
       "score_global_v86_100": 85.39,
       "strategies": [],
-      "date_seance": "2026-12-09",
+      "date_seance": "2026-12-10",
       "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
       "fiscalite": "OUI_A_VALIDER_ISIN",
       "donnees_manquantes": [],
@@ -171,6 +156,50 @@
         "Controle manuel requis; les booleens de configuration ne remplacent pas les justificatifs"
       ],
       "plan_exploratoire": null
+    },
+    {
+      "ticker": "LI.PA",
+      "statut": "SURVEILLANCE",
+      "achat_autorise": false,
+      "score_global_v86_100": 82.45,
+      "strategies": [
+        "croissance_momentum"
+      ],
+      "date_seance": "2026-12-10",
+      "date_reexamen": "A_FIXER_SELON_CATALYSEUR",
+      "fiscalite": "INCONNUE",
+      "donnees_manquantes": [],
+      "blocages": [
+        "CATALYSEUR_NON_VALIDE",
+        "PEA_NON_VERIFIE",
+        "REGISTRE_POSITIONS_NON_CONFIRME",
+        "SIGNAL_GRAPHIQUE_NON_CONFIRME",
+        "SOURCE_INDEPENDANTE_ABSENTE",
+        "SPREAD_NON_VERIFIE",
+        "TTF_INDETERMINEE",
+        "TTF_ISIN_NON_VERIFIEE"
+      ],
+      "notes": [
+        "Controle manuel requis; les booleens de configuration ne remplacent pas les justificatifs",
+        "R/R BRUT INFORMATIF: INFERIEUR A 2; NON ELIMINATOIRE; QUALITE DE LA THESE A CONTROLER"
+      ],
+      "plan_exploratoire": {
+        "prix_signal_non_executable": 38.6,
+        "support_structurel": 38.275,
+        "stop_technique_candidat": 37.7954,
+        "objectif_premiere_resistance": 40.02,
+        "ratio_gain_risque_brut": 1.76,
+        "atr14": 0.5364,
+        "quantite_theorique": null,
+        "risque_estime_eur": null,
+        "gain_net_estime_eur": null,
+        "cout_achat_estime_eur": null,
+        "ttf_estimee_eur": null,
+        "courtages_aller_retour_estimes_eur": null,
+        "methode": "Support/ATR et première résistance, sans confirmation graphique",
+        "avertissement": "Pas de garantie stop, gap/slippage potentiellement supérieurs; courtage réel à contrôler",
+        "ratio_gain_risque_non_eliminatoire": 1.76
+      }
     }
   ],
   "nombre_dossiers": 5,
