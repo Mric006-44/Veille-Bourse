@@ -1,8 +1,8 @@
 {
   "schema_version": "7.0",
-  "genere_utc": "2026-12-14T21:25:36.107166+00:00",
-  "source_v4": "2026-12-14T21:25:35.175342+00:00",
-  "source_audit_v63": "2026-12-14T21:25:36.098674+00:00",
+  "genere_utc": "2026-12-15T13:19:31.189879+00:00",
+  "source_v4": "2026-12-15T13:19:30.813787+00:00",
+  "source_audit_v63": "2026-12-15T13:19:31.184652+00:00",
   "compteurs": {
     "titres_analyses": 120,
     "dossiers_a_etudier": 20,
@@ -12,7 +12,7 @@
       "TENDANCE": 8,
       "CASSURE": 1
     },
-    "changements_detectes": 68
+    "changements_detectes": 0
   },
   "top_dossiers_a_approfondir": [
     {
@@ -161,123 +161,7 @@
       "autorise_signal_achat": false
     }
   ],
-  "changements_depuis_rapport_precedent": [
-    {
-      "ticker": "ARG.PA",
-      "score_precedent": 90,
-      "score_actuel": 30,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "TENDANCE"
-      ]
-    },
-    {
-      "ticker": "SGO.PA",
-      "score_precedent": 20,
-      "score_actuel": 60,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "TE.PA",
-      "score_precedent": 50,
-      "score_actuel": 10,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "GFC.PA",
-      "score_precedent": 10,
-      "score_actuel": 38,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "RUI.PA",
-      "score_precedent": 70,
-      "score_actuel": 42,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "REBOND_POTENTIEL"
-      ]
-    },
-    {
-      "ticker": "DIM.PA",
-      "score_precedent": 92,
-      "score_actuel": 72,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "REBOND_POTENTIEL"
-      ]
-    },
-    {
-      "ticker": "EMEIS.PA",
-      "score_precedent": 48,
-      "score_actuel": 68,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "IPS.PA",
-      "score_precedent": 20,
-      "score_actuel": 0,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "MAU.PA",
-      "score_precedent": 30,
-      "score_actuel": 10,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "SAVE.PA",
-      "score_precedent": 38,
-      "score_actuel": 18,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "VIV.PA",
-      "score_precedent": 38,
-      "score_actuel": 58,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "CAP.PA",
-      "score_precedent": 62,
-      "score_actuel": 80,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ICAD.PA",
-      "score_precedent": 20,
-      "score_actuel": 38,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "OPM.PA",
-      "score_precedent": 50,
-      "score_actuel": 68,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "REBOND_POTENTIEL"
-      ]
-    },
-    {
-      "ticker": "TRI.PA",
-      "score_precedent": 20,
-      "score_actuel": 38,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "REBOND_POTENTIEL"
-      ]
-    }
-  ],
+  "changements_depuis_rapport_precedent": [],
   "avertissement": "EXPLORATOIRE. Source Yahoo non independamment validee. Aucun ordre ni signal achat autorise. Les scores ne sont pas predictifs.",
   "achats_autorises": 0
 }
