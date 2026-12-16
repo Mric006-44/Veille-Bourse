@@ -1,5 +1,5 @@
 {
-  "session": "2026-12-14",
+  "session": "2026-12-16",
   "start_session": "2026-12-08",
   "simulation_only": true,
   "benchmark_cac40_price_only": [
@@ -22,6 +22,14 @@
     {
       "session": "2026-12-14",
       "value": 1977.28648391475
+    },
+    {
+      "session": "2026-12-15",
+      "value": 1955.131258227597
+    },
+    {
+      "session": "2026-12-16",
+      "value": 1928.4011312499722
     }
   ],
   "benchmark_cash": 2000,
@@ -60,14 +68,22 @@
         {
           "session": "2026-12-14",
           "value": 2000.0
+        },
+        {
+          "session": "2026-12-15",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-16",
+          "value": 2000.0
         }
       ]
     },
     "value_rebond": {
       "cash": 1572.5704078593499,
-      "equity": 1981.48198230446,
-      "return_pct": -0.9259008847769978,
-      "drawdown_pct": 0.9855098370767257,
+      "equity": 1977.1814264258298,
+      "return_pct": -1.1409286787085082,
+      "drawdown_pct": 1.1409286787085082,
       "closed_trades": 1,
       "win_rate_pct": 0.0,
       "profit_factor": 0.0,
@@ -90,9 +106,9 @@
           "entry_session": "2026-12-14",
           "cost": 407.7193953991158,
           "risk": 19.95087207911581,
-          "last_close": 22.81999969,
+          "last_close": 22.57999992,
           "factor": 1.0,
-          "age": 1
+          "age": 3
         }
       },
       "transactions": [
@@ -129,7 +145,20 @@
           "signal_id": "322032c84523ad703aba7f4085828a9b77ea8ed9c6e4f693c1f014ee1cd53529"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "ticker": "TFI.PA",
+          "sector": "Communication Services",
+          "price": 6.405,
+          "stop": 6.194,
+          "target": 6.875,
+          "tax": 0.004,
+          "session": "2026-12-16",
+          "recorded_utc": "2026-12-16T21:09:42.983737+00:00",
+          "signal_id": "3ac6c59a9abc5e01b2b83079d0b1e02ac3af168c17deb03714498f2d3c16e486",
+          "eligibility": "FRANCE_EUR_PROXY_NON_VERIFIE_PEA"
+        }
+      ],
       "rejections": [
         {
           "ticker": "DSY.PA",
@@ -164,6 +193,14 @@
         {
           "session": "2026-12-14",
           "value": 1981.48198230446
+        },
+        {
+          "session": "2026-12-15",
+          "value": 1985.06579610209
+        },
+        {
+          "session": "2026-12-16",
+          "value": 1977.1814264258298
         }
       ]
     },
@@ -201,6 +238,14 @@
         {
           "session": "2026-12-14",
           "value": 2000.0
+        },
+        {
+          "session": "2026-12-15",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-16",
+          "value": 2000.0
         }
       ]
     },
@@ -237,6 +282,14 @@
         },
         {
           "session": "2026-12-14",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-15",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-16",
           "value": 2000.0
         }
       ]

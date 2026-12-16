@@ -1,6 +1,6 @@
 {
   "start_session": "2026-12-08",
-  "last_session": "2026-12-14",
+  "last_session": "2026-12-16",
   "portfolios": {
     "croissance_momentum": {
       "cash": 2000.0,
@@ -26,6 +26,14 @@
         {
           "session": "2026-12-14",
           "value": 2000.0
+        },
+        {
+          "session": "2026-12-15",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-16",
+          "value": 2000.0
         }
       ],
       "pending": [],
@@ -50,9 +58,9 @@
           "entry_session": "2026-12-14",
           "cost": 407.7193953991158,
           "risk": 19.95087207911581,
-          "last_close": 22.81999969,
+          "last_close": 22.57999992,
           "factor": 1.0,
-          "age": 1
+          "age": 3
         }
       },
       "trades": [
@@ -109,9 +117,30 @@
         {
           "session": "2026-12-14",
           "value": 1981.48198230446
+        },
+        {
+          "session": "2026-12-15",
+          "value": 1985.06579610209
+        },
+        {
+          "session": "2026-12-16",
+          "value": 1977.1814264258298
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "ticker": "TFI.PA",
+          "sector": "Communication Services",
+          "price": 6.405,
+          "stop": 6.194,
+          "target": 6.875,
+          "tax": 0.004,
+          "session": "2026-12-16",
+          "recorded_utc": "2026-12-16T21:09:42.983737+00:00",
+          "signal_id": "3ac6c59a9abc5e01b2b83079d0b1e02ac3af168c17deb03714498f2d3c16e486",
+          "eligibility": "FRANCE_EUR_PROXY_NON_VERIFIE_PEA"
+        }
+      ],
       "rejections": [
         {
           "ticker": "DSY.PA",
@@ -151,6 +180,14 @@
         {
           "session": "2026-12-14",
           "value": 2000.0
+        },
+        {
+          "session": "2026-12-15",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-16",
+          "value": 2000.0
         }
       ],
       "pending": [],
@@ -180,6 +217,14 @@
         {
           "session": "2026-12-14",
           "value": 2000.0
+        },
+        {
+          "session": "2026-12-15",
+          "value": 2000.0
+        },
+        {
+          "session": "2026-12-16",
+          "value": 2000.0
         }
       ],
       "pending": [],
@@ -207,8 +252,16 @@
     {
       "session": "2026-12-14",
       "value": 1977.28648391475
+    },
+    {
+      "session": "2026-12-15",
+      "value": 1955.131258227597
+    },
+    {
+      "session": "2026-12-16",
+      "value": 1928.4011312499722
     }
   ],
-  "last_signal_session": "2026-12-14",
+  "last_signal_session": "2026-12-16",
   "decision_ids": []
 }
