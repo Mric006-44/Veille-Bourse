@@ -1,8 +1,8 @@
 {
   "schema_version": "7.0",
-  "genere_utc": "2026-12-18T20:58:50.483755+00:00",
-  "source_v4": "2026-12-18T20:58:49.845000+00:00",
-  "source_audit_v63": "2026-12-18T20:58:50.477949+00:00",
+  "genere_utc": "2026-12-18T21:10:12.905689+00:00",
+  "source_v4": "2026-12-18T21:10:12.570537+00:00",
+  "source_audit_v63": "2026-12-18T21:10:12.900191+00:00",
   "compteurs": {
     "titres_analyses": 120,
     "dossiers_a_etudier": 22,
@@ -12,7 +12,7 @@
       "REBOND_POTENTIEL": 12,
       "TENDANCE": 4
     },
-    "changements_detectes": 89
+    "changements_detectes": 0
   },
   "top_dossiers_a_approfondir": [
     {
@@ -161,123 +161,7 @@
       "autorise_signal_achat": false
     }
   ],
-  "changements_depuis_rapport_precedent": [
-    {
-      "ticker": "SK.PA",
-      "score_precedent": 20,
-      "score_actuel": 72,
-      "nouvelles_configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ETL.PA",
-      "score_precedent": 10,
-      "score_actuel": 60,
-      "nouvelles_configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "AIR.PA",
-      "score_precedent": 32,
-      "score_actuel": 72,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "APAM.AS",
-      "score_precedent": 20,
-      "score_actuel": 60,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "DBG.PA",
-      "score_precedent": 18,
-      "score_actuel": 58,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "DSY.PA",
-      "score_precedent": 42,
-      "score_actuel": 80,
-      "nouvelles_configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "VRLA.PA",
-      "score_precedent": 90,
-      "score_actuel": 58,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ABVX.PA",
-      "score_precedent": 30,
-      "score_actuel": 60,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "REBOND_POTENTIEL"
-      ]
-    },
-    {
-      "ticker": "AKE.PA",
-      "score_precedent": 10,
-      "score_actuel": 40,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ALO.PA",
-      "score_precedent": 20,
-      "score_actuel": 50,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "BNP.PA",
-      "score_precedent": 10,
-      "score_actuel": 40,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "IPS.PA",
-      "score_precedent": 0,
-      "score_actuel": 30,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ML.PA",
-      "score_precedent": 10,
-      "score_actuel": 40,
-      "nouvelles_configurations": [
-        "REBOND_POTENTIEL"
-      ],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "MT.AS",
-      "score_precedent": 0,
-      "score_actuel": 30,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "RNO.PA",
-      "score_precedent": 10,
-      "score_actuel": 40,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    }
-  ],
+  "changements_depuis_rapport_precedent": [],
   "avertissement": "EXPLORATOIRE. Source Yahoo non independamment validee. Aucun ordre ni signal achat autorise. Les scores ne sont pas predictifs.",
   "achats_autorises": 0
 }
