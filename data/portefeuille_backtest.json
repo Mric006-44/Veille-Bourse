@@ -1,6 +1,6 @@
 {
   "schema_version": "6.1",
-  "generated_utc": "2026-12-11T20:24:52.319275+00:00",
+  "generated_utc": "2026-12-19T07:54:05.028175+00:00",
   "source": "Yahoo Finance, historiques OHLC ajustes selon ratio Adj Close/Close (approximation)",
   "configuration": {
     "initial_capital_eur": 2000,
@@ -41,35 +41,35 @@
   },
   "portfolio": {
     "start_date": "2024-06-07",
-    "end_date": "2026-12-11",
-    "split_date": "2025-12-04",
+    "end_date": "2026-12-18",
+    "split_date": "2025-12-09",
     "metrics": {
       "total": {
-        "trades": 179,
-        "win_rate_pct": 36.31,
-        "net_pnl_eur": -547.78,
-        "profit_factor": 0.69,
-        "avg_pnl_eur": -3.06,
-        "max_drawdown_pct_mark_to_market": -29.67,
-        "return_pct_on_initial_capital": -27.39,
+        "trades": 181,
+        "win_rate_pct": 37.02,
+        "net_pnl_eur": -525.66,
+        "profit_factor": 0.706,
+        "avg_pnl_eur": -2.9,
+        "max_drawdown_pct_mark_to_market": -29.71,
+        "return_pct_on_initial_capital": -26.29,
         "max_simultaneous_stop_risk_eur": 59.78
       },
       "chronological_test": {
         "trades": 109,
-        "win_rate_pct": 33.94,
-        "net_pnl_eur": -474.69,
-        "profit_factor": 0.565,
-        "avg_pnl_eur": -4.35
+        "win_rate_pct": 35.78,
+        "net_pnl_eur": -422.52,
+        "profit_factor": 0.609,
+        "avg_pnl_eur": -3.88
       }
     },
     "by_strategy": {
       "CASSURE": {
-        "trades": 127,
-        "net_pnl_eur": -552.36
+        "trades": 128,
+        "net_pnl_eur": -529.06
       },
       "TENDANCE": {
-        "trades": 49,
-        "net_pnl_eur": -22.04
+        "trades": 50,
+        "net_pnl_eur": -23.22
       },
       "REBOND_POTENTIEL": {
         "trades": 3,
@@ -84,7 +84,7 @@
       "capital": 0,
       "risk": 1,
       "qty_zero": 1,
-      "positions": 7805
+      "positions": 7891
     },
     "trades": [
       {
@@ -1232,12 +1232,12 @@
         "strategy": "CASSURE",
         "entry_date": "2026-03-02",
         "exit_date": "2026-03-03",
-        "quantity": 9,
-        "entry": 65.8185,
-        "exit": 64.1305,
+        "quantity": 11,
+        "entry": 55.6213,
+        "exit": 54.1948,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.29,
-        "pnl_eur": -19.29
+        "risk_theoretical_eur": 19.92,
+        "pnl_eur": -19.92
       },
       {
         "ticker": "COV.PA",
@@ -1820,12 +1820,12 @@
         "strategy": "TENDANCE",
         "entry_date": "2026-08-20",
         "exit_date": "2026-08-27",
-        "quantity": 18,
-        "entry": 34.2342,
-        "exit": 33.3808,
+        "quantity": 19,
+        "entry": 32.8117,
+        "exit": 31.9938,
         "reason": "STOP",
-        "risk_theoretical_eur": 19.62,
-        "pnl_eur": -19.62
+        "risk_theoretical_eur": 19.85,
+        "pnl_eur": -19.85
       },
       {
         "ticker": "ENX.PA",
@@ -2012,12 +2012,12 @@
         "strategy": "CASSURE",
         "entry_date": "2026-10-06",
         "exit_date": "2026-10-15",
-        "quantity": 128,
+        "quantity": 127,
         "entry": 7.2232,
         "exit": 7.1149,
         "reason": "GAP_BELOW_STOP",
-        "risk_theoretical_eur": 18.42,
-        "pnl_eur": -20.29
+        "risk_theoretical_eur": 18.28,
+        "pnl_eur": -20.13
       },
       {
         "ticker": "EDEN.PA",
@@ -2200,40 +2200,64 @@
         "pnl_eur": 7.21
       },
       {
-        "ticker": "ATE.PA",
+        "ticker": "IDL.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-12-07",
-        "exit_date": "2026-12-11",
-        "quantity": 4,
-        "entry": 90.2902,
-        "exit": 90.2596,
-        "reason": "END_OF_TEST",
-        "risk_theoretical_eur": 16.5,
-        "pnl_eur": -2.65
+        "entry_date": "2026-12-10",
+        "exit_date": "2026-12-14",
+        "quantity": 1,
+        "entry": 405.9055,
+        "exit": 394.7518,
+        "reason": "STOP",
+        "risk_theoretical_eur": 13.96,
+        "pnl_eur": -13.96
       },
       {
         "ticker": "RCO.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-12-07",
-        "exit_date": "2026-12-11",
+        "exit_date": "2026-12-16",
         "quantity": 6,
         "entry": 59.8598,
-        "exit": 59.6403,
-        "reason": "END_OF_TEST",
+        "exit": 57.1636,
+        "reason": "STOP",
         "risk_theoretical_eur": 18.64,
-        "pnl_eur": -3.83
+        "pnl_eur": -18.63
       },
       {
-        "ticker": "IDL.PA",
+        "ticker": "ATE.PA",
         "strategy": "CASSURE",
-        "entry_date": "2026-12-10",
-        "exit_date": "2026-12-11",
-        "quantity": 1,
-        "entry": 405.9055,
-        "exit": 399.6,
+        "entry_date": "2026-12-07",
+        "exit_date": "2026-12-18",
+        "quantity": 4,
+        "entry": 90.2902,
+        "exit": 96.3535,
+        "reason": "TIME_EXIT",
+        "risk_theoretical_eur": 16.5,
+        "pnl_eur": 21.64
+      },
+      {
+        "ticker": "ORA.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-12-15",
+        "exit_date": "2026-12-18",
+        "quantity": 36,
+        "entry": 16.2162,
+        "exit": 16.8631,
         "reason": "END_OF_TEST",
-        "risk_theoretical_eur": 13.96,
-        "pnl_eur": -9.12
+        "risk_theoretical_eur": 19.95,
+        "pnl_eur": 19.12
+      },
+      {
+        "ticker": "AF.PA",
+        "strategy": "TENDANCE",
+        "entry_date": "2026-12-17",
+        "exit_date": "2026-12-18",
+        "quantity": 23,
+        "entry": 15.6506,
+        "exit": 15.7193,
+        "reason": "END_OF_TEST",
+        "risk_theoretical_eur": 19.77,
+        "pnl_eur": -0.95
       }
     ],
     "equity_curve": [
@@ -3987,811 +4011,831 @@
       },
       {
         "date": "2026-03-02",
-        "equity_eur": 1773.03
+        "equity_eur": 1773.0
       },
       {
         "date": "2026-03-03",
-        "equity_eur": 1715.73
+        "equity_eur": 1715.1
       },
       {
         "date": "2026-03-04",
-        "equity_eur": 1732.22
+        "equity_eur": 1731.58
       },
       {
         "date": "2026-03-05",
-        "equity_eur": 1698.65
+        "equity_eur": 1698.01
       },
       {
         "date": "2026-03-06",
-        "equity_eur": 1706.43
+        "equity_eur": 1705.79
       },
       {
         "date": "2026-03-09",
-        "equity_eur": 1706.89
+        "equity_eur": 1706.26
       },
       {
         "date": "2026-03-10",
-        "equity_eur": 1722.09
+        "equity_eur": 1721.45
       },
       {
         "date": "2026-03-11",
-        "equity_eur": 1721.73
+        "equity_eur": 1721.09
       },
       {
         "date": "2026-03-12",
-        "equity_eur": 1720.29
+        "equity_eur": 1719.66
       },
       {
         "date": "2026-03-13",
-        "equity_eur": 1713.28
+        "equity_eur": 1712.65
       },
       {
         "date": "2026-03-16",
-        "equity_eur": 1739.16
+        "equity_eur": 1738.53
       },
       {
         "date": "2026-03-17",
-        "equity_eur": 1737.7
+        "equity_eur": 1737.07
       },
       {
         "date": "2026-03-18",
-        "equity_eur": 1740.28
+        "equity_eur": 1739.65
       },
       {
         "date": "2026-03-19",
-        "equity_eur": 1735.95
+        "equity_eur": 1735.32
       },
       {
         "date": "2026-03-20",
-        "equity_eur": 1706.13
+        "equity_eur": 1705.5
       },
       {
         "date": "2026-03-23",
-        "equity_eur": 1684.89
+        "equity_eur": 1684.26
       },
       {
         "date": "2026-03-24",
-        "equity_eur": 1675.51
+        "equity_eur": 1674.88
       },
       {
         "date": "2026-03-25",
-        "equity_eur": 1675.85
+        "equity_eur": 1675.22
       },
       {
         "date": "2026-03-26",
-        "equity_eur": 1670.37
+        "equity_eur": 1669.74
       },
       {
         "date": "2026-03-27",
-        "equity_eur": 1665.97
+        "equity_eur": 1665.34
       },
       {
         "date": "2026-03-30",
-        "equity_eur": 1664.96
+        "equity_eur": 1664.33
       },
       {
         "date": "2026-03-31",
-        "equity_eur": 1674.97
+        "equity_eur": 1674.34
       },
       {
         "date": "2026-04-01",
-        "equity_eur": 1664.24
+        "equity_eur": 1663.61
       },
       {
         "date": "2026-04-02",
-        "equity_eur": 1672.88
+        "equity_eur": 1672.24
       },
       {
         "date": "2026-04-07",
-        "equity_eur": 1657.3
+        "equity_eur": 1656.66
       },
       {
         "date": "2026-04-08",
-        "equity_eur": 1686.39
+        "equity_eur": 1685.76
       },
       {
         "date": "2026-04-09",
-        "equity_eur": 1712.74
+        "equity_eur": 1712.11
       },
       {
         "date": "2026-04-10",
-        "equity_eur": 1723.71
+        "equity_eur": 1723.08
       },
       {
         "date": "2026-04-13",
-        "equity_eur": 1718.31
+        "equity_eur": 1717.67
       },
       {
         "date": "2026-04-14",
-        "equity_eur": 1727.69
+        "equity_eur": 1727.05
       },
       {
         "date": "2026-04-15",
-        "equity_eur": 1745.61
+        "equity_eur": 1744.98
       },
       {
         "date": "2026-04-16",
-        "equity_eur": 1745.49
+        "equity_eur": 1744.86
       },
       {
         "date": "2026-04-17",
-        "equity_eur": 1735.48
+        "equity_eur": 1734.85
       },
       {
         "date": "2026-04-20",
-        "equity_eur": 1721.35
+        "equity_eur": 1720.72
       },
       {
         "date": "2026-04-21",
-        "equity_eur": 1710.5
+        "equity_eur": 1709.86
       },
       {
         "date": "2026-04-22",
-        "equity_eur": 1707.78
+        "equity_eur": 1707.14
       },
       {
         "date": "2026-04-23",
-        "equity_eur": 1713.45
+        "equity_eur": 1712.82
       },
       {
         "date": "2026-04-24",
-        "equity_eur": 1706.73
+        "equity_eur": 1706.09
       },
       {
         "date": "2026-04-27",
-        "equity_eur": 1705.41
+        "equity_eur": 1704.77
       },
       {
         "date": "2026-04-28",
-        "equity_eur": 1706.14
+        "equity_eur": 1705.5
       },
       {
         "date": "2026-04-29",
-        "equity_eur": 1703.51
+        "equity_eur": 1702.88
       },
       {
         "date": "2026-04-30",
-        "equity_eur": 1711.09
+        "equity_eur": 1710.46
       },
       {
         "date": "2026-05-04",
-        "equity_eur": 1727.46
+        "equity_eur": 1726.82
       },
       {
         "date": "2026-05-05",
-        "equity_eur": 1734.9
+        "equity_eur": 1734.27
       },
       {
         "date": "2026-05-06",
-        "equity_eur": 1735.97
+        "equity_eur": 1735.33
       },
       {
         "date": "2026-05-07",
-        "equity_eur": 1709.29
+        "equity_eur": 1708.66
       },
       {
         "date": "2026-05-08",
-        "equity_eur": 1686.58
+        "equity_eur": 1685.95
       },
       {
         "date": "2026-05-11",
-        "equity_eur": 1690.4
+        "equity_eur": 1689.77
       },
       {
         "date": "2026-05-12",
-        "equity_eur": 1680.86
+        "equity_eur": 1680.22
       },
       {
         "date": "2026-05-13",
-        "equity_eur": 1693.02
+        "equity_eur": 1692.39
       },
       {
         "date": "2026-05-14",
-        "equity_eur": 1718.45
+        "equity_eur": 1717.81
       },
       {
         "date": "2026-05-15",
-        "equity_eur": 1703.02
+        "equity_eur": 1702.39
       },
       {
         "date": "2026-05-18",
-        "equity_eur": 1716.29
+        "equity_eur": 1715.65
       },
       {
         "date": "2026-05-19",
-        "equity_eur": 1708.31
+        "equity_eur": 1707.67
       },
       {
         "date": "2026-05-20",
-        "equity_eur": 1720.38
+        "equity_eur": 1719.75
       },
       {
         "date": "2026-05-21",
-        "equity_eur": 1684.21
+        "equity_eur": 1683.57
       },
       {
         "date": "2026-05-22",
-        "equity_eur": 1684.84
+        "equity_eur": 1684.21
       },
       {
         "date": "2026-05-25",
-        "equity_eur": 1686.19
+        "equity_eur": 1685.55
       },
       {
         "date": "2026-05-26",
-        "equity_eur": 1694.21
+        "equity_eur": 1693.58
       },
       {
         "date": "2026-05-27",
-        "equity_eur": 1690.3
+        "equity_eur": 1689.67
       },
       {
         "date": "2026-05-28",
-        "equity_eur": 1703.5
+        "equity_eur": 1702.86
       },
       {
         "date": "2026-05-29",
-        "equity_eur": 1685.08
+        "equity_eur": 1684.45
       },
       {
         "date": "2026-06-01",
-        "equity_eur": 1676.6
+        "equity_eur": 1675.96
       },
       {
         "date": "2026-06-02",
-        "equity_eur": 1674.05
+        "equity_eur": 1673.42
       },
       {
         "date": "2026-06-03",
-        "equity_eur": 1661.51
+        "equity_eur": 1660.87
       },
       {
         "date": "2026-06-04",
-        "equity_eur": 1667.66
+        "equity_eur": 1667.02
       },
       {
         "date": "2026-06-05",
-        "equity_eur": 1643.34
+        "equity_eur": 1642.71
       },
       {
         "date": "2026-06-08",
-        "equity_eur": 1646.83
+        "equity_eur": 1646.19
       },
       {
         "date": "2026-06-09",
-        "equity_eur": 1651.96
+        "equity_eur": 1651.32
       },
       {
         "date": "2026-06-10",
-        "equity_eur": 1646.1
+        "equity_eur": 1645.46
       },
       {
         "date": "2026-06-11",
-        "equity_eur": 1642.49
+        "equity_eur": 1641.86
       },
       {
         "date": "2026-06-12",
-        "equity_eur": 1676.08
+        "equity_eur": 1675.45
       },
       {
         "date": "2026-06-15",
-        "equity_eur": 1676.16
+        "equity_eur": 1675.53
       },
       {
         "date": "2026-06-16",
-        "equity_eur": 1681.42
+        "equity_eur": 1680.79
       },
       {
         "date": "2026-06-17",
-        "equity_eur": 1664.97
+        "equity_eur": 1664.33
       },
       {
         "date": "2026-06-18",
-        "equity_eur": 1657.22
+        "equity_eur": 1656.58
       },
       {
         "date": "2026-06-19",
-        "equity_eur": 1634.68
+        "equity_eur": 1634.05
       },
       {
         "date": "2026-06-22",
-        "equity_eur": 1632.82
+        "equity_eur": 1632.19
       },
       {
         "date": "2026-06-23",
-        "equity_eur": 1632.4
+        "equity_eur": 1631.77
       },
       {
         "date": "2026-06-24",
-        "equity_eur": 1650.57
+        "equity_eur": 1649.93
       },
       {
         "date": "2026-06-25",
-        "equity_eur": 1668.51
+        "equity_eur": 1667.87
       },
       {
         "date": "2026-06-26",
-        "equity_eur": 1653.42
+        "equity_eur": 1652.79
       },
       {
         "date": "2026-06-29",
-        "equity_eur": 1646.08
+        "equity_eur": 1645.44
       },
       {
         "date": "2026-06-30",
-        "equity_eur": 1647.4
+        "equity_eur": 1646.77
       },
       {
         "date": "2026-07-01",
-        "equity_eur": 1642.05
+        "equity_eur": 1641.41
       },
       {
         "date": "2026-07-02",
-        "equity_eur": 1666.26
+        "equity_eur": 1665.63
       },
       {
         "date": "2026-07-03",
-        "equity_eur": 1653.99
+        "equity_eur": 1653.36
       },
       {
         "date": "2026-07-06",
-        "equity_eur": 1654.49
+        "equity_eur": 1653.85
       },
       {
         "date": "2026-07-07",
-        "equity_eur": 1666.69
+        "equity_eur": 1666.05
       },
       {
         "date": "2026-07-08",
-        "equity_eur": 1640.5
+        "equity_eur": 1639.87
       },
       {
         "date": "2026-07-09",
-        "equity_eur": 1628.88
+        "equity_eur": 1628.24
       },
       {
         "date": "2026-07-10",
-        "equity_eur": 1630.62
+        "equity_eur": 1629.98
       },
       {
         "date": "2026-07-13",
-        "equity_eur": 1651.79
+        "equity_eur": 1651.15
       },
       {
         "date": "2026-07-14",
-        "equity_eur": 1667.03
+        "equity_eur": 1666.39
       },
       {
         "date": "2026-07-15",
-        "equity_eur": 1664.69
+        "equity_eur": 1664.05
       },
       {
         "date": "2026-07-16",
-        "equity_eur": 1673.51
+        "equity_eur": 1672.87
       },
       {
         "date": "2026-07-17",
-        "equity_eur": 1660.48
+        "equity_eur": 1659.84
       },
       {
         "date": "2026-07-20",
-        "equity_eur": 1667.55
+        "equity_eur": 1666.92
       },
       {
         "date": "2026-07-21",
-        "equity_eur": 1661.51
+        "equity_eur": 1660.88
       },
       {
         "date": "2026-07-22",
-        "equity_eur": 1656.71
+        "equity_eur": 1656.07
       },
       {
         "date": "2026-07-23",
-        "equity_eur": 1632.65
+        "equity_eur": 1632.01
       },
       {
         "date": "2026-07-24",
-        "equity_eur": 1626.03
+        "equity_eur": 1625.39
       },
       {
         "date": "2026-07-27",
-        "equity_eur": 1625.74
+        "equity_eur": 1625.11
       },
       {
         "date": "2026-07-28",
-        "equity_eur": 1621.23
+        "equity_eur": 1620.6
       },
       {
         "date": "2026-07-29",
-        "equity_eur": 1602.49
+        "equity_eur": 1601.85
       },
       {
         "date": "2026-07-30",
-        "equity_eur": 1607.7
+        "equity_eur": 1607.06
       },
       {
         "date": "2026-07-31",
-        "equity_eur": 1615.44
+        "equity_eur": 1614.81
       },
       {
         "date": "2026-08-03",
-        "equity_eur": 1624.66
+        "equity_eur": 1624.03
       },
       {
         "date": "2026-08-04",
-        "equity_eur": 1619.24
+        "equity_eur": 1618.6
       },
       {
         "date": "2026-08-05",
-        "equity_eur": 1618.08
+        "equity_eur": 1617.45
       },
       {
         "date": "2026-08-06",
-        "equity_eur": 1621.47
+        "equity_eur": 1620.84
       },
       {
         "date": "2026-08-07",
-        "equity_eur": 1625.09
+        "equity_eur": 1624.46
       },
       {
         "date": "2026-08-10",
-        "equity_eur": 1603.75
+        "equity_eur": 1603.12
       },
       {
         "date": "2026-08-11",
-        "equity_eur": 1610.26
+        "equity_eur": 1609.63
       },
       {
         "date": "2026-08-12",
-        "equity_eur": 1619.7
+        "equity_eur": 1619.06
       },
       {
         "date": "2026-08-13",
-        "equity_eur": 1614.05
+        "equity_eur": 1613.42
       },
       {
         "date": "2026-08-14",
-        "equity_eur": 1605.98
+        "equity_eur": 1605.34
       },
       {
         "date": "2026-08-17",
-        "equity_eur": 1599.33
+        "equity_eur": 1598.69
       },
       {
         "date": "2026-08-18",
-        "equity_eur": 1559.82
+        "equity_eur": 1559.19
       },
       {
         "date": "2026-08-19",
-        "equity_eur": 1542.32
+        "equity_eur": 1541.68
       },
       {
         "date": "2026-08-20",
-        "equity_eur": 1540.27
+        "equity_eur": 1539.59
       },
       {
         "date": "2026-08-21",
-        "equity_eur": 1538.01
+        "equity_eur": 1537.24
       },
       {
         "date": "2026-08-24",
-        "equity_eur": 1544.95
+        "equity_eur": 1544.15
       },
       {
         "date": "2026-08-25",
-        "equity_eur": 1546.21
+        "equity_eur": 1545.42
       },
       {
         "date": "2026-08-26",
-        "equity_eur": 1538.33
+        "equity_eur": 1537.57
       },
       {
         "date": "2026-08-27",
-        "equity_eur": 1532.26
+        "equity_eur": 1531.4
       },
       {
         "date": "2026-08-28",
-        "equity_eur": 1529.65
+        "equity_eur": 1528.79
       },
       {
         "date": "2026-08-31",
-        "equity_eur": 1516.65
+        "equity_eur": 1515.79
       },
       {
         "date": "2026-09-01",
-        "equity_eur": 1501.38
+        "equity_eur": 1500.52
       },
       {
         "date": "2026-09-02",
-        "equity_eur": 1483.22
+        "equity_eur": 1482.35
       },
       {
         "date": "2026-09-03",
-        "equity_eur": 1481.37
+        "equity_eur": 1480.51
       },
       {
         "date": "2026-09-04",
-        "equity_eur": 1484.92
+        "equity_eur": 1484.06
       },
       {
         "date": "2026-09-07",
-        "equity_eur": 1473.86
+        "equity_eur": 1472.99
       },
       {
         "date": "2026-09-08",
-        "equity_eur": 1477.16
+        "equity_eur": 1476.3
       },
       {
         "date": "2026-09-09",
-        "equity_eur": 1472.42
+        "equity_eur": 1471.56
       },
       {
         "date": "2026-09-10",
-        "equity_eur": 1457.8
+        "equity_eur": 1456.94
       },
       {
         "date": "2026-09-11",
-        "equity_eur": 1465.26
+        "equity_eur": 1464.4
       },
       {
         "date": "2026-09-14",
-        "equity_eur": 1477.9
+        "equity_eur": 1477.04
       },
       {
         "date": "2026-09-15",
-        "equity_eur": 1481.47
+        "equity_eur": 1480.61
       },
       {
         "date": "2026-09-16",
-        "equity_eur": 1496.75
+        "equity_eur": 1495.88
       },
       {
         "date": "2026-09-17",
-        "equity_eur": 1500.62
+        "equity_eur": 1499.76
       },
       {
         "date": "2026-09-18",
-        "equity_eur": 1487.8
+        "equity_eur": 1486.93
       },
       {
         "date": "2026-09-21",
-        "equity_eur": 1476.09
+        "equity_eur": 1475.23
       },
       {
         "date": "2026-09-22",
-        "equity_eur": 1492.73
+        "equity_eur": 1491.86
       },
       {
         "date": "2026-09-23",
-        "equity_eur": 1491.0
+        "equity_eur": 1490.14
       },
       {
         "date": "2026-09-24",
-        "equity_eur": 1487.34
+        "equity_eur": 1486.48
       },
       {
         "date": "2026-09-25",
-        "equity_eur": 1487.96
+        "equity_eur": 1487.1
       },
       {
         "date": "2026-09-28",
-        "equity_eur": 1488.72
+        "equity_eur": 1487.86
       },
       {
         "date": "2026-09-29",
-        "equity_eur": 1496.5
+        "equity_eur": 1495.64
       },
       {
         "date": "2026-09-30",
-        "equity_eur": 1489.54
+        "equity_eur": 1488.68
       },
       {
         "date": "2026-10-01",
-        "equity_eur": 1473.25
+        "equity_eur": 1472.39
       },
       {
         "date": "2026-10-02",
-        "equity_eur": 1455.43
+        "equity_eur": 1454.57
       },
       {
         "date": "2026-10-05",
-        "equity_eur": 1451.04
+        "equity_eur": 1450.18
       },
       {
         "date": "2026-10-06",
-        "equity_eur": 1453.52
+        "equity_eur": 1452.68
       },
       {
         "date": "2026-10-07",
-        "equity_eur": 1445.33
+        "equity_eur": 1444.52
       },
       {
         "date": "2026-10-08",
-        "equity_eur": 1436.27
+        "equity_eur": 1435.47
       },
       {
         "date": "2026-10-09",
-        "equity_eur": 1454.59
+        "equity_eur": 1453.76
       },
       {
         "date": "2026-10-12",
-        "equity_eur": 1460.58
+        "equity_eur": 1459.72
       },
       {
         "date": "2026-10-13",
-        "equity_eur": 1466.77
+        "equity_eur": 1465.94
       },
       {
         "date": "2026-10-14",
-        "equity_eur": 1470.78
+        "equity_eur": 1469.95
       },
       {
         "date": "2026-10-15",
-        "equity_eur": 1457.71
+        "equity_eur": 1457.01
       },
       {
         "date": "2026-10-16",
-        "equity_eur": 1459.8
+        "equity_eur": 1459.09
       },
       {
         "date": "2026-10-19",
-        "equity_eur": 1465.56
+        "equity_eur": 1464.85
       },
       {
         "date": "2026-10-20",
-        "equity_eur": 1451.03
+        "equity_eur": 1450.32
       },
       {
         "date": "2026-10-21",
-        "equity_eur": 1452.92
+        "equity_eur": 1452.22
       },
       {
         "date": "2026-10-22",
-        "equity_eur": 1462.5
+        "equity_eur": 1461.79
       },
       {
         "date": "2026-10-23",
-        "equity_eur": 1467.31
+        "equity_eur": 1466.6
       },
       {
         "date": "2026-10-26",
-        "equity_eur": 1458.3
+        "equity_eur": 1457.59
       },
       {
         "date": "2026-10-27",
-        "equity_eur": 1470.34
+        "equity_eur": 1469.64
       },
       {
         "date": "2026-10-28",
-        "equity_eur": 1465.54
+        "equity_eur": 1464.84
       },
       {
         "date": "2026-10-29",
-        "equity_eur": 1473.14
+        "equity_eur": 1472.44
       },
       {
         "date": "2026-10-30",
-        "equity_eur": 1494.54
+        "equity_eur": 1493.84
       },
       {
         "date": "2026-11-02",
-        "equity_eur": 1511.44
+        "equity_eur": 1510.74
       },
       {
         "date": "2026-11-03",
-        "equity_eur": 1504.14
+        "equity_eur": 1503.44
       },
       {
         "date": "2026-11-04",
-        "equity_eur": 1539.65
+        "equity_eur": 1538.95
       },
       {
         "date": "2026-11-05",
-        "equity_eur": 1521.67
+        "equity_eur": 1520.96
       },
       {
         "date": "2026-11-06",
-        "equity_eur": 1513.65
+        "equity_eur": 1512.94
       },
       {
         "date": "2026-11-09",
-        "equity_eur": 1531.55
+        "equity_eur": 1530.84
       },
       {
         "date": "2026-11-10",
-        "equity_eur": 1535.54
+        "equity_eur": 1534.83
       },
       {
         "date": "2026-11-11",
-        "equity_eur": 1534.2
+        "equity_eur": 1533.49
       },
       {
         "date": "2026-11-12",
-        "equity_eur": 1537.94
+        "equity_eur": 1537.23
       },
       {
         "date": "2026-11-13",
-        "equity_eur": 1537.74
+        "equity_eur": 1537.03
       },
       {
         "date": "2026-11-16",
-        "equity_eur": 1542.97
+        "equity_eur": 1542.26
       },
       {
         "date": "2026-11-17",
-        "equity_eur": 1528.18
+        "equity_eur": 1527.47
       },
       {
         "date": "2026-11-18",
-        "equity_eur": 1507.5
+        "equity_eur": 1506.79
       },
       {
         "date": "2026-11-19",
-        "equity_eur": 1497.71
+        "equity_eur": 1497.0
       },
       {
         "date": "2026-11-20",
-        "equity_eur": 1472.84
+        "equity_eur": 1472.14
       },
       {
         "date": "2026-11-23",
-        "equity_eur": 1475.74
+        "equity_eur": 1475.04
       },
       {
         "date": "2026-11-24",
-        "equity_eur": 1464.03
+        "equity_eur": 1463.33
       },
       {
         "date": "2026-11-25",
-        "equity_eur": 1459.08
+        "equity_eur": 1458.37
       },
       {
         "date": "2026-11-26",
-        "equity_eur": 1475.87
+        "equity_eur": 1475.16
       },
       {
         "date": "2026-11-27",
-        "equity_eur": 1473.05
+        "equity_eur": 1472.34
       },
       {
         "date": "2026-11-30",
-        "equity_eur": 1474.78
+        "equity_eur": 1474.07
       },
       {
         "date": "2026-12-01",
-        "equity_eur": 1457.84
+        "equity_eur": 1457.13
       },
       {
         "date": "2026-12-02",
-        "equity_eur": 1466.8
+        "equity_eur": 1466.09
       },
       {
         "date": "2026-12-03",
-        "equity_eur": 1468.77
+        "equity_eur": 1468.06
       },
       {
         "date": "2026-12-04",
-        "equity_eur": 1472.82
+        "equity_eur": 1472.12
       },
       {
         "date": "2026-12-07",
-        "equity_eur": 1459.93
+        "equity_eur": 1459.23
       },
       {
         "date": "2026-12-08",
-        "equity_eur": 1469.53
+        "equity_eur": 1468.83
       },
       {
         "date": "2026-12-09",
-        "equity_eur": 1468.84
+        "equity_eur": 1468.13
       },
       {
         "date": "2026-12-10",
-        "equity_eur": 1455.51
+        "equity_eur": 1454.8
       },
       {
         "date": "2026-12-11",
-        "equity_eur": 1452.18
+        "equity_eur": 1456.5
+      },
+      {
+        "date": "2026-12-14",
+        "equity_eur": 1439.57
+      },
+      {
+        "date": "2026-12-15",
+        "equity_eur": 1449.85
+      },
+      {
+        "date": "2026-12-16",
+        "equity_eur": 1450.33
+      },
+      {
+        "date": "2026-12-17",
+        "equity_eur": 1466.3
+      },
+      {
+        "date": "2026-12-18",
+        "equity_eur": 1474.3
       }
     ]
   },
