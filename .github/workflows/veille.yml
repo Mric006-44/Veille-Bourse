@@ -1,4 +1,6 @@
+
 name: Veille Bourse - production
+
 on:
   workflow_dispatch:
     inputs:
@@ -10,87 +12,104 @@ on:
         default: false
       backtests:
         type: boolean
-        default: false 
+        default: false
+
   schedule:
-    # Semaine 18h15 Paris (16h15 UTC en été / 17h15 UTC en hiver)
+    # Semaine : créneaux redondants été/hiver
     - cron: '15 16 * * 1-5'
     - cron: '15 17 * * 1-5'
-    # Samedi 8h20 Paris (6h20 UTC en été / 7h20 UTC en hiver)
+
+    # Samedi : créneaux redondants été/hiver
     - cron: '20 6 * * 6'
     - cron: '20 7 * * 6'
 
 permissions:
   contents: write
+
 concurrency:
   group: veille-bourse-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  verifier-heure:
-    runs-on: ubuntu-latest
-    outputs:
-      lancer: ${{ steps.check.outputs.lancer }}
-      est_samedi: ${{ steps.check.outputs.est_samedi }}
-    steps:
-      - name: Vérifier l'heure de Paris (été/hiver)
-        id: check
-        run: |
-          if [ "${{ github.event_name }}" != "schedule" ]; then
-            echo "lancer=true" >> "$GITHUB_OUTPUT"
-            echo "est_samedi=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-
-          HEURE_PARIS=$(TZ='Europe/Paris' date +%H)
-          JOUR_PARIS=$(TZ='Europe/Paris' date +%u)
-
-          # Autoriser uniquement si on est à 18h (lundi-vendredi) ou 8h (samedi) à Paris
-          if [ "$JOUR_PARIS" -le 5 ] && [ "$HEURE_PARIS" = "18" ]; then
-            echo "lancer=true" >> "$GITHUB_OUTPUT"
-            echo "est_samedi=false" >> "$GITHUB_OUTPUT"
-          elif [ "$JOUR_PARIS" -eq 6 ] && [ "$HEURE_PARIS" = "08" ]; then
-            echo "lancer=true" >> "$GITHUB_OUTPUT"
-            echo "est_samedi=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "Mauvais créneau saisonnier (il est ${HEURE_PARIS}h à Paris). Arrêt."
-            echo "lancer=false" >> "$GITHUB_OUTPUT"
-            echo "est_samedi=false" >> "$GITHUB_OUTPUT"
-          fi
-
   veille:
-    needs: verifier-heure
-    if: needs.verifier-heure.outputs.lancer == 'true'
     runs-on: ubuntu-latest
+
     env:
       PYTHONPATH: src
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Récupération du repository
+        uses: actions/checkout@v4
+
+      - name: Installation de Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: pip
-      - run: pip install -r requirements.txt
-      - run: python -m unittest discover -s tests
+
+      - name: Installation des dépendances
+        run: pip install -r requirements.txt
+
+      - name: Tests unitaires
+        run: python -m unittest discover -s tests
+
       - name: Collecte et analyse
         id: collecte
+        env:
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          REFRESH_FINANCIALS: ${{ inputs.refresh_financials }}
+          ANNUAL_ACCOUNTS: ${{ inputs.annual_accounts }}
         run: |
           args=()
-          if [ '${{ inputs.refresh_financials }}' = 'true' ] || [ '${{ needs.verifier-heure.outputs.est_samedi }}' = 'true' ]; then args+=(--refresh); fi
-          if [ '${{ inputs.annual_accounts }}' = 'true' ] || [ '${{ needs.verifier-heure.outputs.est_samedi }}' = 'true' ]; then args+=(--annual); fi
+
+          echo "Heure UTC : $(date -u)"
+          echo "Heure Paris : $(TZ='Europe/Paris' date)"
+          echo "Declencheur : $EVENT_SCHEDULE"
+
+          samedi=false
+
+          if [ "$EVENT_SCHEDULE" = "20 6 * * 6" ] || \
+             [ "$EVENT_SCHEDULE" = "20 7 * * 6" ]; then
+            samedi=true
+          fi
+
+          if [ "$REFRESH_FINANCIALS" = "true" ] || \
+             [ "$samedi" = "true" ]; then
+            args+=(--refresh)
+          fi
+
+          if [ "$ANNUAL_ACCOUNTS" = "true" ] || \
+             [ "$samedi" = "true" ]; then
+            args+=(--annual)
+          fi
+
+          echo "Options du pipeline : ${args[*]}"
+
           python src/pipeline.py "${args[@]}"
+
       - name: Backtests facultatifs
         if: inputs.backtests
         run: python src/run_backtests.py
+
       - name: Rapports publics
         id: export
         run: python src/export_reports.py
+
       - name: Publication
         id: publication
         run: |
           git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@https://github.com'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
           git add data/
-          if ! git diff --cached --quiet; then git commit -m 'Veille - rapports'; git push; fi
+
+          if ! git diff --cached --quiet; then
+            git commit -m 'Veille - rapports'
+            git push
+          else
+            echo "Aucune modification a publier"
+          fi
+
       - name: Préparer le diagnostic en cas d'échec
         if: failure()
         env:
@@ -99,11 +118,27 @@ jobs:
           PUBLICATION: ${{ steps.publication.outcome }}
         run: |
           python - <<'PYDIAG'
-          import json, os
+          import json
+          import os
           from pathlib import Path
-          keys = ("GITHUB_RUN_ID", "GITHUB_SHA", "GITHUB_REF", "COLLECTE", "EXPORT", "PUBLICATION")
-          Path("diagnostic-run.json").write_text(json.dumps({k: os.getenv(k) for k in keys}, indent=2))
+
+          keys = (
+              "GITHUB_RUN_ID",
+              "GITHUB_SHA",
+              "GITHUB_REF",
+              "COLLECTE",
+              "EXPORT",
+              "PUBLICATION"
+          )
+
+          Path("diagnostic-run.json").write_text(
+              json.dumps(
+                  {k: os.getenv(k) for k in keys},
+                  indent=2
+              )
+          )
           PYDIAG
+
       - name: Diagnostic en cas d'échec
         if: failure()
         uses: actions/upload-artifact@v4
