@@ -12,18 +12,54 @@ on:
         type: boolean
         default: false 
   schedule:
-    - cron: '15 18 * * 1-5'
-      timezone: 'Europe/Paris'
-    - cron: '20 8 * * 6'
-      timezone: 'Europe/Paris'
+    # Semaine 18h15 Paris (16h15 UTC en été / 17h15 UTC en hiver)
+    - cron: '15 16 * * 1-5'
+    - cron: '15 17 * * 1-5'
+    # Samedi 8h20 Paris (6h20 UTC en été / 7h20 UTC en hiver)
+    - cron: '20 6 * * 6'
+    - cron: '20 7 * * 6'
 
 permissions:
   contents: write
 concurrency:
   group: veille-bourse-${{ github.ref }}
   cancel-in-progress: false
+
 jobs:
+  verifier-heure:
+    runs-on: ubuntu-latest
+    outputs:
+      lancer: ${{ steps.check.outputs.lancer }}
+      est_samedi: ${{ steps.check.outputs.est_samedi }}
+    steps:
+      - name: Vérifier l'heure de Paris (été/hiver)
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "lancer=true" >> "$GITHUB_OUTPUT"
+            echo "est_samedi=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          HEURE_PARIS=$(TZ='Europe/Paris' date +%H)
+          JOUR_PARIS=$(TZ='Europe/Paris' date +%u)
+
+          # Autoriser uniquement si on est à 18h (lundi-vendredi) ou 8h (samedi) à Paris
+          if [ "$JOUR_PARIS" -le 5 ] && [ "$HEURE_PARIS" = "18" ]; then
+            echo "lancer=true" >> "$GITHUB_OUTPUT"
+            echo "est_samedi=false" >> "$GITHUB_OUTPUT"
+          elif [ "$JOUR_PARIS" -eq 6 ] && [ "$HEURE_PARIS" = "08" ]; then
+            echo "lancer=true" >> "$GITHUB_OUTPUT"
+            echo "est_samedi=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Mauvais créneau saisonnier (il est ${HEURE_PARIS}h à Paris). Arrêt."
+            echo "lancer=false" >> "$GITHUB_OUTPUT"
+            echo "est_samedi=false" >> "$GITHUB_OUTPUT"
+          fi
+
   veille:
+    needs: verifier-heure
+    if: needs.verifier-heure.outputs.lancer == 'true'
     runs-on: ubuntu-latest
     env:
       PYTHONPATH: src
@@ -39,8 +75,8 @@ jobs:
         id: collecte
         run: |
           args=()
-          if [ '${{ inputs.refresh_financials }}' = true ] || [ '${{ github.event.schedule }}' = '20 8 * * 6' ]; then args+=(--refresh); fi
-          if [ '${{ inputs.annual_accounts }}' = true ] || [ '${{ github.event.schedule }}' = '20 8 * * 6' ]; then args+=(--annual); fi
+          if [ '${{ inputs.refresh_financials }}' = 'true' ] || [ '${{ needs.verifier-heure.outputs.est_samedi }}' = 'true' ]; then args+=(--refresh); fi
+          if [ '${{ inputs.annual_accounts }}' = 'true' ] || [ '${{ needs.verifier-heure.outputs.est_samedi }}' = 'true' ]; then args+=(--annual); fi
           python src/pipeline.py "${args[@]}"
       - name: Backtests facultatifs
         if: inputs.backtests
@@ -52,7 +88,7 @@ jobs:
         id: publication
         run: |
           git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config user.email '41898282+github-actions[bot]@https://github.com'
           git add data/
           if ! git diff --cached --quiet; then git commit -m 'Veille - rapports'; git push; fi
       - name: Préparer le diagnostic en cas d'échec
