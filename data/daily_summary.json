@@ -1,64 +1,35 @@
 {
   "schema_version": "7.0",
-  "genere_utc": "2026-12-19T13:24:26.907508+00:00",
-  "source_v4": "2026-12-19T13:24:26.272337+00:00",
-  "source_audit_v63": "2026-12-19T13:24:26.899238+00:00",
+  "genere_utc": "2026-12-21T21:39:24.411699+00:00",
+  "source_v4": "2026-12-21T21:39:23.646692+00:00",
+  "source_audit_v63": "2026-12-21T21:39:24.405438+00:00",
   "compteurs": {
     "titres_analyses": 120,
-    "dossiers_a_etudier": 22,
-    "anomalies_ou_illiquides": 24,
+    "dossiers_a_etudier": 17,
+    "anomalies_ou_illiquides": 23,
     "configurations": {
-      "CASSURE": 11,
-      "REBOND_POTENTIEL": 12,
-      "TENDANCE": 4
+      "CASSURE": 5,
+      "TENDANCE": 7,
+      "REBOND_POTENTIEL": 10
     },
-    "changements_detectes": 0
+    "changements_detectes": 80
   },
   "top_dossiers_a_approfondir": [
     {
-      "ticker": "ERF.PA",
-      "date_seance": "2026-12-18",
-      "close": 92.6,
+      "ticker": "FII.PA",
+      "date_seance": "2026-12-21",
+      "close": 70.4,
       "score_exploratoire_100": 100,
       "configurations": [
         "TENDANCE"
       ],
-      "rsi14": 66.45,
-      "adx14": 28.12,
-      "macd_histogramme": 0.0411,
-      "force_relative_cac40_20j_pct": 5.7,
-      "performance_20j_pct": 8.56,
-      "volume_ratio": 1.084,
-      "liquidite_moyenne_eur": 29053683.7,
-      "qualite_v4": "A_VERIFIER",
-      "audit_historique": "CONTROLES_INTERNES_OK",
-      "anomalies": [],
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_SOURCE_INDEPENDANTE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "validation_independante": false,
-      "autorise_signal_achat": false
-    },
-    {
-      "ticker": "VIRP.PA",
-      "date_seance": "2026-12-18",
-      "close": 372.0,
-      "score_exploratoire_100": 100,
-      "configurations": [
-        "TENDANCE"
-      ],
-      "rsi14": 57.87,
-      "adx14": 27.74,
-      "macd_histogramme": 0.6901,
-      "force_relative_cac40_20j_pct": 5.91,
-      "performance_20j_pct": 8.77,
-      "volume_ratio": 2.0715,
-      "liquidite_moyenne_eur": 1782626.18,
+      "rsi14": 67.23,
+      "adx14": 20.43,
+      "macd_histogramme": 0.2035,
+      "force_relative_cac40_20j_pct": 9.2,
+      "performance_20j_pct": 11.39,
+      "volume_ratio": 1.1979,
+      "liquidite_moyenne_eur": 2141677.13,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -75,19 +46,19 @@
     },
     {
       "ticker": "ATE.PA",
-      "date_seance": "2026-12-18",
-      "close": 96.45,
+      "date_seance": "2026-12-21",
+      "close": 97.7,
       "score_exploratoire_100": 90,
       "configurations": [
         "CASSURE"
       ],
-      "rsi14": 72.35,
-      "adx14": 27.76,
-      "macd_histogramme": 0.7489,
-      "force_relative_cac40_20j_pct": 14.12,
-      "performance_20j_pct": 16.98,
-      "volume_ratio": 1.8543,
-      "liquidite_moyenne_eur": 4833532.26,
+      "rsi14": 74.23,
+      "adx14": 29.61,
+      "macd_histogramme": 0.8636,
+      "force_relative_cac40_20j_pct": 16.95,
+      "performance_20j_pct": 19.15,
+      "volume_ratio": 1.3876,
+      "liquidite_moyenne_eur": 5046042.79,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -103,49 +74,78 @@
       "autorise_signal_achat": false
     },
     {
-      "ticker": "EN.PA",
-      "date_seance": "2026-12-18",
-      "close": 46.84,
-      "score_exploratoire_100": 90,
-      "configurations": [
-        "CASSURE"
-      ],
-      "rsi14": 68.94,
-      "adx14": 28.32,
-      "macd_histogramme": 0.0834,
-      "force_relative_cac40_20j_pct": 7.35,
-      "performance_20j_pct": 10.21,
-      "volume_ratio": 1.9879,
-      "liquidite_moyenne_eur": 36133299.87,
-      "qualite_v4": "A_VERIFIER",
-      "audit_historique": "CONTROLES_INTERNES_OK",
-      "anomalies": [],
-      "blocages": [
-        "CAPITAL_DISPONIBLE_INCONNU",
-        "ELIGIBILITE_PEA_NON_VERIFIEE",
-        "PAS_DE_SECONDE_SOURCE",
-        "PAS_DE_SOURCE_INDEPENDANTE",
-        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-        "RISQUE_CUMULE_INCONNU"
-      ],
-      "validation_independante": false,
-      "autorise_signal_achat": false
-    },
-    {
-      "ticker": "MRN.PA",
-      "date_seance": "2026-12-18",
-      "close": 40.16,
+      "ticker": "BIM.PA",
+      "date_seance": "2026-12-21",
+      "close": 94.85,
       "score_exploratoire_100": 90,
       "configurations": [
         "TENDANCE"
       ],
-      "rsi14": 60.58,
-      "adx14": 20.71,
-      "macd_histogramme": 0.2834,
-      "force_relative_cac40_20j_pct": 17.67,
-      "performance_20j_pct": 20.53,
-      "volume_ratio": 0.7549,
-      "liquidite_moyenne_eur": 1570112.93,
+      "rsi14": 64.56,
+      "adx14": 24.28,
+      "macd_histogramme": 0.1552,
+      "force_relative_cac40_20j_pct": 1.81,
+      "performance_20j_pct": 4.0,
+      "volume_ratio": 0.6194,
+      "liquidite_moyenne_eur": 16363265.16,
+      "qualite_v4": "A_VERIFIER",
+      "audit_historique": "CONTROLES_INTERNES_OK",
+      "anomalies": [],
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_SOURCE_INDEPENDANTE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "validation_independante": false,
+      "autorise_signal_achat": false
+    },
+    {
+      "ticker": "COFA.PA",
+      "date_seance": "2026-12-21",
+      "close": 16.6,
+      "score_exploratoire_100": 90,
+      "configurations": [
+        "CASSURE"
+      ],
+      "rsi14": 68.28,
+      "adx14": 15.15,
+      "macd_histogramme": 0.0621,
+      "force_relative_cac40_20j_pct": 3.2,
+      "performance_20j_pct": 5.4,
+      "volume_ratio": 1.3859,
+      "liquidite_moyenne_eur": 2742911.02,
+      "qualite_v4": "A_VERIFIER",
+      "audit_historique": "CONTROLES_INTERNES_OK",
+      "anomalies": [],
+      "blocages": [
+        "CAPITAL_DISPONIBLE_INCONNU",
+        "ELIGIBILITE_PEA_NON_VERIFIEE",
+        "PAS_DE_SECONDE_SOURCE",
+        "PAS_DE_SOURCE_INDEPENDANTE",
+        "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+        "RISQUE_CUMULE_INCONNU"
+      ],
+      "validation_independante": false,
+      "autorise_signal_achat": false
+    },
+    {
+      "ticker": "ERF.PA",
+      "date_seance": "2026-12-21",
+      "close": 92.88,
+      "score_exploratoire_100": 90,
+      "configurations": [
+        "TENDANCE"
+      ],
+      "rsi14": 67.31,
+      "adx14": 28.23,
+      "macd_histogramme": 0.0593,
+      "force_relative_cac40_20j_pct": 6.0,
+      "performance_20j_pct": 8.2,
+      "volume_ratio": 0.5163,
+      "liquidite_moyenne_eur": 28123895.0,
       "qualite_v4": "A_VERIFIER",
       "audit_historique": "CONTROLES_INTERNES_OK",
       "anomalies": [],
@@ -161,7 +161,117 @@
       "autorise_signal_achat": false
     }
   ],
-  "changements_depuis_rapport_precedent": [],
+  "changements_depuis_rapport_precedent": [
+    {
+      "ticker": "SK.PA",
+      "score_precedent": 72,
+      "score_actuel": 40,
+      "nouvelles_configurations": [],
+      "configurations_disparues": [
+        "REBOND_POTENTIEL"
+      ]
+    },
+    {
+      "ticker": "RNO.PA",
+      "score_precedent": 40,
+      "score_actuel": 70,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "DG.PA",
+      "score_precedent": 68,
+      "score_actuel": 40,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "TTE.PA",
+      "score_precedent": 30,
+      "score_actuel": 52,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "ALO.PA",
+      "score_precedent": 50,
+      "score_actuel": 30,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "DEC.PA",
+      "score_precedent": 52,
+      "score_actuel": 32,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "DIM.PA",
+      "score_precedent": 90,
+      "score_actuel": 70,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "EDEN.PA",
+      "score_precedent": 72,
+      "score_actuel": 52,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "FII.PA",
+      "score_precedent": 80,
+      "score_actuel": 100,
+      "nouvelles_configurations": [
+        "TENDANCE"
+      ],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "GET.PA",
+      "score_precedent": 80,
+      "score_actuel": 60,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "SAN.PA",
+      "score_precedent": 82,
+      "score_actuel": 62,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "UBI.PA",
+      "score_precedent": 58,
+      "score_actuel": 78,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "URW.PA",
+      "score_precedent": 68,
+      "score_actuel": 48,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "PUB.PA",
+      "score_precedent": 52,
+      "score_actuel": 70,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    },
+    {
+      "ticker": "VRLA.PA",
+      "score_precedent": 58,
+      "score_actuel": 40,
+      "nouvelles_configurations": [],
+      "configurations_disparues": []
+    }
+  ],
   "avertissement": "EXPLORATOIRE. Source Yahoo non independamment validee. Aucun ordre ni signal achat autorise. Les scores ne sont pas predictifs.",
   "achats_autorises": 0
 }

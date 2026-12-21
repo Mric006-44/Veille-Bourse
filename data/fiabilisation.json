@@ -1,6 +1,6 @@
 {
   "schema_version": "6.3",
-  "genere_utc": "2026-12-19T13:24:26.899238+00:00",
+  "genere_utc": "2026-12-21T21:39:24.405438+00:00",
   "source": "Yahoo Finance via yfinance (source unique)",
   "historique_demande": "5y",
   "titres_configures": 122,
@@ -8,9 +8,9 @@
   "titres_en_erreur": 0,
   "titres": {
     "ABVX.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 71.75,
+      "close": 72.0,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -26,9 +26,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "AC.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 49.57,
+      "close": 49.78,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -57,10 +57,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ACA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 15.235,
-      "ecart_v4_pct": -0.0,
+      "close": 15.385,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-30",
@@ -96,10 +96,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ADP.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 120.6,
-      "ecart_v4_pct": -0.0,
+      "close": 121.0,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2023-06-05",
@@ -127,9 +127,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "AF.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 15.735,
+      "close": 15.865,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -141,9 +141,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "AI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 182.18,
+      "close": 182.26,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -176,10 +176,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "AIR.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 199.48,
-      "ecart_v4_pct": -0.0,
+      "close": 207.25,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-04-19",
@@ -204,16 +204,18 @@
       ],
       "nombre_evenements_facteur": 5,
       "gaps_extremes": [],
-      "anomalies": [],
-      "statut": "CONTROLES_INTERNES_OK",
+      "anomalies": [
+        "OHLC_INCOHERENT"
+      ],
+      "statut": "A_EXAMINER",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "AKE.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 54.45,
+      "close": 54.7,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -246,9 +248,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ALO.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 8.62,
+      "close": 8.54,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -265,10 +267,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "AM.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 351.6,
-      "ecart_v4_pct": 0.0,
+      "close": 362.4,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-23",
@@ -300,9 +302,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "AMUN.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 97.1,
+      "close": 97.7,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -335,9 +337,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "APAM.AS": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 32.24,
+      "close": 32.9,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -430,10 +432,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ARG.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 60.7,
-      "ecart_v4_pct": 0.0,
+      "close": 61.3,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-04-01",
@@ -469,9 +471,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ATE.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 96.45,
+      "close": 97.7,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -504,9 +506,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ATO.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 23.72,
+      "close": 25.96,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -526,10 +528,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "AYV.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 10.0,
-      "ecart_v4_pct": 0.0,
+      "close": 10.11,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-31",
@@ -569,10 +571,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "BB.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 63.1,
-      "ecart_v4_pct": -0.0,
+      "close": 62.9,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-30",
@@ -608,9 +610,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "BIM.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 93.6,
+      "close": 94.85,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -627,10 +629,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "BN.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 65.7,
-      "ecart_v4_pct": -0.0,
+      "close": 65.9,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-10",
@@ -662,10 +664,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "BNP.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 92.29,
-      "ecart_v4_pct": 0.0,
+      "close": 93.27,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-23",
@@ -705,10 +707,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "BOL.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 3.93,
-      "ecart_v4_pct": 0.0,
+      "close": 3.952,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2025-06-10",
@@ -728,10 +730,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "BVI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 32.13,
-      "ecart_v4_pct": 0.0,
+      "close": 32.32,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-07-05",
@@ -756,17 +758,19 @@
       ],
       "nombre_evenements_facteur": 5,
       "gaps_extremes": [],
-      "anomalies": [],
-      "statut": "CONTROLES_INTERNES_OK",
+      "anomalies": [
+        "OHLC_INCOHERENT"
+      ],
+      "statut": "A_EXAMINER",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "CA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 13.085,
-      "ecart_v4_pct": 0.0,
+      "close": 13.07,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-06-07",
@@ -802,9 +806,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "CAP.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 127.9,
+      "close": 127.65,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -837,10 +841,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "CARM.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 16.64,
-      "ecart_v4_pct": -0.0,
+      "close": 16.62,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-23",
@@ -868,10 +872,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "CLARI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 4.62,
-      "ecart_v4_pct": -0.0,
+      "close": 4.622,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-06-28",
@@ -896,10 +900,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "COFA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 16.31,
-      "ecart_v4_pct": -0.0,
+      "close": 16.6,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-20",
@@ -931,10 +935,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "COV.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 45.24,
-      "ecart_v4_pct": 0.0,
+      "close": 45.44,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-04-25",
@@ -970,10 +974,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "CS.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 47.01,
-      "ecart_v4_pct": -0.0,
+      "close": 47.2,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-06",
@@ -1005,10 +1009,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "DBG.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 7.815,
-      "ecart_v4_pct": 0.0,
+      "close": 7.93,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-02-04",
@@ -1040,20 +1044,18 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "DBV.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 1.574,
-      "ecart_v4_pct": 0.0,
+      "close": 1.624,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
       "gaps_extremes": [
-        "2021-12-21",
         "2024-10-23",
         "2024-12-12",
         "2025-12-17"
       ],
       "anomalies": [
-        "OHLC_INCOHERENT",
         "GAP_EXTREME_A_EXAMINER"
       ],
       "statut": "A_EXAMINER",
@@ -1062,10 +1064,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "DEC.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 26.86,
-      "ecart_v4_pct": 0.0,
+      "close": 27.06,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2025-05-19",
@@ -1085,9 +1087,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "DG.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 117.4,
+      "close": 113.0,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1128,24 +1130,26 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "DIM.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 230.8,
-      "ecart_v4_pct": 0.0,
+      "close": 234.2,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
       "gaps_extremes": [],
-      "anomalies": [],
-      "statut": "CONTROLES_INTERNES_OK",
+      "anomalies": [
+        "OHLC_INCOHERENT"
+      ],
+      "statut": "A_EXAMINER",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "DSY.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 23.43,
-      "ecart_v4_pct": 0.0,
+      "close": 23.64,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2026-05-27",
@@ -1161,10 +1165,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "EDEN.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 25.06,
-      "ecart_v4_pct": -0.0,
+      "close": 25.19,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-06-07",
@@ -1196,10 +1200,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "EL.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 157.4,
-      "ecart_v4_pct": -0.0,
+      "close": 156.25,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-30",
@@ -1231,10 +1235,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ELIS.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 25.62,
-      "ecart_v4_pct": 0.0,
+      "close": 25.98,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-25",
@@ -1266,10 +1270,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "EMEIS.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 11.05,
-      "ecart_v4_pct": 0.0,
+      "close": 11.23,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
       "gaps_extremes": [
@@ -1287,9 +1291,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "EN.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 46.84,
+      "close": 47.04,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1322,9 +1326,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ENGI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 25.94,
+      "close": 25.93,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1357,10 +1361,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ENX.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 173.3,
-      "ecart_v4_pct": 0.0,
+      "close": 175.2,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-23",
@@ -1392,10 +1396,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ERA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 16.12,
-      "ecart_v4_pct": 0.0,
+      "close": 16.55,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-06-03",
@@ -1423,9 +1427,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ERF.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 92.6,
+      "close": 92.88,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1458,9 +1462,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ETL.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 1.728,
+      "close": 1.741,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1473,7 +1477,6 @@
         "2025-03-04"
       ],
       "anomalies": [
-        "OHLC_INCOHERENT",
         "GAP_EXTREME_A_EXAMINER"
       ],
       "statut": "A_EXAMINER",
@@ -1482,9 +1485,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "EXA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 128.5,
+      "close": 129.0,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -1496,9 +1499,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "EXENS.PA": {
-      "date_derniere_seance": "2026-12-18",
-      "seances": 649,
-      "close": 65.6,
+      "date_derniere_seance": "2026-12-21",
+      "seances": 650,
+      "close": 67.35,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -1510,10 +1513,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "FII.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 68.2,
-      "ecart_v4_pct": -0.0,
+      "close": 70.4,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-04",
@@ -1537,9 +1540,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "FR.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 11.23,
+      "close": 11.575,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1572,10 +1575,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "FRVIA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 7.91,
-      "ecart_v4_pct": -0.0,
+      "close": 8.324,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2024-06-04",
@@ -1591,10 +1594,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "GET.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 20.7,
-      "ecart_v4_pct": 0.0,
+      "close": 20.56,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2023-05-30",
@@ -1622,10 +1625,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "GFC.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 64.5,
-      "ecart_v4_pct": 0.0,
+      "close": 64.7,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-03-01",
@@ -1677,10 +1680,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "GLE.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 67.37,
-      "ecart_v4_pct": 0.0,
+      "close": 68.34,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-25",
@@ -1720,9 +1723,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "GPEA.PA": {
-      "date_derniere_seance": "2026-12-18",
-      "seances": 120,
-      "close": 5.08,
+      "date_derniere_seance": "2026-12-21",
+      "seances": 121,
+      "close": 5.093,
       "ecart_v4_pct": null,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -1737,9 +1740,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "GTT.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 199.6,
+      "close": 203.6,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1792,9 +1795,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "HO.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 268.7,
+      "close": 278.0,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1827,9 +1830,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ICAD.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 14.37,
+      "close": 14.4,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1874,9 +1877,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "IDL.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 384.5,
+      "close": 382.0,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -1888,9 +1891,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "IPN.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 172.8,
+      "close": 174.0,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1923,10 +1926,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "IPS.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 34.28,
-      "ecart_v4_pct": -0.0,
+      "close": 34.86,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-07-01",
@@ -1958,9 +1961,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ITP.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 34.74,
+      "close": 34.4,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -1993,10 +1996,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "KER.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 149.96,
-      "ecart_v4_pct": 0.0,
+      "close": 154.4,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-03",
@@ -2032,10 +2035,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "LI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 39.32,
-      "ecart_v4_pct": -0.0,
+      "close": 39.38,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-12",
@@ -2083,9 +2086,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "LR.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 135.85,
+      "close": 136.0,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2118,9 +2121,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "MAU.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 6.28,
+      "close": 6.375,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2153,9 +2156,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "MC.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 368.05,
+      "close": 369.8,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2184,10 +2187,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "MERY.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 10.1,
-      "ecart_v4_pct": 0.0,
+      "close": 10.08,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-03",
@@ -2219,10 +2222,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "MF.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 85.85,
-      "ecart_v4_pct": -0.0,
+      "close": 86.15,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-06-20",
@@ -2262,10 +2265,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ML.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 31.88,
-      "ecart_v4_pct": -0.0,
+      "close": 32.33,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-17",
@@ -2297,9 +2300,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "MMB.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 19.14,
+      "close": 19.16,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2332,10 +2335,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "MMT.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 12.18,
-      "ecart_v4_pct": 0.0,
+      "close": 12.32,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-04",
@@ -2360,16 +2363,18 @@
       ],
       "nombre_evenements_facteur": 5,
       "gaps_extremes": [],
-      "anomalies": [],
-      "statut": "CONTROLES_INTERNES_OK",
+      "anomalies": [
+        "OHLC_INCOHERENT"
+      ],
+      "statut": "A_EXAMINER",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "MRN.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 40.16,
+      "close": 39.64,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2402,10 +2407,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "MT.AS": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 53.4,
-      "ecart_v4_pct": 0.0,
+      "close": 56.14,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-13",
@@ -2426,18 +2431,16 @@
       ],
       "nombre_evenements_facteur": 4,
       "gaps_extremes": [],
-      "anomalies": [
-        "OHLC_INCOHERENT"
-      ],
-      "statut": "A_EXAMINER",
+      "anomalies": [],
+      "statut": "CONTROLES_INTERNES_OK",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "NANO.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 19.08,
+      "close": 18.9,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -2453,9 +2456,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "NEX.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 103.3,
+      "close": 101.3,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2481,17 +2484,19 @@
       ],
       "nombre_evenements_facteur": 5,
       "gaps_extremes": [],
-      "anomalies": [],
-      "statut": "CONTROLES_INTERNES_OK",
+      "anomalies": [
+        "OHLC_INCOHERENT"
+      ],
+      "statut": "A_EXAMINER",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "NK.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 24.98,
-      "ecart_v4_pct": -0.0,
+      "close": 24.86,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-17",
@@ -2523,9 +2528,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "OPM.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 9.575,
+      "close": 10.12,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2562,10 +2567,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "OR.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 451.65,
-      "ecart_v4_pct": -0.0,
+      "close": 450.75,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-04-27",
@@ -2597,10 +2602,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "ORA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 16.88,
-      "ecart_v4_pct": -0.0,
+      "close": 16.805,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-06-07",
@@ -2652,9 +2657,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "PLX.PA": {
-      "date_derniere_seance": "2026-12-18",
-      "seances": 737,
-      "close": 11.85,
+      "date_derniere_seance": "2026-12-21",
+      "seances": 738,
+      "close": 11.52,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2664,23 +2669,25 @@
         {
           "date": "2025-12-19",
           "variation_facteur_pct": 2.928
+        },
+        {
+          "date": "2026-12-21",
+          "variation_facteur_pct": 5.804
         }
       ],
-      "nombre_evenements_facteur": 2,
+      "nombre_evenements_facteur": 3,
       "gaps_extremes": [],
-      "anomalies": [
-        "OHLC_INCOHERENT"
-      ],
-      "statut": "A_EXAMINER",
+      "anomalies": [],
+      "statut": "CONTROLES_INTERNES_OK",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "PUB.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 101.7,
-      "ecart_v4_pct": -0.0,
+      "close": 103.9,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-07-04",
@@ -2712,9 +2719,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "RCO.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 57.05,
+      "close": 55.8,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2747,9 +2754,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "RF.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 51.5,
+      "close": 52.5,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2782,10 +2789,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "RI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 68.4,
-      "ecart_v4_pct": 0.0,
+      "close": 67.28,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-11-25",
@@ -2833,9 +2840,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "RMS.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 1172.0,
+      "close": 1185.5,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -2847,10 +2854,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "RNO.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 27.06,
-      "ecart_v4_pct": -0.0,
+      "close": 28.28,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2024-05-22",
@@ -2867,18 +2874,16 @@
       ],
       "nombre_evenements_facteur": 3,
       "gaps_extremes": [],
-      "anomalies": [
-        "OHLC_INCOHERENT"
-      ],
-      "statut": "A_EXAMINER",
+      "anomalies": [],
+      "statut": "CONTROLES_INTERNES_OK",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "RUI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 36.38,
+      "close": 36.74,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2915,9 +2920,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "RXL.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 33.32,
+      "close": 33.44,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -2946,10 +2951,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SAF.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 313.2,
-      "ecart_v4_pct": 0.0,
+      "close": 321.4,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2024-05-28",
@@ -2973,10 +2978,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SAN.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 96.92,
-      "ecart_v4_pct": -0.0,
+      "close": 97.62,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-06",
@@ -3008,9 +3013,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SAVE.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 52.0,
+      "close": 52.4,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3043,9 +3048,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SCR.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 38.12,
+      "close": 38.3,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3071,18 +3076,16 @@
       ],
       "nombre_evenements_facteur": 5,
       "gaps_extremes": [],
-      "anomalies": [
-        "OHLC_INCOHERENT"
-      ],
-      "statut": "A_EXAMINER",
+      "anomalies": [],
+      "statut": "CONTROLES_INTERNES_OK",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SESG.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 4.806,
+      "close": 4.842,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3127,10 +3130,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SGO.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 71.12,
-      "ecart_v4_pct": 0.0,
+      "close": 71.78,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-06-06",
@@ -3162,10 +3165,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SK.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 53.3,
-      "ecart_v4_pct": -0.0,
+      "close": 52.7,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-31",
@@ -3197,9 +3200,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SOI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 115.7,
+      "close": 115.1,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -3211,9 +3214,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SOLB.BR": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 24.56,
+      "close": 24.72,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3266,10 +3269,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SOP.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 200.2,
-      "ecart_v4_pct": -0.0,
+      "close": 200.6,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-06-07",
@@ -3294,19 +3297,17 @@
       ],
       "nombre_evenements_facteur": 5,
       "gaps_extremes": [],
-      "anomalies": [
-        "OHLC_INCOHERENT"
-      ],
-      "statut": "A_EXAMINER",
+      "anomalies": [],
+      "statut": "CONTROLES_INTERNES_OK",
       "validation_independante": false,
       "autorise_signal_achat": false,
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SPIE.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 48.46,
-      "ecart_v4_pct": -0.0,
+      "close": 48.18,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-20",
@@ -3338,10 +3339,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "STLAP.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 2.6875,
-      "ecart_v4_pct": 0.0,
+      "close": 2.8325,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-04-19",
@@ -3369,10 +3370,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "STMPA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 43.4,
-      "ecart_v4_pct": 0.0,
+      "close": 43.405,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
       "gaps_extremes": [],
@@ -3383,9 +3384,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SU.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 230.8,
+      "close": 231.5,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3418,10 +3419,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "SW.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 62.75,
-      "ecart_v4_pct": 0.0,
+      "close": 62.1,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-12-23",
@@ -3457,10 +3458,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "TE.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 35.44,
-      "ecart_v4_pct": -0.0,
+      "close": 35.72,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-18",
@@ -3492,9 +3493,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "TEP.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 60.98,
+      "close": 61.96,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3523,10 +3524,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "TFI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 6.4,
-      "ecart_v4_pct": 0.0,
+      "close": 6.495,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-04-21",
@@ -3558,10 +3559,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "TRI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 126.8,
-      "ecart_v4_pct": 0.0,
+      "close": 129.7,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2022-05-12",
@@ -3613,9 +3614,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "TTE.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 76.57,
+      "close": 77.95,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3712,9 +3713,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "UBI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 4.128,
+      "close": 4.107,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -3726,9 +3727,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "URW.PA": {
-      "date_derniere_seance": "2026-12-18",
-      "seances": 942,
-      "close": 95.24,
+      "date_derniere_seance": "2026-12-21",
+      "seances": 943,
+      "close": 94.1,
       "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3753,9 +3754,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VCT.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 64.0,
+      "close": 64.5,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3788,9 +3789,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VIE.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 35.86,
+      "close": 35.24,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3823,9 +3824,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VIRI.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 108.9,
+      "close": 108.3,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -3837,9 +3838,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VIRP.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 372.0,
+      "close": 380.0,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
@@ -3851,9 +3852,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VIV.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 1.649,
+      "close": 1.666,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3879,7 +3880,6 @@
         "2024-12-16"
       ],
       "anomalies": [
-        "OHLC_INCOHERENT",
         "GAP_EXTREME_A_EXAMINER"
       ],
       "statut": "A_EXAMINER",
@@ -3888,10 +3888,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VK.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 15.815,
-      "ecart_v4_pct": -0.0,
+      "close": 16.1,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
           "date": "2025-05-26",
@@ -3907,10 +3907,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VLA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 2.175,
-      "ecart_v4_pct": -0.0,
+      "close": 2.2,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
       "gaps_extremes": [],
@@ -3921,7 +3921,7 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VLTSA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
       "close": 3.42,
       "ecart_v4_pct": 0.0,
@@ -3935,9 +3935,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VRLA.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 18.34,
+      "close": 18.28,
       "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [
         {
@@ -3970,10 +3970,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "VU.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 166.5,
-      "ecart_v4_pct": 0.0,
+      "close": 163.7,
+      "ecart_v4_pct": -0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
       "gaps_extremes": [
@@ -3988,10 +3988,10 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "WLN.PA": {
-      "date_derniere_seance": "2026-12-18",
+      "date_derniere_seance": "2026-12-21",
       "seances": 1281,
-      "close": 10.316,
-      "ecart_v4_pct": -0.0,
+      "close": 11.31,
+      "ecart_v4_pct": 0.0,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
       "gaps_extremes": [
@@ -4006,9 +4006,9 @@
       "note": "Comparaison avec V4 issue de la meme source Yahoo: PAS independante."
     },
     "WPEA.PA": {
-      "date_derniere_seance": "2026-12-18",
-      "seances": 691,
-      "close": 7.128,
+      "date_derniere_seance": "2026-12-21",
+      "seances": 692,
+      "close": 7.155,
       "ecart_v4_pct": null,
       "evenements_facteur_ajustement": [],
       "nombre_evenements_facteur": 0,
