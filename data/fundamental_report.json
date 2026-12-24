@@ -1,7 +1,7 @@
 {
   "schema_version": "8.0",
-  "genere_utc": "2026-12-23T21:55:53.216394+00:00",
-  "date_source_technique": "2026-12-23T21:55:53.204330+00:00",
+  "genere_utc": "2026-12-24T21:17:06.621075+00:00",
+  "date_source_technique": "2026-12-24T21:17:06.609135+00:00",
   "date_source_fondamentale": "2026-12-19T13:24:44.253795+00:00",
   "regles_tactiques_v73": {
     "max_dossiers": 5,
@@ -18,7 +18,7 @@
       "ticker": "BIM.PA",
       "analyse_technique": {
         "ticker": "BIM.PA",
-        "date_seance": "2026-12-23",
+        "date_seance": "2026-12-24",
         "score_exploratoire_100": 90,
         "configurations": [
           "TENDANCE"
@@ -27,26 +27,26 @@
           "actions_supplementaires"
         ],
         "indicateurs": {
-          "close": 96.15,
-          "mm20": 92.5,
-          "mm50": 91.478,
-          "mm200": 79.8663,
-          "rsi14": 68.64,
-          "adx14": 27.32,
-          "macd_12_26": 1.251,
-          "macd_signal9": 0.9431,
-          "macd_histogramme": 0.308,
-          "atr14": 1.6736,
-          "atr_pct": 1.74,
+          "close": 96.5,
+          "mm20": 92.7725,
+          "mm50": 91.656,
+          "mm200": 79.8753,
+          "rsi14": 69.7,
+          "adx14": 28.73,
+          "macd_12_26": 1.3782,
+          "macd_signal9": 1.0301,
+          "macd_histogramme": 0.3481,
+          "atr14": 1.5862,
+          "atr_pct": 1.64,
           "plus_bas_20j_precedent": 89.5,
           "plus_bas_55j_precedent": 79.55,
-          "plus_haut_20j_precedent": 96.45,
+          "plus_haut_20j_precedent": 96.7,
           "plus_haut_55j_precedent": 97.95,
-          "volume": 84344,
-          "ratio_volume_20j": 0.4718,
-          "performance_20j_pct": 5.66,
-          "force_relative_cac40_20j_pct": 0.96,
-          "valeur_echangee_moyenne20_eur_estimee": 16419961.02
+          "volume": 22980,
+          "ratio_volume_20j": 0.1301,
+          "performance_20j_pct": 5.99,
+          "force_relative_cac40_20j_pct": 2.61,
+          "valeur_echangee_moyenne20_eur_estimee": 16235532.49
         },
         "ttf": {
           "statut": "A_VERIFIER",
@@ -54,9 +54,9 @@
           "source": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20251217"
         },
         "plan_exploratoire": {
-          "support_candidat": 92.5,
-          "resistance_cible": 96.45,
-          "stop_invalidation_candidat": 92.1653,
+          "support_candidat": 92.7725,
+          "resistance_cible": 96.7,
+          "stop_invalidation_candidat": 92.4553,
           "quantite_theorique": null
         },
         "raisons_rejet_et_reserves": [
@@ -171,10 +171,162 @@
       ]
     },
     {
+      "ticker": "COFA.PA",
+      "analyse_technique": {
+        "ticker": "COFA.PA",
+        "date_seance": "2026-12-24",
+        "score_exploratoire_100": 90,
+        "configurations": [
+          "TENDANCE"
+        ],
+        "groupes": [
+          "actions_supplementaires"
+        ],
+        "indicateurs": {
+          "close": 16.66,
+          "mm20": 16.018,
+          "mm50": 15.8798,
+          "mm200": 15.7599,
+          "rsi14": 68.21,
+          "adx14": 20.58,
+          "macd_12_26": 0.171,
+          "macd_signal9": 0.0714,
+          "macd_histogramme": 0.0996,
+          "atr14": 0.2483,
+          "atr_pct": 1.49,
+          "plus_bas_20j_precedent": 15.46,
+          "plus_bas_55j_precedent": 15.16,
+          "plus_haut_20j_precedent": 16.81,
+          "plus_haut_55j_precedent": 16.81,
+          "volume": 52797,
+          "ratio_volume_20j": 0.3069,
+          "performance_20j_pct": 4.58,
+          "force_relative_cac40_20j_pct": 1.21,
+          "valeur_echangee_moyenne20_eur_estimee": 2762542.86
+        },
+        "ttf": {
+          "statut": "A_VERIFIER",
+          "taux_pct": null,
+          "source": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20251217"
+        },
+        "plan_exploratoire": {
+          "support_candidat": 16.018,
+          "resistance_cible": 16.81,
+          "stop_invalidation_candidat": 15.9683,
+          "quantite_theorique": null
+        },
+        "raisons_rejet_et_reserves": [
+          "CAPITAL_DISPONIBLE_INCONNU",
+          "ELIGIBILITE_PEA_NON_VERIFIEE",
+          "PAS_DE_SECONDE_SOURCE",
+          "PAS_DE_SOURCE_INDEPENDANTE",
+          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
+          "RISQUE_CUMULE_INCONNU",
+          "SPREAD_NON_VERIFIE",
+          "TTF_INDETERMINEE"
+        ],
+        "donnees_manquantes": [
+          "budget_deja_engage_eur",
+          "positions_ouvertes_nombre",
+          "risque_positions_ouvertes_eur",
+          "statut_ttf"
+        ],
+        "retenable_pour_etude": true,
+        "autorise_signal_achat": false
+      },
+      "analyse_fondamentale": {
+        "ticker": "COFA.PA",
+        "donnees": {
+          "identite": {
+            "longName": "COFACE SA",
+            "shortName": "COFACE",
+            "sector": "Financial Services",
+            "industry": "Insurance - Reinsurance",
+            "country": "France",
+            "currency": "EUR",
+            "financialCurrency": "EUR",
+            "quoteType": "EQUITY",
+            "marketCap": 2438433024,
+            "sharesOutstanding": 149505412
+          },
+          "valorisation": {
+            "trailingPE": 12.081481,
+            "forwardPE": 10.551512,
+            "priceToBook": 1.1388869,
+            "enterpriseToEbitda": 18.27,
+            "enterpriseToRevenue": 3.328,
+            "trailingEps": 1.35,
+            "forwardEps": 1.54575,
+            "priceToSalesTrailing12Months": 1.339562
+          },
+          "croissance": {
+            "revenueGrowth": -0.039,
+            "earningsGrowth": -0.085,
+            "earningsQuarterlyGrowth": -0.084
+          },
+          "rentabilite": {
+            "profitMargins": 0.11053,
+            "operatingMargins": 0.18105,
+            "grossMargins": 0.57736,
+            "returnOnEquity": 0.09395,
+            "returnOnAssets": 0.0242
+          },
+          "solidite": {
+            "ebitda": 331612000,
+            "totalDebt": 4637471232,
+            "totalCash": 1018030016,
+            "debtToEquity": 216.536,
+            "currentRatio": 1.02,
+            "quickRatio": 0.948,
+            "freeCashflow": -352844736,
+            "operatingCashflow": 266684992
+          },
+          "actionnaire": {
+            "dividendYield": 7.86,
+            "dividendRate": 1.25,
+            "payoutRatio": 0.9259
+          },
+          "estimations": {
+            "targetMeanPrice": 20.125,
+            "targetLowPrice": 17.0,
+            "targetHighPrice": 28.5,
+            "numberOfAnalystOpinions": 4,
+            "recommendationMean": 2.0,
+            "earningsTimestamp": 1802944800,
+            "earningsTimestampStart": 1802944800,
+            "earningsTimestampEnd": 1802944800
+          }
+        },
+        "evaluation": {
+          "score_observe_sur_indicateurs_disponibles_100": 42.9,
+          "couverture_score_pct": 100.0,
+          "criteres_positifs": [
+            "PER_TTM_POSITIF",
+            "PER_FORWARD_POSITIF",
+            "MARGE_NETTE_POSITIVE"
+          ],
+          "criteres_non_evaluables": [],
+          "comparable_avec_secteur_financier": false,
+          "decision": "EXPLORATOIRE_NON_VALIDE"
+        },
+        "source": "Yahoo Finance / yfinance .info",
+        "date_collecte_utc": "2026-12-19T13:24:36.444332+00:00",
+        "periode_comptable": "NON_CERTIFIEE",
+        "date_publication_financiere": "NON_DISPONIBLE",
+        "valide_par_document_primaire": false,
+        "achat_autorise": false
+      },
+      "donnees_fondamentales_manquantes": [],
+      "reserves": [
+        "DONNEES_YAHOO_NON_RECROISEES_AVEC_RAPPORTS_FINANCIERS",
+        "AUCUN_ACHAT_AUTORISE"
+      ]
+    },
+    {
       "ticker": "DIM.PA",
       "analyse_technique": {
         "ticker": "DIM.PA",
-        "date_seance": "2026-12-23",
+        "date_seance": "2026-12-24",
         "score_exploratoire_100": 90,
         "configurations": [
           "TENDANCE"
@@ -184,25 +336,25 @@
         ],
         "indicateurs": {
           "close": 236.0,
-          "mm20": 229.68,
-          "mm50": 224.712,
-          "mm200": 191.387,
+          "mm20": 230.43,
+          "mm50": 225.044,
+          "mm200": 191.7662,
           "rsi14": 60.71,
-          "adx14": 20.63,
-          "macd_12_26": 2.4381,
-          "macd_signal9": 2.1808,
-          "macd_histogramme": 0.2573,
-          "atr14": 5.03,
-          "atr_pct": 2.13,
-          "plus_bas_20j_precedent": 217.4,
+          "adx14": 21.01,
+          "macd_12_26": 2.665,
+          "macd_signal9": 2.2777,
+          "macd_histogramme": 0.3874,
+          "atr14": 4.7422,
+          "atr_pct": 2.01,
+          "plus_bas_20j_precedent": 218.8,
           "plus_bas_55j_precedent": 206.6,
           "plus_haut_20j_precedent": 239.0,
           "plus_haut_55j_precedent": 239.0,
-          "volume": 39582,
-          "ratio_volume_20j": 0.5755,
-          "performance_20j_pct": 8.56,
-          "force_relative_cac40_20j_pct": 3.86,
-          "valeur_echangee_moyenne20_eur_estimee": 15745796.24
+          "volume": 7369,
+          "ratio_volume_20j": 0.1109,
+          "performance_20j_pct": 6.79,
+          "force_relative_cac40_20j_pct": 3.41,
+          "valeur_echangee_moyenne20_eur_estimee": 15239210.74
         },
         "ttf": {
           "statut": "A_VERIFIER",
@@ -210,9 +362,9 @@
           "source": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20251217"
         },
         "plan_exploratoire": {
-          "support_candidat": 229.68,
+          "support_candidat": 230.43,
           "resistance_cible": 239.0,
-          "stop_invalidation_candidat": 228.674,
+          "stop_invalidation_candidat": 229.4816,
           "quantite_theorique": null
         },
         "raisons_rejet_et_reserves": [
@@ -328,7 +480,7 @@
       "ticker": "FII.PA",
       "analyse_technique": {
         "ticker": "FII.PA",
-        "date_seance": "2026-12-23",
+        "date_seance": "2026-12-24",
         "score_exploratoire_100": 90,
         "configurations": [
           "TENDANCE"
@@ -337,26 +489,26 @@
           "actions_supplementaires"
         ],
         "indicateurs": {
-          "close": 70.8,
-          "mm20": 67.375,
-          "mm50": 65.124,
-          "mm200": 63.1795,
-          "rsi14": 67.67,
-          "adx14": 22.8,
-          "macd_12_26": 1.6272,
-          "macd_signal9": 1.3712,
-          "macd_histogramme": 0.256,
-          "atr14": 1.6009,
-          "atr_pct": 2.26,
-          "plus_bas_20j_precedent": 59.7,
+          "close": 71.2,
+          "mm20": 67.85,
+          "mm50": 65.334,
+          "mm200": 63.2862,
+          "rsi14": 68.9,
+          "adx14": 23.85,
+          "macd_12_26": 1.6881,
+          "macd_signal9": 1.4346,
+          "macd_histogramme": 0.2535,
+          "atr14": 1.5366,
+          "atr_pct": 2.16,
+          "plus_bas_20j_precedent": 60.8,
           "plus_bas_55j_precedent": 57.7,
           "plus_haut_20j_precedent": 71.8,
           "plus_haut_55j_precedent": 71.8,
-          "volume": 31170,
-          "ratio_volume_20j": 0.9787,
-          "performance_20j_pct": 18.59,
-          "force_relative_cac40_20j_pct": 13.89,
-          "valeur_echangee_moyenne20_eur_estimee": 2131095.79
+          "volume": 12227,
+          "ratio_volume_20j": 0.3994,
+          "performance_20j_pct": 15.4,
+          "force_relative_cac40_20j_pct": 12.02,
+          "valeur_echangee_moyenne20_eur_estimee": 2060846.03
         },
         "ttf": {
           "statut": "A_VERIFIER",
@@ -364,9 +516,9 @@
           "source": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20251217"
         },
         "plan_exploratoire": {
-          "support_candidat": 67.375,
+          "support_candidat": 67.85,
           "resistance_cible": 71.8,
-          "stop_invalidation_candidat": 67.0548,
+          "stop_invalidation_candidat": 67.5427,
           "quantite_theorique": null
         },
         "raisons_rejet_et_reserves": [
@@ -482,7 +634,7 @@
       "ticker": "MRN.PA",
       "analyse_technique": {
         "ticker": "MRN.PA",
-        "date_seance": "2026-12-23",
+        "date_seance": "2026-12-24",
         "score_exploratoire_100": 90,
         "configurations": [
           "TENDANCE"
@@ -491,26 +643,26 @@
           "actions_supplementaires"
         ],
         "indicateurs": {
-          "close": 40.32,
-          "mm20": 38.278,
-          "mm50": 37.5972,
-          "mm200": 36.5909,
-          "rsi14": 60.21,
-          "adx14": 23.4,
-          "macd_12_26": 0.7307,
-          "macd_signal9": 0.4916,
-          "macd_histogramme": 0.2392,
-          "atr14": 1.3677,
-          "atr_pct": 3.39,
-          "plus_bas_20j_precedent": 32.9,
+          "close": 40.76,
+          "mm20": 38.552,
+          "mm50": 37.6116,
+          "mm200": 36.672,
+          "rsi14": 61.86,
+          "adx14": 24.49,
+          "macd_12_26": 0.8163,
+          "macd_signal9": 0.5565,
+          "macd_histogramme": 0.2598,
+          "atr14": 1.3257,
+          "atr_pct": 3.25,
+          "plus_bas_20j_precedent": 34.26,
           "plus_bas_55j_precedent": 32.9,
           "plus_haut_20j_precedent": 42.0,
           "plus_haut_55j_precedent": 43.96,
-          "volume": 32185,
-          "ratio_volume_20j": 0.7974,
-          "performance_20j_pct": 21.59,
-          "force_relative_cac40_20j_pct": 16.89,
-          "valeur_echangee_moyenne20_eur_estimee": 1540001.6
+          "volume": 8180,
+          "ratio_volume_20j": 0.2131,
+          "performance_20j_pct": 15.53,
+          "force_relative_cac40_20j_pct": 12.16,
+          "valeur_echangee_moyenne20_eur_estimee": 1472804.82
         },
         "ttf": {
           "statut": "A_VERIFIER",
@@ -518,9 +670,9 @@
           "source": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20251217"
         },
         "plan_exploratoire": {
-          "support_candidat": 38.278,
+          "support_candidat": 38.552,
           "resistance_cible": 42.0,
-          "stop_invalidation_candidat": 38.0045,
+          "stop_invalidation_candidat": 38.2869,
           "quantite_theorique": null
         },
         "raisons_rejet_et_reserves": [
@@ -621,163 +773,6 @@
         },
         "source": "Yahoo Finance / yfinance .info",
         "date_collecte_utc": "2026-12-19T13:24:40.498290+00:00",
-        "periode_comptable": "NON_CERTIFIEE",
-        "date_publication_financiere": "NON_DISPONIBLE",
-        "valide_par_document_primaire": false,
-        "achat_autorise": false
-      },
-      "donnees_fondamentales_manquantes": [],
-      "reserves": [
-        "DONNEES_YAHOO_NON_RECROISEES_AVEC_RAPPORTS_FINANCIERS",
-        "AUCUN_ACHAT_AUTORISE"
-      ]
-    },
-    {
-      "ticker": "VIRP.PA",
-      "analyse_technique": {
-        "ticker": "VIRP.PA",
-        "date_seance": "2026-12-23",
-        "score_exploratoire_100": 90,
-        "configurations": [
-          "TENDANCE"
-        ],
-        "groupes": [
-          "actions_supplementaires"
-        ],
-        "indicateurs": {
-          "close": 384.0,
-          "mm20": 368.825,
-          "mm50": 357.16,
-          "mm200": 343.3175,
-          "rsi14": 65.18,
-          "adx14": 29.23,
-          "macd_12_26": 8.2234,
-          "macd_signal9": 7.4083,
-          "macd_histogramme": 0.8151,
-          "atr14": 8.2762,
-          "atr_pct": 2.16,
-          "plus_bas_20j_precedent": 338.5,
-          "plus_bas_55j_precedent": 310.0,
-          "plus_haut_20j_precedent": 390.5,
-          "plus_haut_55j_precedent": 390.5,
-          "volume": 2661,
-          "ratio_volume_20j": 0.5555,
-          "performance_20j_pct": 12.28,
-          "force_relative_cac40_20j_pct": 7.58,
-          "valeur_echangee_moyenne20_eur_estimee": 1776155.98
-        },
-        "ttf": {
-          "statut": "A_VERIFIER",
-          "taux_pct": null,
-          "source": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20251217"
-        },
-        "plan_exploratoire": {
-          "support_candidat": 368.825,
-          "resistance_cible": 390.5,
-          "stop_invalidation_candidat": 367.1698,
-          "quantite_theorique": null
-        },
-        "raisons_rejet_et_reserves": [
-          "CAPITAL_DISPONIBLE_INCONNU",
-          "ELIGIBILITE_PEA_NON_VERIFIEE",
-          "PAS_DE_SECONDE_SOURCE",
-          "PAS_DE_SOURCE_INDEPENDANTE",
-          "PAS_DE_VERIFICATION_SPREAD_ET_CARNET",
-          "RISQUE_CUMULE_INCONNU",
-          "SPREAD_NON_VERIFIE",
-          "TTF_INDETERMINEE"
-        ],
-        "donnees_manquantes": [
-          "budget_deja_engage_eur",
-          "positions_ouvertes_nombre",
-          "risque_positions_ouvertes_eur",
-          "statut_ttf"
-        ],
-        "retenable_pour_etude": true,
-        "autorise_signal_achat": false
-      },
-      "analyse_fondamentale": {
-        "ticker": "VIRP.PA",
-        "donnees": {
-          "identite": {
-            "longName": "Virbac SA",
-            "shortName": "VIRBAC",
-            "sector": "Healthcare",
-            "industry": "Drug Manufacturers - General",
-            "country": "France",
-            "currency": "EUR",
-            "financialCurrency": "EUR",
-            "quoteType": "EQUITY",
-            "marketCap": 3117964032,
-            "sharesOutstanding": 8381624
-          },
-          "valorisation": {
-            "trailingPE": 19.850588,
-            "forwardPE": 15.882164,
-            "priceToBook": 2.5617716,
-            "enterpriseToEbitda": 11.328,
-            "enterpriseToRevenue": 2.213,
-            "trailingEps": 18.74,
-            "forwardEps": 23.4225,
-            "priceToSalesTrailing12Months": 2.086499
-          },
-          "croissance": {
-            "revenueGrowth": 0.04,
-            "earningsGrowth": 0.059,
-            "earningsQuarterlyGrowth": 0.06
-          },
-          "rentabilite": {
-            "profitMargins": 0.10429,
-            "operatingMargins": 0.15845,
-            "grossMargins": 0.67207,
-            "returnOnEquity": 0.13615,
-            "returnOnAssets": 0.07598
-          },
-          "solidite": {
-            "ebitda": 291886016,
-            "totalDebt": 361464992,
-            "totalCash": 172531008,
-            "debtToEquity": 29.71,
-            "currentRatio": 1.766,
-            "quickRatio": 0.93,
-            "freeCashflow": 139043008,
-            "operatingCashflow": 223612000
-          },
-          "actionnaire": {
-            "dividendYield": 0.39,
-            "dividendRate": 1.45,
-            "payoutRatio": 0.078
-          },
-          "estimations": {
-            "targetMeanPrice": 427.2857,
-            "targetLowPrice": 405.0,
-            "targetHighPrice": 450.0,
-            "numberOfAnalystOpinions": 7,
-            "recommendationMean": 1.14286,
-            "earningsTimestamp": null,
-            "earningsTimestampStart": 1805450400,
-            "earningsTimestampEnd": 1805450400
-          }
-        },
-        "evaluation": {
-          "score_observe_sur_indicateurs_disponibles_100": 100.0,
-          "couverture_score_pct": 100.0,
-          "criteres_positifs": [
-            "PER_TTM_POSITIF",
-            "PER_FORWARD_POSITIF",
-            "CROISSANCE_CA_POSITIVE",
-            "CROISSANCE_BPA_POSITIVE",
-            "ROE_SUP_10",
-            "MARGE_OPERATIONNELLE_SUP_10",
-            "MARGE_NETTE_POSITIVE",
-            "FCF_POSITIF"
-          ],
-          "criteres_non_evaluables": [],
-          "comparable_avec_secteur_financier": true,
-          "decision": "EXPLORATOIRE_NON_VALIDE"
-        },
-        "source": "Yahoo Finance / yfinance .info",
-        "date_collecte_utc": "2026-12-19T13:24:43.605292+00:00",
         "periode_comptable": "NON_CERTIFIEE",
         "date_publication_financiere": "NON_DISPONIBLE",
         "valide_par_document_primaire": false,
