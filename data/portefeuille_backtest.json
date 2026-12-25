@@ -1,6 +1,6 @@
 {
   "schema_version": "6.1",
-  "generated_utc": "2026-12-19T07:54:05.028175+00:00",
+  "generated_utc": "2026-12-25T17:55:51.010721+00:00",
   "source": "Yahoo Finance, historiques OHLC ajustes selon ratio Adj Close/Close (approximation)",
   "configuration": {
     "initial_capital_eur": 2000,
@@ -41,35 +41,35 @@
   },
   "portfolio": {
     "start_date": "2024-06-07",
-    "end_date": "2026-12-18",
-    "split_date": "2025-12-09",
+    "end_date": "2026-12-24",
+    "split_date": "2025-12-11",
     "metrics": {
       "total": {
-        "trades": 181,
-        "win_rate_pct": 37.02,
-        "net_pnl_eur": -525.66,
-        "profit_factor": 0.706,
-        "avg_pnl_eur": -2.9,
+        "trades": 182,
+        "win_rate_pct": 37.36,
+        "net_pnl_eur": -503.73,
+        "profit_factor": 0.718,
+        "avg_pnl_eur": -2.77,
         "max_drawdown_pct_mark_to_market": -29.71,
-        "return_pct_on_initial_capital": -26.29,
+        "return_pct_on_initial_capital": -25.19,
         "max_simultaneous_stop_risk_eur": 59.78
       },
       "chronological_test": {
-        "trades": 109,
-        "win_rate_pct": 35.78,
-        "net_pnl_eur": -422.52,
-        "profit_factor": 0.609,
-        "avg_pnl_eur": -3.88
+        "trades": 107,
+        "win_rate_pct": 35.51,
+        "net_pnl_eur": -398.38,
+        "profit_factor": 0.626,
+        "avg_pnl_eur": -3.72
       }
     },
     "by_strategy": {
       "CASSURE": {
-        "trades": 128,
-        "net_pnl_eur": -529.06
+        "trades": 129,
+        "net_pnl_eur": -515.72
       },
       "TENDANCE": {
         "trades": 50,
-        "net_pnl_eur": -23.22
+        "net_pnl_eur": -14.63
       },
       "REBOND_POTENTIEL": {
         "trades": 3,
@@ -84,7 +84,7 @@
       "capital": 0,
       "risk": 1,
       "qty_zero": 1,
-      "positions": 7891
+      "positions": 7973
     },
     "trades": [
       {
@@ -2239,25 +2239,37 @@
         "ticker": "ORA.PA",
         "strategy": "CASSURE",
         "entry_date": "2026-12-15",
-        "exit_date": "2026-12-18",
+        "exit_date": "2026-12-24",
         "quantity": 36,
         "entry": 16.2162,
-        "exit": 16.8631,
+        "exit": 17.2377,
         "reason": "END_OF_TEST",
         "risk_theoretical_eur": 19.95,
-        "pnl_eur": 19.12
+        "pnl_eur": 32.56
       },
       {
         "ticker": "AF.PA",
         "strategy": "TENDANCE",
         "entry_date": "2026-12-17",
-        "exit_date": "2026-12-18",
+        "exit_date": "2026-12-24",
         "quantity": 23,
         "entry": 15.6506,
-        "exit": 15.7193,
+        "exit": 16.0939,
         "reason": "END_OF_TEST",
         "risk_theoretical_eur": 19.77,
-        "pnl_eur": -0.95
+        "pnl_eur": 7.64
+      },
+      {
+        "ticker": "ATE.PA",
+        "strategy": "CASSURE",
+        "entry_date": "2026-12-21",
+        "exit_date": "2026-12-24",
+        "quantity": 4,
+        "entry": 96.9969,
+        "exit": 97.6522,
+        "reason": "END_OF_TEST",
+        "risk_theoretical_eur": 16.97,
+        "pnl_eur": -0.1
       }
     ],
     "equity_curve": [
@@ -4835,7 +4847,23 @@
       },
       {
         "date": "2026-12-18",
-        "equity_eur": 1474.3
+        "equity_eur": 1478.66
+      },
+      {
+        "date": "2026-12-21",
+        "equity_eur": 1480.4
+      },
+      {
+        "date": "2026-12-22",
+        "equity_eur": 1480.36
+      },
+      {
+        "date": "2026-12-23",
+        "equity_eur": 1502.75
+      },
+      {
+        "date": "2026-12-24",
+        "equity_eur": 1496.22
       }
     ]
   },
