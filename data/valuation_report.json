@@ -1,7 +1,7 @@
 {
   "schema_version": "8.6",
-  "genere_utc": "2026-12-29T22:13:16.243021+00:00",
-  "source_v83": "2026-12-29T22:13:16.212279+00:00",
+  "genere_utc": "2026-12-29T22:42:52.027576+00:00",
+  "source_v83": "2026-12-29T22:42:51.989389+00:00",
   "source_comptes": "2026-12-26T14:18:11.501587+00:00",
   "univers_analyse": 120,
   "univers_admissible_recherche": 94,
@@ -15589,10 +15589,10 @@
       "ticker": "RCO.PA",
       "date_seance": "2026-12-29",
       "secteur": "Consumer Defensive",
-      "score_v83": 54.66,
-      "score_global_v86_100": 50.18,
+      "score_v83": 47.34,
+      "score_global_v86_100": 43.36,
       "score_fondamental_prudent_100": 27.83,
-      "score_technique_100": 60.0,
+      "score_technique_100": 50.0,
       "couverture_score_pct": 100.0,
       "composantes_fondamentales": {
         "qualite_actuelle": 35.0,
@@ -15634,7 +15634,7 @@
       "fraicheur_comptes": "A_JOUR",
       "strategies": {
         "croissance_momentum": {
-          "adequation_pct": 83.3,
+          "adequation_pct": 66.7,
           "criteres": [
             {
               "critere": "RSI",
@@ -15646,7 +15646,7 @@
             },
             {
               "critere": "ADX",
-              "satisfait": true
+              "satisfait": false
             },
             {
               "critere": "COURS_MM200",
@@ -15690,7 +15690,7 @@
           "criteres_tous_satisfaits": false
         },
         "cassure": {
-          "adequation_pct": 20.0,
+          "adequation_pct": 0.0,
           "criteres": [
             {
               "critere": "RSI",
@@ -15698,7 +15698,7 @@
             },
             {
               "critere": "ADX",
-              "satisfait": true
+              "satisfait": false
             },
             {
               "critere": "VOLUME_RELATIF",
