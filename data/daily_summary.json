@@ -1,8 +1,8 @@
 {
   "schema_version": "7.0",
-  "genere_utc": "2026-12-31T21:52:25.085370+00:00",
-  "source_v4": "2026-12-31T21:52:24.301348+00:00",
-  "source_audit_v63": "2026-12-31T21:52:25.080394+00:00",
+  "genere_utc": "2026-12-31T22:39:41.299861+00:00",
+  "source_v4": "2026-12-31T22:39:40.844519+00:00",
+  "source_audit_v63": "2026-12-31T22:39:41.292575+00:00",
   "compteurs": {
     "titres_analyses": 120,
     "dossiers_a_etudier": 14,
@@ -11,7 +11,7 @@
       "REBOND_POTENTIEL": 9,
       "TENDANCE": 9
     },
-    "changements_detectes": 36
+    "changements_detectes": 0
   },
   "top_dossiers_a_approfondir": [
     {
@@ -160,117 +160,7 @@
       "autorise_signal_achat": false
     }
   ],
-  "changements_depuis_rapport_precedent": [
-    {
-      "ticker": "RXL.PA",
-      "score_precedent": 30,
-      "score_actuel": 58,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "REBOND_POTENTIEL"
-      ]
-    },
-    {
-      "ticker": "ERA.PA",
-      "score_precedent": 20,
-      "score_actuel": 40,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "EXENS.PA",
-      "score_precedent": 80,
-      "score_actuel": 60,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "DG.PA",
-      "score_precedent": 28,
-      "score_actuel": 10,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "VLTSA.PA",
-      "score_precedent": 30,
-      "score_actuel": 48,
-      "nouvelles_configurations": [],
-      "configurations_disparues": [
-        "REBOND_POTENTIEL"
-      ]
-    },
-    {
-      "ticker": "TFI.PA",
-      "score_precedent": 68,
-      "score_actuel": 80,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "AC.PA",
-      "score_precedent": 60,
-      "score_actuel": 70,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ACA.PA",
-      "score_precedent": 48,
-      "score_actuel": 38,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ADP.PA",
-      "score_precedent": 70,
-      "score_actuel": 60,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ALO.PA",
-      "score_precedent": 50,
-      "score_actuel": 60,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ARG.PA",
-      "score_precedent": 20,
-      "score_actuel": 30,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "ATO.PA",
-      "score_precedent": 68,
-      "score_actuel": 58,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "BVI.PA",
-      "score_precedent": 70,
-      "score_actuel": 80,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "CARM.PA",
-      "score_precedent": 70,
-      "score_actuel": 80,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    },
-    {
-      "ticker": "EN.PA",
-      "score_precedent": 70,
-      "score_actuel": 80,
-      "nouvelles_configurations": [],
-      "configurations_disparues": []
-    }
-  ],
+  "changements_depuis_rapport_precedent": [],
   "avertissement": "EXPLORATOIRE. Source Yahoo non independamment validee. Aucun ordre ni signal achat autorise. Les scores ne sont pas predictifs.",
   "achats_autorises": 0
 }
